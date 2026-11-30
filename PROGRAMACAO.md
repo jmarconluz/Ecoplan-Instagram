@@ -55,3 +55,14 @@ As pastas abaixo estão neste ramo (`publicacoes`). Os links "raw" do GitHub sã
 - Conferir na véspera: 27/12, 02/01, 08/01, 14/01 e 20/01.
 - Galeria com todas as artes: https://claude.ai/artifact/LZiCVnVxMa2t7tuxwZ1wia
 - Programação automática: toda segunda-feira, às 06:56, uma tarefa confere as notícias na fonte oficial, corrige o que mudou e agenda os dias que faltam nas 3 semanas seguintes. O registro fica em NOTICIAS.md; o padrão das artes, em marca/ESTILO.md.
+
+## Campanha ECOKMZ (pronta em 30/11/2026, aguardando data)
+
+Lançamento do ECOKMZ, o laudo da fazenda a partir do KML. Peças em campanhas/ecokmz, com ilustrações próprias e sem o rótulo "Conteúdo de IA".
+
+| Ordem | Formato | Tema | Pasta |
+|---|---|---|---|
+| 1 | Carrossel (5) + Story + Google | Envie o KML e receba a fazenda analisada (o que o laudo confere, semáforo, passo a passo e valores) | campanhas/ecokmz/1-lancamento |
+| 2 | Reel de 15 s + Story + Google | Antes de assinar, envie o KML (perguntas que o laudo responde) | campanhas/ecokmz/2-reel |
+
+- Data: a definir pelo dono da conta. O ECOKMZ ainda não está no site oficial (conferido em 30/11/2026); quando estiver, acrescente a linha do link na bio, como diz o legenda.md do lançamento.

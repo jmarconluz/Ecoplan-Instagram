@@ -65,4 +65,4 @@ Lançamento do ECOKMZ, o laudo da fazenda a partir do KML. Peças em campanhas/e
 | 1 | Carrossel (5) + Story + Google | Envie o KML e receba a fazenda analisada (o que o laudo confere, semáforo, passo a passo e valores) | campanhas/ecokmz/1-lancamento |
 | 2 | Reel de 15 s + Story + Google | Antes de assinar, envie o KML (perguntas que o laudo responde) | campanhas/ecokmz/2-reel |
 
-- Data: a definir pelo dono da conta. O ECOKMZ ainda não está no site oficial (conferido em 30/11/2026); quando estiver, acrescente a linha do link na bio, como diz o legenda.md do lançamento.
+- Data: decisão do dono da conta em 30/11/2026: a campanha vai ao ar quando o ECOKMZ entrar no site oficial, e ele avisa. Nesse dia: agendar o lançamento e o Reel nos dois dias de serviço seguintes do calendário (feed às 08:30, Story às 12:00 e o par no Google), passar para fevereiro os posts que estavam nesses dias e acrescentar à legenda do lançamento a linha do link na bio, como diz o legenda.md. Não agendar antes do aviso.

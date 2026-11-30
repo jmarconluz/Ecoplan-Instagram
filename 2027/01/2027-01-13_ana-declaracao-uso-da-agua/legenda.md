@@ -4,7 +4,7 @@ Também no Google: arte e texto prontos para o Perfil da Empresa; agendar junto 
 Tipo: notícia
 Publicação prevista: 13/01/2027, feed às 08:30 e Story às 12:00
 Chamada: OUTORGA
-Marcar como feito com IA: sim (contém ilustração)
+Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Observação: Troca de 25/11/2026: substitui a pauta do cadastro da soja na Adab, já anunciada na agenda de 26/12. Prazo conferido em 25/11/2026 na página de serviços da ANA (gov.br) e na Resolução ANA nº 188/2024, art. 6º, § 1º. Conferir em 12/01 se a ANA manteve o prazo de 31/01. A declaração mudou de nome: a antiga DAURH hoje é a DURH. Nem toda outorga da ANA está obrigada: a resolução define os casos por região e por volume. As barras do painel são ilustração, sem dado real.
 
 LEGENDA

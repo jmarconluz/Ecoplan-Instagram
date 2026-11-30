@@ -4,7 +4,7 @@ Também no Google: atualização no Perfil da Empresa, 01/01/2027 às 08:30 (ver
 Tipo: data especial
 Publicação prevista: 01/01/2027, feed às 08:30 e Story às 12:00
 Chamada: pergunta nos comentários
-Marcar como feito com IA: sim (contém ilustração)
+Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 
 LEGENDA
 

@@ -5,7 +5,7 @@ Tipo: serviço
 Serviço: Due diligence: histórico documental, fundiário, ambiental e técnico da fazenda
 Publicação prevista: 23/12/2026, feed às 08:30 e Story às 12:00
 Chamada: HISTÓRICO
-Marcar como feito com IA: sim (contém ilustração)
+Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Observação: Ilustração animada: marcar como feita com IA e nunca apresentar como área real.
 Dado da nossa base: 1.396 processos de autuação do Inema em 30 municípios do Oeste, publicados no Diário Oficial entre 12/2016 e 11/2026.
 

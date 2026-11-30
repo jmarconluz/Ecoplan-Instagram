@@ -4,7 +4,7 @@ Também no Google: arte e texto prontos para o Perfil da Empresa; agendar junto 
 Tipo: notícia
 Publicação prevista: 19/01/2027, feed às 08:30 e Story às 12:00
 Chamada: SAFRA
-Marcar como feito com IA: sim (contém ilustração)
+Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Observação: Troca de 25/11/2026: substitui a pauta do crédito rural (Resolução CMN nº 5.303/2026), já anunciada na agenda de 26/12. Datas conferidas em 25/11/2026 em nota da Abapa de 29/01/2026 (decisão do Comitê Técnico Regional do Algodão para a safra 2026/27, de acordo com a Portaria Adab nº 77/2025); o texto da portaria não foi aberto nesta sessão. Conferir em 18/01, no site da Adab, se houve portaria nova: em 2025 e em 2026, a agência prorrogou o prazo, em caráter excepcional, para áreas irrigadas.
 
 LEGENDA

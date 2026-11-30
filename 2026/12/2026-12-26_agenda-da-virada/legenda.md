@@ -4,7 +4,7 @@ Também no Google: arte e texto prontos para o Perfil da Empresa; agendar junto 
 Tipo: notícia
 Publicação prevista: 26/12/2026, feed às 08:30 e Story às 12:00
 Chamada: LICENÇA
-Marcar como feito com IA: sim (contém ilustração)
+Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Observação: Conferir em 25/12: prorrogação do calendário pela Adab, a data do novo SEIA no Inema e a data de 04/01/2027 no Manual de Crédito Rural. Se surgir notícia maior entre 20 e 25/12, ela tem prioridade. As peças são ilustrações próprias, do amanhecer à noite.
 
 LEGENDA

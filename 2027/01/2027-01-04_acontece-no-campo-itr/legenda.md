@@ -7,7 +7,7 @@ Formato: Carrossel (5) às 8h30 e Story às 12h. Chamada: ITR. Situação: pront
 Story: Segunda-feira, 8h10: a Receita questionou o valor da terra no ITR.
 Serviço: Receita Federal: laudo de avaliação do VTN e apoio no ITR.
 Atenção: Formato novo, Acontece no campo, feito a partir do modelo enviado pelo dono da conta em 25/11/2026: cena do dia a dia, com dia, hora e a frase que o produtor escuta. No lugar da foto de pessoa, ilustração da fazenda. A legenda avisa que a Ecoplan voltou do recesso. Primeiro serviço do rodízio de janeiro.
-Marcar como feito com IA: sim.
+Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Peças: ver na galeria.
 Legenda proposta
 Segunda-feira, 8h10. O ano mal começou e chega o aviso: a Receita Federal questionou o valor da terra declarado no ITR da fazenda.

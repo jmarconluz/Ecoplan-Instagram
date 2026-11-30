@@ -7,7 +7,7 @@ Formato: Carrossel (5) às 8h30 e Story às 12h. Chamada: TOPOGRAFIA. Situação
 Story: A cerca nova está mesmo na divisa?
 Serviço: Topografia: demarcação de divisas e locação de cercas.
 Atenção: Carrossel com cenas em perspectiva (cerca, marcos e receptor GNSS), diferente dos mapas de relevo usados em 11/12. Os equipamentos aparecem sem pessoas.
-Marcar como feito com IA: sim.
+Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Peças: ver na galeria.
 Legenda proposta
 A cerca nova está mesmo na divisa?

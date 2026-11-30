@@ -3,7 +3,7 @@ Formato: Imagem única + Story
 Também no Google: atualização no Perfil da Empresa, 25/12/2026 às 08:30 (ver seção GOOGLE)
 Tipo: data especial
 Publicação prevista: 25/12/2026, feed às 08:30 e Story às 12:00
-Marcar como feito com IA: sim (contém ilustração)
+Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Arte do feed (arte.jpg): versão refinada no Gemini, aprovada pelo dono da conta em 27/11/2026, ajustada para 1080 × 1350 e trocada no Metricool. Versão do Google refeita com a nova arte em 27/11/2026; o Story segue com a arte anterior. O arquivo original do Gemini está em gemini-original.png.
 
 LEGENDA

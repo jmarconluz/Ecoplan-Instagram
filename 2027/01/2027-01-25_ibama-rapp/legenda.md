@@ -6,7 +6,7 @@ Título: Ibama: o prazo do relatório anual (RAPP) abre em 1º de fevereiro
 Formato: Imagem única às 8h30 e Story às 12h. Chamada: IBAMA. Situação: notícia provável, a confirmar na véspera.
 Story: Ibama: o relatório anual (RAPP) abre em 1º de fevereiro.
 Atenção: Notícia provável, que pode ser substituída. Conferir em 24/01, na página do RAPP no gov.br/Ibama, se o prazo de 1º/02 a 31/03 está mantido (em 2026 houve prorrogação até 31/05). O texto não cita a silvicultura como exemplo de quem entrega, porque a Lei nº 14.876/2024 mudou o enquadramento da atividade. Na tarde de 25/11/2026, a cena foi trocada por uma fazenda com lavoura, silos e sede, porque a anterior parecia a de 31/01.
-Marcar como feito com IA: sim.
+Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Peças: ver na galeria.
 Legenda proposta
 O prazo do RAPP, o relatório anual do Ibama, abre em 1º de fevereiro e vai até 31 de março.

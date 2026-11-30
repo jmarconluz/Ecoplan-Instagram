@@ -4,7 +4,7 @@ Também no Google: arte e texto prontos para o Perfil da Empresa; agendar junto 
 Tipo: notícia
 Publicação prevista: 02/12/2026, feed às 08:30 e Story às 12:00
 Chamada: CEFIR
-Marcar como feito com IA: sim (contém ilustração)
+Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Observação: Adendo de 25/11/2026, a pedido do dono da conta: entrou o slide 4, sobre o boleto (comunicado de indisponibilidade publicado pelo Inema no SEIA, Portaria nº 35.647/2026); o carrossel passou de 4 para 5 imagens; o Story foi refeito com o aviso do boleto; a legenda e o texto do Google ganharam um parágrafo. Usar só se, em 01/12, não houver mudança de data no Inema nem notícia maior. O aviso do boleto só ajuda quem ainda pode pagar até quinta-feira, 03/12: vale antecipar a publicação. Na tarde de 25/11/2026, a arte do Google também recebeu o adendo, conferido com o comunicado que aparece na entrada do SEIA.
 
 LEGENDA

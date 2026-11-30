@@ -5,7 +5,7 @@ Tipo: serviço
 Serviço: Sensoriamento remoto visual: fotos e vídeos aéreos do imóvel
 Publicação prevista: 22/01/2027, feed às 08:30 e Story às 12:00
 Chamada: DRONE
-Marcar como feito com IA: sim (contém ilustração)
+Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Observação: Reel de 15 s, 1080 x 1920, 30 quadros por segundo, com faixa de áudio em silêncio (escolha o áudio no Instagram, se quiser). As cenas são ilustrações próprias e o cartão final avisa isso; nada é apresentado como trabalho da Ecoplan. Ângulo novo em relação ao Reel de 05/12: o período de chuva. Se houver vídeo aéreo real da Ecoplan, vale trocar.
 
 LEGENDA

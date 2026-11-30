@@ -7,7 +7,7 @@ Formato: Carrossel (5) às 8h30 e Story às 12h. Chamada: DEFESA. Situação: pr
 Story: Acontece no campo: a fiscalização deixou um auto de infração.
 Serviço: Multas e embargos: defesa de auto de infração ambiental e pedido de desembargo.
 Atenção: Troca de 25/11/2026: substitui a pauta da consultoria imobiliária (compra de fazenda), que repetia as informações de 23/11 e de 23/12. A defesa de auto de infração ainda não tinha saído no feed nesta programação. Série Acontece no campo: cena criada para a peça, sem cliente, fazenda, pessoa ou processo real. Base legal já conferida nas peças de 19/11. A consultoria imobiliária volta em fevereiro, com outro enfoque.
-Marcar como feito com IA: sim.
+Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Peças: ver na galeria.
 Legenda proposta
 Terça-feira, 15h40. A fiscalização esteve na fazenda e deixou um auto de infração.

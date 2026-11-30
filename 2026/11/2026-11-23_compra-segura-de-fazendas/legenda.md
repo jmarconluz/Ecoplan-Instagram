@@ -5,7 +5,7 @@ Tipo: serviço
 Serviço: Consultoria imobiliária: compra segura de fazendas
 Publicação prevista: 23/11/2026, feed às 08:30 e Story às 12:00
 Chamada: FAZENDA
-Marcar como feito com IA: sim (contém ilustração)
+Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Observação: Substituiu em 21/11/2026 a versão antiga que estava agendada no Metricool. 
 Dado da nossa base: 1.181 termos de embargo do Ibama em 30 municípios do Oeste (646 sem desembargo registrado).
 

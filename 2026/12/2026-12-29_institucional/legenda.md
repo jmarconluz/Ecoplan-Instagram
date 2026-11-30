@@ -5,7 +5,7 @@ Tipo: serviço
 Serviço: Institucional: regularização completa do imóvel, do cartório ao campo
 Publicação prevista: 29/12/2026, feed às 08:30 e Story às 12:00
 Chamada: REGULARIZAR
-Marcar como feito com IA: sim (contém ilustração)
+Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Observação: As cenas são ilustrações próprias e o vídeo avisa isso no cartão final.
 Dado da nossa base: 11.293 portarias de outorga e de supressão de vegetação do Inema em dez anos, 2.965 delas no Oeste.
 

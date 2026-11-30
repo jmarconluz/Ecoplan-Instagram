@@ -5,7 +5,7 @@ Tipo: serviço
 Serviço: Sensoriamento remoto visual: fotos e vídeos aéreos com drone
 Publicação prevista: 05/12/2026, feed às 08:30 e Story às 12:00
 Chamada: DRONE
-Marcar como feito com IA: sim (contém ilustração)
+Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Observação: Substituiu em 21/11/2026 a versão antiga que estava agendada no Metricool. As cenas são ilustrações próprias e o vídeo avisa isso no cartão final; nada é apresentado como trabalho da Ecoplan. Se houver foto ou vídeo de drone da própria Ecoplan, sem identificar cliente, vale trocar.
 
 LEGENDA

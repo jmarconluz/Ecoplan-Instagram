@@ -5,7 +5,7 @@ Tipo: serviço
 Serviço: Topografia: levantamento planialtimétrico, pivô, estradas, barragens e talhões
 Publicação prevista: 11/12/2026, feed às 08:30 e Story às 12:00
 Chamada: TOPOGRAFIA
-Marcar como feito com IA: sim (contém ilustração)
+Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 
 LEGENDA
 

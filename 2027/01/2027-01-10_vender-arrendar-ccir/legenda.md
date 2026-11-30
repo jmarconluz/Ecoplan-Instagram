@@ -7,7 +7,7 @@ Formato: Carrossel (5) às 8h30 e Story às 12h. Chamada: CCIR. Situação: pron
 Story: Vai vender, arrendar ou dividir a fazenda? O CCIR vem antes.
 Serviço: Incra: atualização do cadastro e emissão do CCIR.
 Atenção: Conferir na véspera, no site do Incra, se o CCIR vigente continua sendo o do exercício de 2026 (o de 2027 costuma sair no meio do ano). O cartão do CCIR é uma ilustração própria, diferente do cartão usado em 29/11.
-Marcar como feito com IA: sim.
+Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Peças: ver na galeria.
 Legenda proposta
 Vai vender, arrendar ou dividir a fazenda? Antes do contrato, vem o CCIR.

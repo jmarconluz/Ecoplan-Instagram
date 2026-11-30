@@ -5,7 +5,7 @@ Tipo: serviço
 Serviço: Incra: georreferenciamento, certificação no SIGEF e CCIR
 Publicação prevista: 29/11/2026, feed às 08:30 e Story às 12:00
 Chamada: GEO
-Marcar como feito com IA: sim (contém ilustração)
+Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Observação: Substituiu em 21/11/2026 a versão antiga que estava agendada no Metricool. A regra da certificação mudou: ver o aviso sobre o Decreto nº 12.689/2025.
 
 LEGENDA

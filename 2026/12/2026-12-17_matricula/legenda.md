@@ -5,7 +5,7 @@ Tipo: serviço
 Serviço: Cartorial: matrícula, desmembramento, unificação e retificação de área
 Publicação prevista: 17/12/2026, feed às 08:30 e Story às 12:00
 Chamada: MATRÍCULA
-Marcar como feito com IA: sim (contém ilustração)
+Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Observação: A capa usa uma foto de banco nunca publicada (floresta de eucalipto) com uma planta ilustrada; os outros slides e o Story são ilustrações próprias.
 
 LEGENDA

@@ -32,4 +32,4 @@ Referência para a programação automática. As artes novas seguem o padrão da
 - A fonte vai no rodapé só para lei, norma ou dado oficial.
 - Chamada no fechamento: "Comente <PALAVRA> ou chame no WhatsApp (77) 99971-4185".
 - Em consultoria imobiliária, inclua "CRECI-BA nº 35545 – Juliano Marcon da Luz". Nunca use a palavra "corretagem".
-- Marque o post como feito com IA (isAiGenerated) sempre que tiver ilustração.
+- Nunca marque o rótulo "Conteúdo de IA": isAiGenerated sempre false em todo post, Reel e Story, no Instagram e no Google, inclusive nos que já estão programados (pedido do dono da conta em 30/11/2026, para sempre).

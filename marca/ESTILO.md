@@ -33,3 +33,7 @@ Referência para a programação automática. As artes novas seguem o padrão da
 - Chamada no fechamento: "Comente <PALAVRA> ou chame no WhatsApp (77) 99971-4185".
 - Em consultoria imobiliária, inclua "CRECI-BA nº 35545 – Juliano Marcon da Luz". Nunca use a palavra "corretagem".
 - Nunca marque o rótulo "Conteúdo de IA": isAiGenerated sempre false em todo post, Reel e Story, no Instagram e no Google, inclusive nos que já estão programados (pedido do dono da conta em 30/11/2026, para sempre).
+
+## Palavras-chave
+
+- Use as palavras-chave de marca/PALAVRAS-CHAVE.md: 1 ou 2 termos do serviço do dia, de forma natural, na primeira frase da legenda, no texto alternativo e no texto do Google. Nos posts do ECOKMZ, sempre "análise de fazendas".

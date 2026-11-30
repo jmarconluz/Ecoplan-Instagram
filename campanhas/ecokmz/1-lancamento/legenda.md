@@ -10,7 +10,7 @@ Observação: valores, prazos e o que o laudo analisa conferidos na página do E
 
 LEGENDA
 
-Novo na Ecoplan: o ECOKMZ, o laudo da fazenda feito a partir do KML.
+Novo na Ecoplan: o ECOKMZ, a análise de fazendas feita a partir do KML.
 
 Antes de comprar, financiar, arrendar ou regularizar um imóvel rural, vale saber o que as bases oficiais registram sobre a área. Para isso, basta o perímetro em KML ou KMZ.
 
@@ -21,11 +21,11 @@ Como funciona: você envia o arquivo, recebe a pré-análise sem custo, já com 
 ECOKMZ: de R$ 250 a R$ 500 por área, conforme o tamanho.
 ECOKMZPRO: de R$ 1.000 a R$ 2.000 por laudo, com água, energia e irrigação.
 
-Por enquanto, para imóveis na Bahia. O laudo usa bases públicas e imagens de satélite e não substitui vistoria, certidões nem parecer jurídico.
+Por enquanto, para imóveis na Bahia, com atendimento em Barreiras, Luís Eduardo Magalhães e em todo o Oeste Baiano. O laudo usa bases públicas e imagens de satélite e não substitui vistoria, certidões nem parecer jurídico.
 
 Você costuma pedir o KML da área antes de fechar negócio? Conte nos comentários.
 
-Quer avaliar uma área? Comente KML ou chame no WhatsApp: (77) 99971-4185.
+Quer a análise da sua fazenda? Comente KML ou chame no WhatsApp: (77) 99971-4185.
 
 REVISÃO DO TEXTO (editor sênior e SEO)
 - Abertura com o nome do produto e o benefício na mesma frase, para o leitor e a busca entenderem logo o que é.
@@ -34,6 +34,7 @@ REVISÃO DO TEXTO (editor sênior e SEO)
 - O passo a passo virou uma frase, para não repetir o slide 4.
 - Valores separados em duas linhas, para leitura rápida no celular.
 - Limites do laudo mantidos (bases públicas, não substitui vistoria), porque evitam expectativa errada.
+- 30/11/2026: "análise de fazendas" na primeira frase e as cidades do Oeste, para a busca do Instagram e do Google (marca/PALAVRAS-CHAVE.md).
 
 STORY (12:00, sem texto de legenda)
 Novo: o laudo da fazenda pelo KML (tela de envio, pré-análise sem custo, a partir de R$ 250 por área, laudo em PDF no e-mail).
@@ -41,15 +42,15 @@ Novo: o laudo da fazenda pelo KML (tela de envio, pré-análise sem custo, a par
 GOOGLE (PERFIL DA EMPRESA)
 Pronto para agendar. No Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 08:30: providers gmb, gmbData {"type":"publication"}, imagem google.jpg (1200x900) e o texto abaixo (sem telefone e sem convite para comentar).
 
-Novo na Ecoplan: o ECOKMZ, o laudo da fazenda feito a partir do KML.
+Análise de fazendas pelo KML: chegou o ECOKMZ, da Ecoplan.
 
-Antes de comprar, financiar, arrendar ou regularizar um imóvel rural, vale saber o que as bases oficiais registram sobre a área. Para isso, basta o perímetro em KML ou KMZ.
+Antes de comprar, financiar, arrendar ou regularizar um imóvel rural, vale saber o que as bases oficiais registram sobre a área. Com o perímetro em KML ou KMZ, a análise do imóvel rural cruza a fazenda com o INCRA (SIGEF), o CAR, as áreas protegidas, os embargos e autos de infração, o histórico de desmatamento e o uso do solo nas três últimas safras, por satélite. Na Bahia, entram também as outorgas de água e as autorizações de supressão do Inema. O resultado sai em PDF, com parecer em semáforo.
 
-O laudo cruza a área com o INCRA (SIGEF), o CAR, as áreas protegidas, os embargos e autos de infração, o histórico de desmatamento e o uso do solo nas três últimas safras, por satélite. Na Bahia, entram também as outorgas de água e as autorizações de supressão do Inema. O resultado sai em PDF, com parecer em semáforo.
+É a due diligence da fazenda antes da compra e a conferência socioambiental antes do crédito rural.
 
 A pré-análise não tem custo: você sabe o valor antes de pagar. O ECOKMZ custa de R$ 250 a R$ 500 por área, conforme o tamanho. O ECOKMZPRO, com água, energia e irrigação, custa de R$ 1.000 a R$ 2.000 por laudo.
 
-Por enquanto, para imóveis na Bahia. O laudo não substitui vistoria, certidões nem parecer jurídico.
+Análise de fazendas em Barreiras, Luís Eduardo Magalhães, São Desidério e em todo o Oeste da Bahia. Por enquanto, para imóveis na Bahia. O laudo não substitui vistoria, certidões nem parecer jurídico.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 

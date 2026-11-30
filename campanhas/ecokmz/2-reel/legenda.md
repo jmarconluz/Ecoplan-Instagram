@@ -12,7 +12,7 @@ LEGENDA
 
 Antes de assinar, envie o KML.
 
-Em 15 segundos, o caminho do ECOKMZ: o perímetro da fazenda entra em KML ou KMZ, a área é cruzada com as bases oficiais e o laudo chega em PDF no seu e-mail, com parecer em semáforo.
+Em 15 segundos, o caminho da análise de fazendas do ECOKMZ: o perímetro da fazenda entra em KML ou KMZ, a área é cruzada com as bases oficiais e o laudo chega em PDF no seu e-mail, com parecer em semáforo.
 
 O que o laudo responde: o perímetro bate com o INCRA e com o CAR? Há embargo ou auto de infração? Houve desmatamento, e em que ano? O que a área produziu nas três últimas safras?
 
@@ -36,13 +36,13 @@ Vai comprar a fazenda? Antes, envie o KML (quatro perguntas que o laudo responde
 GOOGLE (PERFIL DA EMPRESA)
 Pronto para agendar. No Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 08:30: providers gmb, gmbData {"type":"publication"}, imagem google.jpg (1200x900) e o texto abaixo (sem telefone e sem convite para comentar).
 
-Antes de comprar a fazenda, envie o KML.
+Antes de comprar a fazenda, faça a análise da fazenda pelo KML.
 
-Com o perímetro em KML ou KMZ, o ECOKMZ responde às perguntas que pesam na negociação: a área bate com o INCRA e com o CAR? Há embargo ou auto de infração? Houve desmatamento, e em que ano? O que a área produziu nas três últimas safras?
+Com o perímetro em KML ou KMZ, o ECOKMZ responde às perguntas que pesam na negociação: a fazenda tem embargo do Ibama? O CAR e o SIGEF batem com a área? Houve desmatamento, e em que ano? O que a área produziu nas três últimas safras?
 
-O laudo chega em PDF no e-mail, com parecer em semáforo e o que conferir em cada ponto de atenção. A pré-análise não tem custo, e o laudo custa a partir de R$ 250 por área.
+O laudo de análise do imóvel rural chega em PDF no e-mail, com parecer em semáforo e o que conferir em cada ponto de atenção. A pré-análise não tem custo, e o laudo custa a partir de R$ 250 por área.
 
-Por enquanto, para imóveis na Bahia.
+Por enquanto, para imóveis na Bahia, com atendimento em Barreiras, Luís Eduardo Magalhães e em todo o Oeste Baiano.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 

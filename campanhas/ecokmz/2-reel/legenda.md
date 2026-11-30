@@ -1,9 +1,9 @@
-Situação: Pronto, aguardando a data (segundo post da campanha, depois do lançamento)
+Situação: Agendado, publicação automática (Instagram e Google)
 Formato: Reel de 15 s (1080 x 1920, 30 fps, áudio silencioso) + capa + Story
 Também no Google: arte e texto prontos para o Perfil da Empresa; agendar junto com o Reel (ver seção GOOGLE)
 Tipo: serviço (campanha de lançamento)
 Serviço: ECOKMZ, avaliação analítica da fazenda a partir do KML
-Publicação prevista: a definir; Reel às 08:30 e Story às 12:00
+Publicação: 06/12/2026, Reel às 08:30, Story às 12:00 e Google às 08:30
 Chamada: KML
 Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Observação: no Metricool, videoThumbnailUrl com capa.jpg. A capa aparece bem no recorte 4:5 da grade (título e mapa ficam na faixa central). Laudo e tela com dados de exemplo.

@@ -10,8 +10,8 @@ As pastas abaixo estão neste ramo (`publicacoes`). Os links "raw" do GitHub sã
 |---|---|---|---|
 | 27/11 (sex) | Carrossel (5) + Story | Georreferenciamento: divisa certa no campo, no Incra e na matrícula (feed às 11:00, Story às 12:00) | 2026/11/2026-11-29_georreferenciamento-incra |
 | 30/11 (seg) | Carrossel (5) + Story | Alerta: o SEIA para em 07/12, volta prevista em 04/01, atenção ao boleto | 2026/12/2026-12-02_seia-faltam-5-dias (capa: slide-1-30-11.jpg) |
-| 03/12 (qui) | Imagem + Story | Licença: peça a renovação 120 dias antes do vencimento | 2026/11/2026-11-25_renovacao-de-licenca; Story: 2026/11/2026-11-25_story-pergunta-pauta |
-| 06/12 (dom) | Reel | A fazenda vista do alto (sensoriamento remoto) | 2026/12/2026-12-05_fazenda-vista-do-alto (sem o Story do Dia do Solo) |
+| 03/12 (qui) | Carrossel (5) + Story | Lançamento do ECOKMZ: envie o KML e receba a fazenda analisada | campanhas/ecokmz/1-lancamento |
+| 06/12 (dom) | Reel + Story | ECOKMZ: antes de assinar, envie o KML | campanhas/ecokmz/2-reel |
 | 09/12 (qua) | Imagem + Story | Crédito rural: organize a pasta da fazenda; custeio ou investimento | 2026/11/2026-11-17_credito-rural-documentos; Story: 2026/11/2026-11-22_story-credito-custeio-investimento |
 | 11/12 (sex) | Carrossel (5) + Story | Data especial: Dia do Engenheiro, topografia | 2026/12/2026-12-11_topografia |
 | 12/12 (sáb) | Reel + Story | O que fica de pé na fazenda do Cerrado (Reserva Legal e APP); abrir área nativa pede autorização | 2026/11/2026-11-16_reel-app-reserva-legal; Story: 2026/11/2026-11-18_story-supressao-vegetacao |
@@ -34,6 +34,8 @@ As pastas abaixo estão neste ramo (`publicacoes`). Os links "raw" do GitHub sã
 | 26/01 (ter) | Reel + Story | Depois da chuva, o que mudou na fazenda? (vídeo de 6 MB ainda fora do GitHub) | 2027/01/2027-01-22_depois-da-chuva |
 | 29/01 (sex) | a definir | Notícia da semana, feita na véspera com a fonte oficial | — |
 | 31/01 (dom) | Imagem + Story | Data especial: Dia do Engenheiro Ambiental | 2027/01/2027-01-31_dia-do-engenheiro-ambiental |
+| 01/02 (seg) | Imagem + Story | Licença: peça a renovação 120 dias antes do vencimento (veio de 03/12) | 2026/11/2026-11-25_renovacao-de-licenca; Story: 2026/11/2026-11-25_story-pergunta-pauta |
+| 07/02 (dom) | Reel | A fazenda vista do alto (veio de 06/12) | 2026/12/2026-12-05_fazenda-vista-do-alto |
 
 ## Fora da programação (não vão ao ar)
 
@@ -56,7 +58,7 @@ As pastas abaixo estão neste ramo (`publicacoes`). Os links "raw" do GitHub sã
 - Galeria com todas as artes: https://claude.ai/artifact/LZiCVnVxMa2t7tuxwZ1wia
 - Programação automática: toda segunda-feira, às 06:56, uma tarefa confere as notícias na fonte oficial, corrige o que mudou e agenda os dias que faltam nas 3 semanas seguintes. O registro fica em NOTICIAS.md; o padrão das artes, em marca/ESTILO.md.
 
-## Campanha ECOKMZ (pronta em 30/11/2026, aguardando data)
+## Campanha ECOKMZ (agendada em 30/11/2026)
 
 Lançamento do ECOKMZ, o laudo da fazenda a partir do KML. Peças em campanhas/ecokmz, com ilustrações próprias e sem o rótulo "Conteúdo de IA".
 
@@ -65,4 +67,5 @@ Lançamento do ECOKMZ, o laudo da fazenda a partir do KML. Peças em campanhas/e
 | 1 | Carrossel (5) + Story + Google | Envie o KML e receba a fazenda analisada (o que o laudo confere, semáforo, passo a passo e valores) | campanhas/ecokmz/1-lancamento |
 | 2 | Reel de 15 s + Story + Google | Antes de assinar, envie o KML (perguntas que o laudo responde) | campanhas/ecokmz/2-reel |
 
-- Data: decisão do dono da conta em 30/11/2026: a campanha vai ao ar quando o ECOKMZ entrar no site oficial, e ele avisa. Nesse dia: agendar o lançamento e o Reel nos dois dias de serviço seguintes do calendário (feed às 08:30, Story às 12:00 e o par no Google), passar para fevereiro os posts que estavam nesses dias e acrescentar à legenda do lançamento a linha do link na bio, como diz o legenda.md. Não agendar antes do aviso.
+- Agendada em 30/11/2026, a pedido do dono da conta, antes de o ECOKMZ entrar no site oficial: lançamento em 03/12 e Reel em 06/12 (feed às 08:30, Story às 12:00 e o par no Google às 08:30). Os posts de licença (03/12) e do drone (06/12), com o par no Google, passaram para 01/02 e 07/02. As legendas saíram sem a linha do link na bio; quando o ECOKMZ estiver no site, ela pode entrar nos próximos posts.
+- Para enviar a clientes pelo WhatsApp: campanhas/ecokmz/whatsapp (arte 1080 x 1350 e vídeo de 8 s, 1080 x 1920).

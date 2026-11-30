@@ -1,9 +1,9 @@
-Situação: Pronto, aguardando a data de lançamento (o ECOKMZ ainda não está no site oficial em 30/11/2026)
+Situação: Agendado, publicação automática (Instagram e Google)
 Formato: Carrossel de 5 imagens + Story
 Também no Google: arte e texto prontos para o Perfil da Empresa; agendar junto com o post do Instagram (ver seção GOOGLE)
 Tipo: serviço (lançamento)
 Serviço: ECOKMZ, avaliação analítica da fazenda a partir do KML
-Publicação prevista: a definir; feed às 08:30 e Story às 12:00
+Publicação: 03/12/2026, feed às 08:30, Story às 12:00 e Google às 08:30
 Chamada: KML
 Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Observação: valores, prazos e o que o laudo analisa conferidos na página do ECOKMZ (site de teste da Ecoplan, 30/11/2026). Quando o ECOKMZ estiver no site oficial, acrescente à legenda, antes da pergunta: "Envie o arquivo pelo site da Ecoplan: o link está na bio." Ilustrações próprias, desenhadas por código; o laudo e a tela mostram dados de exemplo.

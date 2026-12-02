@@ -139,7 +139,8 @@ def s5():
 .cta .c1{display:flex;align-items:center;gap:16px;font-size:28px;font-weight:600}
 .cta .k{background:#B7DE47;color:#0D3E2B;padding:6px 20px;border-radius:10px;font-size:34px;font-weight:700}
 .cta .c2{font-size:24px;margin-top:16px;color:rgba(255,255,255,.85)}
-.cta .f{font-size:54px;font-weight:700;line-height:1.1}
+.cta .f{font-size:46px;font-weight:700;line-height:1.15}
+.cta .f small{display:inline-block;width:190px;font-size:24px;font-weight:500;color:#B7DE47;letter-spacing:.5px}
 """
     corpo = f"""
 <div class="selo" style="left:64px;top:58px">ECOKMZ · Valores</div>
@@ -153,7 +154,7 @@ def s5():
 <ul><li>até 500 ha<b>R$ 1.000</b></li><li>500 a 1.000 ha<b>R$ 1.500</b></li><li>acima de 1.000 ha<b>R$ 2.000</b></li></ul>
 <p class="x">Tudo do ECOKMZ, mais água, energia, pivôs e custos em 10 anos.</p></div>
 </div>
-<div class="cta"><p class="c1">Comente <span class="k">KML</span></p><p class="c2">ou chame no WhatsApp</p><p class="f">(77) 99971-4185</p></div>
+<div class="cta"><p class="c1">Comente <span class="k">KML</span></p><p class="c2">ou fale com a Ecoplan</p><p class="f"><small>Telefone</small>(77) 3611-2464</p><p class="f"><small>WhatsApp</small>(77) 99971-4185</p></div>
 <p class="rod" style="max-width:640px;font-size:18px">Por enquanto, para imóveis na Bahia. O laudo não substitui vistoria, certidões nem parecer jurídico.</p>
 <img class="logo" src="{LOGO}">"""
     return ("slide-5", W, H, pagina(W, H, corpo, css, seed=90))

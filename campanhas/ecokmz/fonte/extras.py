@@ -10,7 +10,8 @@ CSS_ST = """
 .lst li small{display:block;font-weight:400;font-size:22px;color:rgba(255,255,255,.8)}
 .zap{position:absolute;left:64px}
 .zap p{font-size:28px;color:rgba(255,255,255,.88)}
-.zap b{display:block;font-size:66px;line-height:1.1;font-weight:700}
+.zap b{display:block;font-size:58px;line-height:1.12;font-weight:700}
+.zap b small{display:inline-block;width:225px;font-size:28px;font-weight:500;color:#B7DE47;letter-spacing:.5px}
 .logo-top{position:absolute;left:58px;top:70px;width:200px}
 .fone{position:absolute;width:440px;height:860px;border-radius:58px;background:#081c13;padding:16px;
  box-shadow:0 40px 80px rgba(0,0,0,.5),0 0 0 3px rgba(183,222,71,.35)}
@@ -47,7 +48,7 @@ def story1():
 <li><i>2</i><span>A partir de R$ 250<small>por área</small></span></li>
 <li><i>3</i><span>Laudo em PDF<small>no seu e-mail</small></span></li>
 </ul>
-<div class="zap" style="top:1352px"><p>Chame no WhatsApp</p><b>(77) 99971-4185</b></div>
+<div class="zap" style="top:1352px"><p>Fale com a Ecoplan</p><b><small>Telefone</small>(77) 3611-2464</b><b><small>WhatsApp</small>(77) 99971-4185</b></div>
 <p class="rod" style="bottom:300px;font-size:22px">Por enquanto, para imóveis na Bahia. Tela com dados de exemplo.</p>"""
     return ("story-lancamento", W, H, pagina(W, H, corpo, CSS_ST, seed=101))
 
@@ -70,7 +71,7 @@ def story2():
 <div class="selo" style="left:64px;top:236px">ECOKMZ</div>
 <div class="tit" style="top:316px"><span class="l1">Vai comprar a fazenda?</span><br><span class="l2">Antes, envie o KML.</span></div>
 <ul class="qs" style="top:560px">{li}</ul>
-<div class="zap" style="top:1290px"><p>O laudo responde. Chame no WhatsApp</p><b>(77) 99971-4185</b></div>
+<div class="zap" style="top:1290px"><p>O laudo responde. Fale com a Ecoplan</p><b><small>Telefone</small>(77) 3611-2464</b><b><small>WhatsApp</small>(77) 99971-4185</b></div>
 <p class="rod" style="bottom:300px;font-size:22px">Por enquanto, para imóveis na Bahia. A partir de R$ 250 por área.</p>"""
     return ("story-reel", W, H, pagina(W, H, corpo, css, seed=133))
 

@@ -44,6 +44,14 @@ As pastas abaixo estão neste ramo (`publicacoes`). Os links "raw" do GitHub sã
 - Reel e Story de due diligence (23/12): repetiam as informações do post de 23/11 (imagens de 20 a 30 anos, embargos, obrigações que passam ao comprador).
 - Post antigo de Feliz 2027 (2027 com o zero como pivô): trocado pela arte refeita em 25/11.
 
+## Capas em foto (02/12/2026)
+
+A pedido do dono da conta, o feed volta a alternar foto e arte: o post de serviço das 08:30 sai com capa em foto real e a notícia das 18:00, em arte. As peças do Gemini não mudam.
+
+- Dezembro: 03/12 (campanhas/ecokmz/1-lancamento/slide-1-foto.jpg), 06/12 (campanhas/ecokmz/2-reel/capa-foto.jpg), 11/12 (slide-1-foto.jpg), 18/12 (arte-foto.jpg), 27/12 (slide-1-foto.jpg) e 30/12 (capa-foto.jpg). Os dias 09, 15 e 21/12 já tinham foto.
+- Janeiro: 02/01 (2027-01-07_lei-antidesmatamento-ue/slide-1-foto.jpg), 08/01 (2027-01-13_ana-declaracao-uso-da-agua/arte-foto.jpg), 14/01 (2027-01-25_ibama-rapp/arte-foto.jpg) e 20/01 (2027-01-19_algodao-semeadura/arte-foto.jpg).
+- Gerador: ferramentas/capas_foto/capas.py. Conferência de foto repetida: ferramentas/capas_foto/conferir_repeticao.py.
+
 ## Ajustes de arte em 27/11/2026
 
 - Alerta do SEIA: capa refeita para 30/11 ("Falta 1 semana", calendário de 30/11 a 04/12).

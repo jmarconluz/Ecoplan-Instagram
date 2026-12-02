@@ -15,3 +15,9 @@ A entrega é feita no Portal de Serviços do Ibama.
 Você entrega o RAPP todos os anos? Conte nos comentários.
 Precisa regularizar o cadastro no Ibama antes da entrega? Comente IBAMA ou chame a Ecoplan: (77) 99971-4185.
 Fontes: Ibama (gov.br); Lei nº 6.938/1981, art. 17-C.
+
+## CAPA EM FOTO (02/12/2026)
+
+A pedido do dono da conta, o feed alterna foto e arte: a capa do post passou a ser `arte-foto.jpg`, com foto real (banco de imagens com licença que dispensa crédito) no lugar da ilustração. A arte anterior fica na pasta como reserva.
+
+Texto alternativo: Foto de silos metálicos de grãos, com caminhões graneleiros ao lado, sob céu azul com nuvens. Agenda do Oeste. Ibama: o relatório anual abre em 1º de fevereiro. 1º/02: abre o prazo do RAPP, o relatório anual de atividades do Ibama. 31/03: termina o prazo, com os dados de 1º/01 a 31/12/2026. TCFA: quem entrega, pessoas e empresas sujeitas à taxa. A entrega é feita no Portal de Serviços do Ibama. Fonte: Ibama (gov.br); Lei nº 6.938/1981, art. 17-C.

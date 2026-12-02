@@ -19,3 +19,9 @@ A obrigação é de quem coloca o produto no mercado europeu. Por isso, comprado
 O seu comprador já pediu essas informações? Conte nos comentários.
 Precisa organizar o mapa das áreas de produção, o CAR e o histórico de uso do solo? Comente ORIGEM ou chame a Ecoplan: (77) 99971-4185.
 Fonte: Regulamento (UE) 2023/1115 e Regulamento (UE) 2025/2650.
+
+## CAPA EM FOTO (02/12/2026)
+
+A pedido do dono da conta, o feed alterna foto e arte: a capa do post passou a ser `slide-1-foto.jpg`, com foto real (banco de imagens com licença que dispensa crédito) no lugar da ilustração. A arte anterior fica na pasta como reserva.
+
+Texto alternativo: Foto aérea de colheitadeiras colhendo soja em linhas, em uma lavoura extensa sob céu azul. Agenda do Oeste. Lei antidesmatamento da União Europeia já está em aplicação. Origem: área de produção. Destino: União Europeia. Em aplicação desde 30/12/2026.

@@ -51,3 +51,9 @@ FONTES (conferidas em 25/11/2026)
 - Abapa, decisão do Comitê Técnico Regional do Algodão mantém o calendário da safra 2026/27 (29/01/2026): https://revistacultivar.com.br/noticias/decisao-do-ctr-do-algodao-mantem-calendario-da-safra-2026-27
 - A mesma nota, no Notícias Agrícolas (29/01/2026): https://www.noticiasagricolas.com.br/noticias/algodao/414662-decisao-do-ctr-do-algodao-mantem-calendario-da-safra-2026-2027.amp.html
 - Portaria Adab nº 15, de 18/02/2026 (prorrogação excepcional da safra 2025/26; cita a Portaria nº 077, de 04/09/2025): https://www.legisweb.com.br/legislacao/?id=491131
+
+## CAPA EM FOTO (02/12/2026)
+
+A pedido do dono da conta, o feed alterna foto e arte: a capa do post passou a ser `arte-foto.jpg`, com foto real (banco de imagens com licença que dispensa crédito) no lugar da ilustração. A arte anterior fica na pasta como reserva.
+
+Texto alternativo: Foto de uma lavoura de algodão com os capulhos abertos, sob céu azul com nuvens. Agenda do Oeste. Algodão: a semeadura no Oeste vai até 10/02. Em 20/01, faltam 21 dias para o fim da janela. 21/11: início da semeadura, depois do vazio sanitário. 10/02: fim da semeadura, data-limite no Oeste da Bahia. Adab: quem define o calendário, na Portaria nº 77/2025, de controle do bicudo. Calendário mantido para a safra 2026/27. Fonte: Adab, Portaria nº 77/2025; Abapa, 29/01/2026.

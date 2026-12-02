@@ -54,3 +54,9 @@ TEXTO ALTERNATIVO
 FONTES (conferidas em 25/11/2026)
 - ANA, serviço Fazer a Declaração de Uso de Recursos Hídricos (DURH): https://www.gov.br/ana/pt-br/servicos/fazer-a-declaracao-anual-de-uso-de-recursos-hidricos
 - Resolução ANA nº 188, de 20/03/2024, art. 6º, § 1º (cópia publicada pelo Comitê da Bacia do São Francisco): https://cbhsaofrancisco.org.br/wp-content/uploads/2025/09/Resolucao-ANA-no-188-de-20-de-marco-de-2024.pdf
+
+## CAPA EM FOTO (02/12/2026)
+
+A pedido do dono da conta, o feed alterna foto e arte: a capa do post passou a ser `arte-foto.jpg`, com foto real (banco de imagens com licença que dispensa crédito) no lugar da ilustração. A arte anterior fica na pasta como reserva.
+
+Texto alternativo: Foto aérea de um rio de águas azuis, em curva, entre margens de vegetação. Agenda do Oeste. Outorga da ANA: a declaração de uso da água vai até 31/01. DURH 2027, com os dados do ano-base 2026. Quem declara: quem capta água de rio federal, como o São Francisco, nos casos previstos pela ANA. O que informar: o volume de água captado em cada mês de 2026. Onde enviar: na plataforma Águas Brasil, da ANA. O envio da declaração é feito de 1º a 31 de janeiro. Fonte: ANA (gov.br); Resolução ANA nº 188/2024, art. 6º, § 1º.

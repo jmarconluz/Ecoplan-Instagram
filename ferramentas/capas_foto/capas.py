@@ -35,6 +35,18 @@ CSS = """
 .c2{background:#B7DE47;color:#0D3E2B}
 .tel{position:absolute;left:64px;font-size:40px;font-weight:700;line-height:1.3}
 .tel small{display:inline-block;width:178px;font-size:24px;font-weight:500;color:#B7DE47}
+.lins{position:absolute;left:64px;right:64px}
+.lin{display:grid;grid-template-columns:232px 1fr;align-items:center;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+.lin:last-child{border-bottom:0}
+.lin .k{font-size:60px;font-weight:700;color:#B7DE47;line-height:1}
+.lins.num .lin{grid-template-columns:92px 1fr}
+.lins.num .k{width:62px;height:62px;border-radius:50%;background:#B7DE47;color:#0D3E2B;font-size:32px;
+ display:flex;align-items:center;justify-content:center}
+.lin b{display:block;font-size:33px;font-weight:500;line-height:1.2}
+.lin span{display:block;font-size:24px;color:rgba(255,255,255,.86);line-height:1.35;margin-top:3px}
+.barra{position:absolute;left:64px;right:64px;background:#B7DE47;color:#0D3E2B;font-weight:700;font-size:25px;
+ padding:15px 24px;border-radius:10px}
+.rod{max-width:750px}
 """
 
 
@@ -50,6 +62,13 @@ def pagina(w, h, foto, pos, foto_h, corpo, seed=11):
 def tit(top, linhas, tam=64):
     sp = "<br>".join(f"<span class='{c}'>{t}</span>" for c, t in linhas)
     return f"<div class='tit' style='top:{top}px;font-size:{tam}px'>{sp}</div>"
+
+
+def linhas(top, itens, num=False):
+    """Linhas de informação (chave em destaque, título e apoio) das imagens únicas com foto."""
+    ls = "".join(f"<div class='lin'><div class='k'>{k}</div><div><b>{t}</b><span>{d}</span></div></div>"
+                 for k, t, d in itens)
+    return f"<div class='lins{' num' if num else ''}' style='top:{top}px'>{ls}</div>"
 
 
 ARR = "<p class='arr'>Arraste para o lado <span>→</span></p>"
@@ -101,6 +120,43 @@ PECAS = {
 <div class="selo" style="left:64px;top:250px">Regularização completa</div>
 {tit(900, [("l1", "Regularização completa"), ("l1", "do seu imóvel,"), ("l2", "do cartório ao campo.")], 66)}
 <p class="sub" style="top:1166px">Receita, Incra, cartório, Inema e Ibama. Mais de 35 anos no Oeste Baiano.</p>"""),
+    # 02/01 – lei antidesmatamento da União Europeia, capa do carrossel
+    "eudr-capa": (1080, 1350, "colheita-soja-linhas.jpg", "42% 50%", 900, f"""
+<div class="selo" style="left:64px;top:58px">Agenda do Oeste</div>
+<div class="cont"><b>1</b>/3</div>
+{tit(672, [("l1", "Lei antidesmatamento"), ("l1", "da União Europeia"), ("l2", "já está em aplicação.")], 60)}
+<div class="chips" style="top:948px"><span class="chip">Origem: <b>área de produção</b></span><span class="chip">Destino: <b>União Europeia</b></span></div>
+<p class="nota" style="top:1040px;font-size:25px;color:#fff">Em aplicação desde 30/12/2026.</p>
+{ARR}"""),
+    # 08/01 – ANA, declaração de uso da água (imagem única)
+    "ana-arte": (1080, 1350, "rio-aereo.jpg", "50% 45%", 680, f"""
+<div class="selo" style="left:64px;top:58px">Agenda do Oeste</div>
+{tit(468, [("l1", "Outorga da ANA: a declaração"), ("l2", "de uso da água vai até 31/01.")], 54)}
+<p class="sub" style="top:638px;font-size:25px">DURH 2027, com os dados do ano-base 2026.</p>
+{linhas(692, [("1", "Quem declara", "Quem capta água de rio federal, como o São Francisco, nos casos previstos pela ANA."),
+              ("2", "O que informar", "O volume de água captado em cada mês de 2026."),
+              ("3", "Onde enviar", "Na plataforma Águas Brasil, da ANA.")], num=True)}
+<p class="barra" style="top:1098px">O envio da declaração é feito de 1º a 31 de janeiro.</p>
+<p class="rod">Fonte: ANA (gov.br); Resolução ANA nº 188/2024, art. 6º, § 1º.</p>"""),
+    # 14/01 – Ibama, RAPP (imagem única)
+    "rapp-arte": (1080, 1350, "silos-caminhoes.jpg", "46% 60%", 680, f"""
+<div class="selo" style="left:64px;top:58px">Agenda do Oeste</div>
+{tit(486, [("l1", "Ibama: o relatório anual"), ("l2", "abre em 1º de fevereiro.")], 58)}
+{linhas(686, [("1º/02", "Abre o prazo do RAPP", "O relatório anual de atividades do Ibama."),
+              ("31/03", "Termina o prazo", "Com os dados de 1º/01 a 31/12/2026."),
+              ("TCFA", "Quem entrega", "Pessoas e empresas sujeitas à taxa.")])}
+<p class="barra" style="top:1088px">A entrega é feita no Portal de Serviços do Ibama.</p>
+<p class="rod">Fonte: Ibama (gov.br); Lei nº 6.938/1981, art. 17-C.</p>"""),
+    # 20/01 – algodão, janela de semeadura (imagem única)
+    "algodao-arte": (1080, 1350, "algodao-campo.jpg", "50% 62%", 680, f"""
+<div class="selo" style="left:64px;top:58px">Agenda do Oeste</div>
+{tit(470, [("l1", "Algodão: a semeadura"), ("l2", "no Oeste vai até 10/02.")], 58)}
+<p class="sub" style="top:640px;font-size:25px">Em 20/01, faltam 21 dias para o fim da janela.</p>
+{linhas(694, [("21/11", "Início da semeadura", "Depois do vazio sanitário."),
+              ("10/02", "Fim da semeadura", "Data-limite no Oeste da Bahia."),
+              ("Adab", "Quem define o calendário", "Portaria nº 77/2025, de controle do bicudo.")])}
+<p class="barra" style="top:1092px">Calendário mantido para a safra 2026/27.</p>
+<p class="rod">Fonte: Adab, Portaria nº 77/2025; Abapa, 29/01/2026.</p>"""),
 }
 
 

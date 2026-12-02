@@ -52,6 +52,12 @@ A pedido do dono da conta, o feed volta a alternar foto e arte: o post de servi�
 - Janeiro: 02/01 (2027-01-07_lei-antidesmatamento-ue/slide-1-foto.jpg), 08/01 (2027-01-13_ana-declaracao-uso-da-agua/arte-foto.jpg), 14/01 (2027-01-25_ibama-rapp/arte-foto.jpg) e 20/01 (2027-01-19_algodao-semeadura/arte-foto.jpg).
 - Gerador: ferramentas/capas_foto/capas.py. Conferência de foto repetida: ferramentas/capas_foto/conferir_repeticao.py.
 
+## Revisão com os dados do Metricool (02/12/2026)
+
+- Base: 16 posts e 2 Reels publicados de 03/11 a 30/11/2026. Alcance por post de 13 a 68 contas, nenhum comentário e nenhum salvamento; as fotos com legenda curta tiveram o maior alcance, e os carrosséis, mais visualizações por pessoa.
+- Reels: tempo médio assistido de 2 a 4 segundos; de 73% a 90% do público saiu nos 3 primeiros segundos. O Reel do ECOKMZ (06/12) passou a abrir com a pergunta na tela (reel-v0212b.mp4).
+- Horário: os seguidores estão mais ativos das 10h às 12h e às 18h; às 08h, cerca de metade do pico. Mudança do post de serviço para as 10h proposta ao dono da conta, aguardando resposta.
+
 ## Ajustes de arte em 27/11/2026
 
 - Alerta do SEIA: capa refeita para 30/11 ("Falta 1 semana", calendário de 30/11 a 04/12).

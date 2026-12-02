@@ -7,6 +7,7 @@ Referência para a programação automática. As artes novas seguem o padrão da
 - Feed: 1080 × 1350 px, em JPEG. Pode ser imagem única ou carrossel de até 5 slides, com capa, 3 slides de conteúdo e fechamento com a chamada.
 - Story: 1080 × 1920 px. Reforça o post do dia com outra composição, sem repetir a arte do feed.
 - Reel: só quando houver vídeo de verdade; a capa vai em JPEG.
+- Reel, abertura: a pergunta ou a frase principal aparece desde o primeiro quadro, sem tela vazia nem abertura só com a logo. Nos Reels de novembro, de 73% a 90% do público saiu nos 3 primeiros segundos e o tempo médio assistido ficou entre 2 e 4 segundos (dados do Metricool, conferidos em 02/12/2026).
 
 ## Cores e letras
 

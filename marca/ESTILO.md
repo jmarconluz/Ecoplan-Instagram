@@ -18,9 +18,12 @@ Referência para a programação automática. As artes novas seguem o padrão da
 
 ## Imagem
 
-- Ilustração própria, desenhada para a peça: lavoura, pivô, sede, silos, cerca, vereda, cerrado e outros elementos do Oeste. Pessoas identificáveis não entram.
-- Não entra imagem de terceiros, foto de banco de imagens, figura pública, marca de outra empresa, nem personagem.
-- Nunca repita arte, cena ou imagem já usada. Compare cada arte nova com todas as imagens deste ramo, por hash perceptivo (dHash) e também a olho.
+- Alternância foto e arte no feed (pedido do dono da conta em 02/12/2026, para sempre): o post de serviço das 08:30 sai com capa em foto real e a notícia das 18:00 sai em arte, para o feed alternar foto e arte como sempre foi. As peças refeitas pelo Gemini ficam como estão. Datas especiais seguem a peça aprovada.
+- Capa com foto: a foto ocupa a parte de cima, limpa, só com o selo; o título entra na faixa de transição para o verde-escuro, com o texto de apoio e a logo embaixo. Gerador: ferramentas/capas_foto/capas.py (foto com no máximo 1,2× de ampliação, para não perder nitidez). Nos Reels, a mesma capa em 1080 × 1920.
+- Foto real só de alto padrão, no nível das fotos do site da Ecoplan, com licença que dispensa crédito (Unsplash, Pexels ou Wikimedia em domínio público/CC0). Não se cita a fonte da foto. Nunca dizer nem sugerir que a foto é de cliente, da Bahia ou da notícia. Pessoas identificáveis não entram.
+- Os slides internos, os Stories e as notícias seguem em ilustração própria, desenhada para a peça: lavoura, pivô, sede, silos, cerca, vereda, cerrado e outros elementos do Oeste.
+- Não entra figura pública, marca de outra empresa nem personagem.
+- Nunca repita arte, cena ou imagem já usada. Compare cada arte nova com todas as imagens deste ramo, por hash perceptivo (dHash) e também a olho. Para foto, use ferramentas/capas_foto/conferir_repeticao.py <pasta das fotos candidatas> (SIFT: acima de ~100 pontos em comum é foto já usada, mesmo recortada).
 
 ## Logo
 

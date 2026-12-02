@@ -38,7 +38,7 @@ CSS = """
 .fim .pro{font-size:28px;margin-top:20px;color:rgba(255,255,255,.85)}
 .fim .cta{margin-top:70px;font-size:34px;font-weight:600;display:flex;align-items:center;gap:16px}
 .fim .cta span{background:#B7DE47;color:#0D3E2B;padding:6px 22px;border-radius:12px;font-size:40px;font-weight:700}
-.fim .z{font-size:30px;margin-top:18px;color:rgba(255,255,255,.85)}.fim .z b{display:block;font-size:76px;color:#fff;line-height:1.1}
+.fim .z{font-size:30px;margin-top:18px;color:rgba(255,255,255,.85)}.fim .z b{display:block;font-size:64px;color:#fff;line-height:1.14}.fim .z b small{display:inline-block;width:240px;font-size:30px;font-weight:500;color:#B7DE47}
 .nota{position:absolute;left:64px;top:1600px;font-size:22px;color:rgba(255,255,255,.75)}
 .kml-linha{stroke-dasharray:100;animation:desenha 15s linear both}
 @keyframes desenha{0%{stroke-dashoffset:100}25%{stroke-dashoffset:100}36%{stroke-dashoffset:0}100%{stroke-dashoffset:0}}
@@ -75,7 +75,7 @@ def html():
 <div class="t t5"><span class="l1">Pré-análise</span><br><span class="l2">sem custo.</span></div>
 <div class="fim fims"><p class="preco">A partir de<b>R$ 250</b>por área</p>
 <p class="pro">ECOKMZPRO, com água, energia e irrigação: de R$&nbsp;1.000 a R$&nbsp;2.000.</p>
-<p class="cta">Comente <span>KML</span></p><p class="z">ou chame no WhatsApp<b>(77) 99971-4185</b></p></div>
+<p class="cta">Comente <span>KML</span></p><p class="z">ou fale com a Ecoplan<b><small>Telefone</small>(77) 3611-2464</b><b><small>WhatsApp</small>(77) 99971-4185</b></p></div>
 <p class="nota fims">Por enquanto, para imóveis na Bahia.</p>"""
     return pagina(W, H, corpo, CSS + CSS_LAUDO + "".join(anim), seed=140)
 

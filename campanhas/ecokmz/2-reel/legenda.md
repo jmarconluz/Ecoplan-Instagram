@@ -59,3 +59,4 @@ FONTES (conferidas em 30/11/2026)
 - Publicação em 06/12 às 10:00 (antes, 08:30), no Instagram e no Google; Story às 12:00.
 - Legenda: a linha "Envie este vídeo para quem precisa." entra antes da chamada "Comente <PALAVRA>", no lugar da pergunta para os comentários (teste aprovado pelo dono da conta).
 - Vídeo: reel-v0312.mp4, com a trilha instrumental própria "campo-aberto" (ferramentas/trilha/trilha.py).
+- Trilha retirada em 03/12/2026 (o dono da conta não gostou do áudio): o vídeo agendado voltou a ser o sem som, reel-v0212b.mp4.

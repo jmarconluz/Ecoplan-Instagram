@@ -18,3 +18,4 @@ Fonte: Lei nº 12.651/2012 (Código Florestal), arts. 4º, 12 e 61-A.
 - Legenda: a linha "Envie este vídeo para quem precisa." entra antes da chamada "Comente <PALAVRA>", no lugar da pergunta para os comentários (teste aprovado pelo dono da conta).
 - Vídeo: reel-v0312.mp4, com a trilha instrumental própria "beira-rio" (ferramentas/trilha/trilha.py).
 - O cartão final do vídeo passou a trazer o telefone fixo primeiro e o WhatsApp depois.
+- Trilha retirada em 03/12/2026 (o dono da conta não gostou do áudio): o vídeo agendado voltou a ser o sem som, reel-v0312-sem-som.mp4.

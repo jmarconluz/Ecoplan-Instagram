@@ -3,7 +3,7 @@ Formato: Carrossel de 5 imagens + Story
 Também no Google: arte e texto prontos para o Perfil da Empresa; agendar junto com o post do Instagram (ver seção GOOGLE)
 Tipo: serviço
 Serviço: Receita Federal: laudo de avaliação do VTN e apoio no ITR
-Publicação prevista: 04/01/2027, feed às 08:30 e Story às 12:00
+Publicação prevista: 04/01/2027, feed às 10:00 e Story às 12:00
 Chamada: ITR
 Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Arte do feed (slide-1.jpg): versão refinada no Gemini, aprovada pelo dono da conta em 27/11/2026, ajustada para 1080 × 1350 e trocada no Metricool. Story e versão do Google seguem com a arte anterior. O arquivo original do Gemini está em gemini-original.png.
@@ -19,7 +19,7 @@ O laudo de avaliação do VTN dá base técnica ao valor declarado. Ele segue a 
 
 O ITR de 2027 já tem data de referência: o fato gerador e o VTN são os de 1º de janeiro.
 
-Você já passou por essa situação? Conte nos comentários.
+Envie este post para quem precisa.
 
 A Ecoplan voltou do recesso e está atendendo. Comente ITR ou chame no WhatsApp: (77) 99971-4185.
 
@@ -29,7 +29,7 @@ STORY (12:00, sem texto de legenda)
 Segunda-feira, 8h10: a Receita questionou o valor da terra no ITR
 
 GOOGLE (PERFIL DA EMPRESA)
-Pronto para agendar. No Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 08:30: providers gmb, gmbData {"type":"publication"}, imagem google.jpg (1200x900) e o texto abaixo, conferido com a legenda final.
+Pronto para agendar. No Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 10:00: providers gmb, gmbData {"type":"publication"}, imagem google.jpg (1200x900) e o texto abaixo, conferido com a legenda final.
 Texto (a legenda adaptada: sem telefone, que o Google recusa no texto do post, e sem convite para comentar):
 
 Quando a Receita Federal questiona o valor da terra declarado no ITR, o produtor precisa mostrar de onde veio esse valor.
@@ -55,3 +55,8 @@ FONTES (conferidas em 25/11/2026)
 - Lei nº 9.393/1996 (ITR): https://www.planalto.gov.br/ccivil_03/leis/l9393.htm (arts. 1º, 8º, 10, 14, 20 e 21)
 - Lei nº 6.496/1977 (ART): https://www.planalto.gov.br/ccivil_03/leis/l6496.htm
 - ABNT NBR 14.653-3, avaliação de imóveis rurais (norma técnica)
+
+## AJUSTES DE 03/12/2026
+
+- Publicação em 05/01 às 10:00 (antes, 08:30), no Instagram e no Google; Story às 12:00.
+- Legenda: a linha "Envie este post para quem precisa." entra antes da chamada "Comente <PALAVRA>", no lugar da pergunta para os comentários (teste aprovado pelo dono da conta).

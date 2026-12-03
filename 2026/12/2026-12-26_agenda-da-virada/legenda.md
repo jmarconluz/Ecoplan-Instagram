@@ -2,7 +2,7 @@ Situação: Condicional: conferir a pauta e os dados na véspera antes de agenda
 Formato: Carrossel de 4 imagens + Story
 Também no Google: arte e texto prontos para o Perfil da Empresa; agendar junto com o post do Instagram, se a pauta for usada (ver seção GOOGLE)
 Tipo: notícia
-Publicação prevista: 26/12/2026, feed às 08:30 e Story às 12:00
+Publicação prevista: 26/12/2026, feed às 10:00 e Story às 12:00
 Chamada: LICENÇA
 Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Observação: Conferir em 25/12: prorrogação do calendário pela Adab, a data do novo SEIA no Inema e a data de 04/01/2027 no Manual de Crédito Rural. Se surgir notícia maior entre 20 e 25/12, ela tem prioridade. As peças são ilustrações próprias, do amanhecer à noite.
@@ -29,7 +29,7 @@ STORY (12:00, sem texto de legenda)
 Soja: plantio até 31/12, cadastro até 15/01
 
 GOOGLE (PERFIL DA EMPRESA)
-Pronto para agendar. Se esta pauta for usada, agende também no Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 08:30: providers gmb, gmbData {"type":"publication"}, imagem google.jpg (1200x900) e o texto abaixo, conferido com a legenda final. Se a pauta mudar, faça nova arte horizontal e novo texto no mesmo padrão.
+Pronto para agendar. Se esta pauta for usada, agende também no Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 10:00: providers gmb, gmbData {"type":"publication"}, imagem google.jpg (1200x900) e o texto abaixo, conferido com a legenda final. Se a pauta mudar, faça nova arte horizontal e novo texto no mesmo padrão.
 Texto (a legenda adaptada: sem telefone, que o Google recusa no texto do post, e sem convite para comentar):
 
 Virada de ano no Oeste da Bahia: quatro datas para anotar.
@@ -58,3 +58,8 @@ FONTES (conferidas em 20/11/2026)
 - Adab, Portaria nº 040/2026, arts. 3º e 10 (cópia publicada pela Aiba): https://aiba.org.br/wp-content/uploads/2026/05/adab-portaria-n40-20.05.2026.pdf
 - Inema, novo SEIA, notícia de 16/11/2026: https://www.ba.gov.br/inema/noticias/2026-11/93951/novo-seia-tera-29-modulos-para-integrar-servicos-e-aprimorar-gestao
 - Banco Central, Resolução CMN nº 5.303/2026 (MCR 2-9, itens 17 e 18): https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5303
+
+## AJUSTES DE 03/12/2026
+
+- Publicação em 27/12 às 10:00 (antes, 08:30), no Instagram e no Google; Story às 12:00.
+- Legenda: a linha "Envie este post para quem precisa." entra antes da chamada "Comente <PALAVRA>", no lugar da pergunta para os comentários (teste aprovado pelo dono da conta).

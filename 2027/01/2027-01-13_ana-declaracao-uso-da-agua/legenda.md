@@ -2,7 +2,7 @@ Situação: Condicional: conferir a pauta e os dados na véspera antes de agenda
 Formato: Imagem única + Story
 Também no Google: arte e texto prontos para o Perfil da Empresa; agendar junto com o post do Instagram, se a pauta for usada (ver seção GOOGLE)
 Tipo: notícia
-Publicação prevista: 13/01/2027, feed às 08:30 e Story às 12:00
+Publicação prevista: 13/01/2027, feed às 10:00 e Story às 12:00
 Chamada: OUTORGA
 Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Observação: Troca de 25/11/2026: substitui a pauta do cadastro da soja na Adab, já anunciada na agenda de 26/12. Prazo conferido em 25/11/2026 na página de serviços da ANA (gov.br) e na Resolução ANA nº 188/2024, art. 6º, § 1º. Conferir em 12/01 se a ANA manteve o prazo de 31/01. A declaração mudou de nome: a antiga DAURH hoje é a DURH. Nem toda outorga da ANA está obrigada: a resolução define os casos por região e por volume. As barras do painel são ilustração, sem dado real.
@@ -19,7 +19,7 @@ Nos rios estaduais, como o Rio Grande e o Rio Corrente, a outorga é do Inema e 
 
 Onde há cobrança pelo uso da água, a declaração pode ser usada no cálculo do valor devido.
 
-Você capta água de rio federal? Conte nos comentários.
+Envie este post para quem precisa.
 
 Precisa de ajuda com a outorga ou com a declaração? Comente OUTORGA ou chame a Ecoplan: (77) 99971-4185.
 
@@ -29,7 +29,7 @@ STORY (12:00, sem texto de legenda)
 Outorga da ANA: declaração de uso da água até 31/01
 
 GOOGLE (PERFIL DA EMPRESA)
-Pronto para agendar. No Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 08:30: providers gmb, gmbData {"type":"publication"}, imagem google.jpg (1200x900) e o texto abaixo, conferido com a legenda final.
+Pronto para agendar. No Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 10:00: providers gmb, gmbData {"type":"publication"}, imagem google.jpg (1200x900) e o texto abaixo, conferido com a legenda final.
 Texto (a legenda adaptada: sem telefone, que o Google recusa no texto do post, e sem convite para comentar):
 
 Tem outorga da ANA? A declaração anual de uso da água vai até 31 de janeiro de 2027.
@@ -60,3 +60,8 @@ FONTES (conferidas em 25/11/2026)
 A pedido do dono da conta, o feed alterna foto e arte: a capa do post passou a ser `arte-foto.jpg`, com foto real (banco de imagens com licença que dispensa crédito) no lugar da ilustração. A arte anterior fica na pasta como reserva.
 
 Texto alternativo: Foto aérea de um rio de águas azuis, em curva, entre margens de vegetação. Agenda do Oeste. Outorga da ANA: a declaração de uso da água vai até 31/01. DURH 2027, com os dados do ano-base 2026. Quem declara: quem capta água de rio federal, como o São Francisco, nos casos previstos pela ANA. O que informar: o volume de água captado em cada mês de 2026. Onde enviar: na plataforma Águas Brasil, da ANA. O envio da declaração é feito de 1º a 31 de janeiro. Fonte: ANA (gov.br); Resolução ANA nº 188/2024, art. 6º, § 1º.
+
+## AJUSTES DE 03/12/2026
+
+- Publicação em 08/01 às 10:00 (antes, 08:30), no Instagram e no Google; Story às 12:00.
+- Legenda: a linha "Envie este post para quem precisa." entra antes da chamada "Comente <PALAVRA>", no lugar da pergunta para os comentários (teste aprovado pelo dono da conta).

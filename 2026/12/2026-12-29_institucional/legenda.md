@@ -1,9 +1,9 @@
 Situação: Agendado, publicação automática
 Formato: Reel de 15,9 s, com capa + Story
-Também no Google: atualização no Perfil da Empresa, 29/12/2026 às 08:30 (ver seção GOOGLE)
+Também no Google: atualização no Perfil da Empresa, 29/12/2026 às 10:00 (ver seção GOOGLE)
 Tipo: serviço
 Serviço: Institucional: regularização completa do imóvel, do cartório ao campo
-Publicação prevista: 29/12/2026, feed às 08:30 e Story às 12:00
+Publicação prevista: 29/12/2026, feed às 10:00 e Story às 12:00
 Chamada: REGULARIZAR
 Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Observação: As cenas são ilustrações próprias e o vídeo avisa isso no cartão final.
@@ -31,7 +31,7 @@ STORY (12:00, sem texto de legenda)
 Entre em 2027 sem pendências
 
 GOOGLE (PERFIL DA EMPRESA)
-Agendado no Metricool, marca "Ecoplan" (Perfil da Empresa no Google), para 29/12/2026 às 08:30, publicação automática.
+Agendado no Metricool, marca "Ecoplan" (Perfil da Empresa no Google), para 29/12/2026 às 10:00, publicação automática.
 Tipo: atualização (publication), com a imagem google.jpg (1200x900, formato 4:3 do Google).
 Texto (a legenda adaptada: sem telefone, que o Google recusa no texto do post, e sem convite para comentar):
 
@@ -57,3 +57,9 @@ TEXTO ALTERNATIVO
 
 FONTES (conferidas em 20/11/2026)
 - Base da Ecoplan: portarias de outorga e de ASV no Diário Oficial da Bahia, 11/2016 a 11/2026: https://github.com/jmarconluz/base-inema-oeste/blob/main/dados/resumo.md
+
+## AJUSTES DE 03/12/2026
+
+- Publicação em 30/12 às 10:00 (antes, 08:30), no Instagram e no Google; Story às 12:00.
+- Legenda: a linha "Envie este vídeo para quem precisa." entra antes da chamada "Comente <PALAVRA>", no lugar da pergunta para os comentários (teste aprovado pelo dono da conta).
+- Vídeo: reel-v0312.mp4, com a trilha instrumental própria "porteira" (ferramentas/trilha/trilha.py).

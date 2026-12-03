@@ -11,3 +11,10 @@ Fora da Amazônia Legal, a Reserva Legal é de 20% da área do imóvel. Rio com 
 Quer saber como fica no seu? Comente RESERVA ou chame a Ecoplan: (77) 99971-4185.
 
 Fonte: Lei nº 12.651/2012 (Código Florestal), arts. 4º, 12 e 61-A.
+
+## AJUSTES DE 03/12/2026
+
+- Publicação em 12/12 às 10:00 (antes, 08:30), no Instagram e no Google; Story às 12:00.
+- Legenda: a linha "Envie este vídeo para quem precisa." entra antes da chamada "Comente <PALAVRA>", no lugar da pergunta para os comentários (teste aprovado pelo dono da conta).
+- Vídeo: reel-v0312.mp4, com a trilha instrumental própria "beira-rio" (ferramentas/trilha/trilha.py).
+- O cartão final do vídeo passou a trazer o telefone fixo primeiro e o WhatsApp depois.

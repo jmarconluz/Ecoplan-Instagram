@@ -3,7 +3,7 @@ Formato: Carrossel de 5 imagens + Story
 Também no Google: arte e texto prontos para o Perfil da Empresa; agendar junto com o post do Instagram (ver seção GOOGLE)
 Tipo: serviço
 Serviço: Multas e embargos: defesa de auto de infração ambiental e pedido de desembargo
-Publicação prevista: 16/01/2027, feed às 08:30 e Story às 12:00
+Publicação prevista: 16/01/2027, feed às 10:00 e Story às 12:00
 Chamada: DEFESA
 Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Arte do feed (slide-1.jpg): versão refinada no Gemini, aprovada pelo dono da conta em 27/11/2026, ajustada para 1080 × 1350 e trocada no Metricool. Story e versão do Google seguem com a arte anterior. O arquivo original do Gemini está em gemini-original.png.
@@ -31,7 +31,7 @@ STORY (12:00, sem texto de legenda)
 Acontece no campo: a fiscalização deixou um auto de infração
 
 GOOGLE (PERFIL DA EMPRESA)
-Pronto para agendar. No Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 08:30: providers gmb, gmbData {"type":"publication"}, imagem google.jpg (1200x900) e o texto abaixo, conferido com a legenda final.
+Pronto para agendar. No Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 10:00: providers gmb, gmbData {"type":"publication"}, imagem google.jpg (1200x900) e o texto abaixo, conferido com a legenda final.
 Texto (a legenda adaptada: sem telefone, que o Google recusa no texto do post, e sem convite para comentar):
 
 Recebeu um auto de infração ambiental? A partir da ciência do auto, o prazo da defesa já está contando.
@@ -60,3 +60,8 @@ TEXTO ALTERNATIVO
 FONTES (conferidas em 25/11/2026)
 - Lei nº 9.605/1998, art. 71, I: https://www.planalto.gov.br/ccivil_03/leis/l9605.htm
 - Decreto nº 6.514/2008, art. 15-B (texto atualizado): https://www2.camara.leg.br/legin/fed/decret/2008/decreto-6514-22-julho-2008-578464-normaatualizada-pe.html
+
+## AJUSTES DE 03/12/2026
+
+- Publicação em 17/01 às 10:00 (antes, 08:30), no Instagram e no Google; Story às 12:00.
+- Legenda: a linha "Envie este post para quem precisa." entra antes da chamada "Comente <PALAVRA>", no lugar da pergunta para os comentários (teste aprovado pelo dono da conta).

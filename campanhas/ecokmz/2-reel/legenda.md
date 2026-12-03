@@ -3,7 +3,7 @@ Formato: Reel de 15 s (1080 x 1920, 30 fps, áudio silencioso) + capa + Story
 Também no Google: arte e texto prontos para o Perfil da Empresa; agendar junto com o Reel (ver seção GOOGLE)
 Tipo: serviço (campanha de lançamento)
 Serviço: ECOKMZ, avaliação analítica da fazenda a partir do KML
-Publicação: 06/12/2026, Reel às 08:30, Story às 12:00 e Google às 08:30
+Publicação: 06/12/2026, Reel às 10:00, Story às 12:00 e Google às 10:00
 Chamada: KML
 Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Observação: no Metricool, videoThumbnailUrl com capa.jpg. A capa aparece bem no recorte 4:5 da grade (título e mapa ficam na faixa central). Laudo e tela com dados de exemplo.
@@ -20,7 +20,7 @@ A pré-análise não tem custo: você sabe o valor antes de pagar. O ECOKMZ cust
 
 Por enquanto, para imóveis na Bahia.
 
-Qual dessas perguntas pesa mais na sua decisão? Conte nos comentários.
+Envie este vídeo para quem precisa.
 
 Vai negociar uma área? Comente KML ou chame no WhatsApp: (77) 99971-4185.
 
@@ -34,7 +34,7 @@ STORY (12:00, sem texto de legenda)
 Vai comprar a fazenda? Antes, envie o KML (quatro perguntas que o laudo responde).
 
 GOOGLE (PERFIL DA EMPRESA)
-Pronto para agendar. No Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 08:30: providers gmb, gmbData {"type":"publication"}, imagem google.jpg (1200x900) e o texto abaixo (sem telefone e sem convite para comentar).
+Pronto para agendar. No Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 10:00: providers gmb, gmbData {"type":"publication"}, imagem google.jpg (1200x900) e o texto abaixo (sem telefone e sem convite para comentar).
 
 Antes de comprar a fazenda, faça a análise da fazenda pelo KML.
 
@@ -53,3 +53,9 @@ TEXTO ALTERNATIVO
 
 FONTES (conferidas em 30/11/2026)
 - Página do ECOKMZ no site de teste da Ecoplan (https://claude.ai/artifact/P7P581A9Wxfugx7jMAXgyk).
+
+## AJUSTES DE 03/12/2026
+
+- Publicação em 06/12 às 10:00 (antes, 08:30), no Instagram e no Google; Story às 12:00.
+- Legenda: a linha "Envie este vídeo para quem precisa." entra antes da chamada "Comente <PALAVRA>", no lugar da pergunta para os comentários (teste aprovado pelo dono da conta).
+- Vídeo: reel-v0312.mp4, com a trilha instrumental própria "campo-aberto" (ferramentas/trilha/trilha.py).

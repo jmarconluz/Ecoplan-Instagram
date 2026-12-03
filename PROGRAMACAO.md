@@ -46,11 +46,19 @@ As pastas abaixo estão neste ramo (`publicacoes`). Os links "raw" do GitHub sã
 
 ## Capas em foto (02/12/2026)
 
-A pedido do dono da conta, o feed volta a alternar foto e arte: o post de serviço das 08:30 sai com capa em foto real e a notícia das 18:00, em arte. As peças do Gemini não mudam.
+A pedido do dono da conta, o feed volta a alternar foto e arte: o post de serviço (às 10:00 desde 03/12/2026) sai com capa em foto real e a notícia das 18:00, em arte. As peças do Gemini não mudam.
 
 - Dezembro: 03/12 (campanhas/ecokmz/1-lancamento/slide-1-foto.jpg), 06/12 (campanhas/ecokmz/2-reel/capa-foto.jpg), 11/12 (slide-1-foto.jpg), 18/12 (arte-foto.jpg), 27/12 (slide-1-foto.jpg) e 30/12 (capa-foto.jpg). Os dias 09, 15 e 21/12 já tinham foto.
 - Janeiro: 02/01 (2027-01-07_lei-antidesmatamento-ue/slide-1-foto.jpg), 08/01 (2027-01-13_ana-declaracao-uso-da-agua/arte-foto.jpg), 14/01 (2027-01-25_ibama-rapp/arte-foto.jpg) e 20/01 (2027-01-19_algodao-semeadura/arte-foto.jpg).
 - Gerador: ferramentas/capas_foto/capas.py. Conferência de foto repetida: ferramentas/capas_foto/conferir_repeticao.py.
+
+## Mudanças de 03/12/2026 (aprovadas pelo dono da conta: "pode as três")
+
+- Horário: os posts de serviço dos dias regulares passaram das 08:30 para as 10:00, no Instagram e no Google, de 03/12/2026 a 23/01/2027 (17 dias). Story às 12:00 e notícia às 18:00 não mudam. Datas especiais (11/12, 24/12, 25/12, 01/01 e 31/01) continuam às 08:30.
+- Chamada: nos posts de serviço, a pergunta com "Conte nos comentários" deu lugar a "Envie este post para quem precisa." (nos Reels, "este vídeo"). Ficaram sem a linha o comunicado de 18/12 e a foto de 21/12, que mantém a pergunta.
+- Reels com trilha instrumental própria (ferramentas/trilha/trilha.py): 06/12, campo-aberto (campanhas/ecokmz/2-reel/reel-v0312.mp4); 12/12, beira-rio (2026/11/2026-11-16_reel-app-reserva-legal/reel-v0312.mp4); 30/12, porteira (2026/12/2026-12-29_institucional/reel-v0312.mp4).
+- Reel de 12/12: o cartão final trazia só o WhatsApp; agora traz o telefone fixo primeiro e o WhatsApp depois.
+- Dias 26/01 e 29/01: ainda sem post de serviço; entram pela programação automática semanal, às 10:00.
 
 ## Revisão com os dados do Metricool (02/12/2026)
 

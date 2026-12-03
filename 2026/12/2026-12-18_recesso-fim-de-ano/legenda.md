@@ -1,8 +1,8 @@
 Situação: Agendado, publicação automática
 Formato: Imagem única + Story
-Também no Google: atualização no Perfil da Empresa, 18/12/2026 às 08:30 (ver seção GOOGLE)
+Também no Google: atualização no Perfil da Empresa, 18/12/2026 às 10:00 (ver seção GOOGLE)
 Tipo: data especial (comunicado de recesso)
-Publicação prevista: 18/12/2026, feed às 08:30 e Story às 12:00
+Publicação prevista: 18/12/2026, feed às 10:00 e Story às 12:00
 Chamada: nenhuma na legenda; WhatsApp (77) 99971-4185 na arte
 Marcar como feito com IA: não (arte tipográfica, sem foto nem ilustração)
 
@@ -20,7 +20,7 @@ STORY (12:00, sem texto de legenda)
 Voltamos em 4 de janeiro
 
 GOOGLE (PERFIL DA EMPRESA)
-Agendado no Metricool, marca "Ecoplan" (Perfil da Empresa no Google), para 18/12/2026 às 08:30, publicação automática.
+Agendado no Metricool, marca "Ecoplan" (Perfil da Empresa no Google), para 18/12/2026 às 10:00, publicação automática.
 Tipo: atualização (publication), com a imagem google.jpg (1200x900, formato 4:3 do Google).
 Texto: o mesmo da LEGENDA acima. Sem telefone no texto nem na arte: o perfil do Google já mostra o contato e o botão de ligar.
 
@@ -31,3 +31,8 @@ TEXTO ALTERNATIVO
 
 OBSERVAÇÃO
 Pedido do dono da conta em 21/11/2026: post para 18/12, dia em que o escritório encerra as atividades do ano, com retorno em 04/01/2027. Post de mensagem, fora do ritmo de 3 dias, sem oferta de serviço. Em 21/11/2026, a pedido do dono da conta, saiu das artes e da legenda o aviso sobre as mensagens recebidas no recesso. No mesmo dia, também a pedido do dono da conta, o comunicado foi agendado no Perfil da Empresa no Google pelo Metricool, com arte horizontal própria.
+
+## AJUSTES DE 03/12/2026
+
+- Publicação em 18/12 às 10:00 (antes, 08:30), no Instagram e no Google; Story às 12:00.
+- Chamada: comunicado, sem a linha "Envie este post".

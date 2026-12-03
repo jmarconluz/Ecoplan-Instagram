@@ -3,7 +3,7 @@ Formato: Carrossel de 5 imagens + Story
 Também no Google: arte e texto prontos para o Perfil da Empresa; agendar junto com o post do Instagram (ver seção GOOGLE)
 Tipo: serviço (lançamento)
 Serviço: ECOKMZ, avaliação analítica da fazenda a partir do KML
-Publicação: 03/12/2026, feed às 08:30, Story às 12:00 e Google às 08:30
+Publicação: 03/12/2026, feed às 10:00, Story às 12:00 e Google às 10:00
 Chamada: KML
 Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Observação: valores, prazos e o que o laudo analisa conferidos na página do ECOKMZ (site de teste da Ecoplan, 30/11/2026). Quando o ECOKMZ estiver no site oficial, acrescente à legenda, antes da pergunta: "Envie o arquivo pelo site da Ecoplan: o link está na bio." Ilustrações próprias, desenhadas por código; o laudo e a tela mostram dados de exemplo.
@@ -23,7 +23,7 @@ ECOKMZPRO: de R$ 1.000 a R$ 2.000 por laudo, com água, energia e irrigação.
 
 Por enquanto, para imóveis na Bahia, com atendimento em Barreiras, Luís Eduardo Magalhães e em todo o Oeste Baiano. O laudo usa bases públicas e imagens de satélite e não substitui vistoria, certidões nem parecer jurídico.
 
-Você costuma pedir o KML da área antes de fechar negócio? Conte nos comentários.
+Envie este post para quem precisa.
 
 Quer a análise da sua fazenda? Comente KML ou chame no WhatsApp: (77) 99971-4185.
 
@@ -40,7 +40,7 @@ STORY (12:00, sem texto de legenda)
 Novo: o laudo da fazenda pelo KML (tela de envio, pré-análise sem custo, a partir de R$ 250 por área, laudo em PDF no e-mail).
 
 GOOGLE (PERFIL DA EMPRESA)
-Pronto para agendar. No Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 08:30: providers gmb, gmbData {"type":"publication"}, imagem google.jpg (1200x900) e o texto abaixo (sem telefone e sem convite para comentar).
+Pronto para agendar. No Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 10:00: providers gmb, gmbData {"type":"publication"}, imagem google.jpg (1200x900) e o texto abaixo (sem telefone e sem convite para comentar).
 
 Análise de fazendas pelo KML: chegou o ECOKMZ, da Ecoplan.
 
@@ -65,3 +65,8 @@ TEXTO ALTERNATIVO
 
 FONTES (conferidas em 30/11/2026)
 - Página do ECOKMZ no site de teste da Ecoplan (https://claude.ai/artifact/P7P581A9Wxfugx7jMAXgyk): valores por faixa de área, o que o laudo analisa, passo a passo e limites do laudo.
+
+## AJUSTES DE 03/12/2026
+
+- Publicação em 03/12 às 10:00 (antes, 08:30), no Instagram e no Google; Story às 12:00.
+- Legenda: a linha "Envie este post para quem precisa." entra antes da chamada "Comente <PALAVRA>", no lugar da pergunta para os comentários (teste aprovado pelo dono da conta).

@@ -21,3 +21,8 @@ Fonte: Lei nº 12.651/2012 (Código Florestal), art. 78-A, na redação da Lei n
 
 Fontes consultadas:
 - https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/L13295.htm (texto do art. 78-A)
+
+## AJUSTES DE 03/12/2026
+
+- Publicação em 09/12 às 10:00 (antes, 08:30), no Instagram e no Google; Story às 12:00.
+- Legenda: a linha "Envie este post para quem precisa." entra antes da chamada "Comente <PALAVRA>", no lugar da pergunta para os comentários (teste aprovado pelo dono da conta).

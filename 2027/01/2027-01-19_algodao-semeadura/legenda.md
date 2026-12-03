@@ -2,7 +2,7 @@ Situação: Condicional: conferir a pauta e os dados na véspera antes de agenda
 Formato: Imagem única + Story
 Também no Google: arte e texto prontos para o Perfil da Empresa; agendar junto com o post do Instagram, se a pauta for usada (ver seção GOOGLE)
 Tipo: notícia
-Publicação prevista: 19/01/2027, feed às 08:30 e Story às 12:00
+Publicação prevista: 19/01/2027, feed às 10:00 e Story às 12:00
 Chamada: SAFRA
 Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Observação: Troca de 25/11/2026: substitui a pauta do crédito rural (Resolução CMN nº 5.303/2026), já anunciada na agenda de 26/12. Datas conferidas em 25/11/2026 em nota da Abapa de 29/01/2026 (decisão do Comitê Técnico Regional do Algodão para a safra 2026/27, de acordo com a Portaria Adab nº 77/2025); o texto da portaria não foi aberto nesta sessão. Conferir em 18/01, no site da Adab, se houve portaria nova: em 2025 e em 2026, a agência prorrogou o prazo, em caráter excepcional, para áreas irrigadas.
@@ -17,7 +17,7 @@ Para a safra 2026/27, o comitê técnico regional do algodão manteve essas data
 
 Qualquer mudança de prazo depende de nova portaria da Adab.
 
-Como está a semeadura na sua fazenda? Conte nos comentários.
+Envie este post para quem precisa.
 
 A lavoura tem calendário, e a documentação da fazenda também. Comente SAFRA ou chame a Ecoplan: (77) 99971-4185.
 
@@ -27,7 +27,7 @@ STORY (12:00, sem texto de legenda)
 Algodão: semeadura no Oeste da Bahia até 10 de fevereiro
 
 GOOGLE (PERFIL DA EMPRESA)
-Pronto para agendar. No Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 08:30: providers gmb, gmbData {"type":"publication"}, imagem google.jpg (1200x900) e o texto abaixo, conferido com a legenda final.
+Pronto para agendar. No Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 10:00: providers gmb, gmbData {"type":"publication"}, imagem google.jpg (1200x900) e o texto abaixo, conferido com a legenda final.
 Texto (a legenda adaptada: sem telefone, que o Google recusa no texto do post, e sem convite para comentar):
 
 Produtor de algodão do Oeste: a semeadura vai até 10 de fevereiro de 2027.
@@ -57,3 +57,8 @@ FONTES (conferidas em 25/11/2026)
 A pedido do dono da conta, o feed alterna foto e arte: a capa do post passou a ser `arte-foto.jpg`, com foto real (banco de imagens com licença que dispensa crédito) no lugar da ilustração. A arte anterior fica na pasta como reserva.
 
 Texto alternativo: Foto de uma lavoura de algodão com os capulhos abertos, sob céu azul com nuvens. Agenda do Oeste. Algodão: a semeadura no Oeste vai até 10/02. Em 20/01, faltam 21 dias para o fim da janela. 21/11: início da semeadura, depois do vazio sanitário. 10/02: fim da semeadura, data-limite no Oeste da Bahia. Adab: quem define o calendário, na Portaria nº 77/2025, de controle do bicudo. Calendário mantido para a safra 2026/27. Fonte: Adab, Portaria nº 77/2025; Abapa, 29/01/2026.
+
+## AJUSTES DE 03/12/2026
+
+- Publicação em 20/01 às 10:00 (antes, 08:30), no Instagram e no Google; Story às 12:00.
+- Legenda: a linha "Envie este post para quem precisa." entra antes da chamada "Comente <PALAVRA>", no lugar da pergunta para os comentários (teste aprovado pelo dono da conta).

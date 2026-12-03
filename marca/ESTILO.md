@@ -19,7 +19,7 @@ Referência para a programação automática. As artes novas seguem o padrão da
 
 ## Imagem
 
-- Alternância foto e arte no feed (pedido do dono da conta em 02/12/2026, para sempre): o post de serviço das 08:30 sai com capa em foto real e a notícia das 18:00 sai em arte, para o feed alternar foto e arte como sempre foi. As peças refeitas pelo Gemini ficam como estão. Datas especiais seguem a peça aprovada.
+- Alternância foto e arte no feed (pedido do dono da conta em 02/12/2026, para sempre): o post de serviço (às 10:00 desde 03/12/2026) sai com capa em foto real e a notícia das 18:00 sai em arte, para o feed alternar foto e arte como sempre foi. As peças refeitas pelo Gemini ficam como estão. Datas especiais seguem a peça aprovada.
 - Capa com foto: a foto ocupa a parte de cima, limpa, só com o selo; o título entra na faixa de transição para o verde-escuro, com o texto de apoio e a logo embaixo. Gerador: ferramentas/capas_foto/capas.py (foto com no máximo 1,2× de ampliação, para não perder nitidez). Nos Reels, a mesma capa em 1080 × 1920.
 - Foto real só de alto padrão, no nível das fotos do site da Ecoplan, com licença que dispensa crédito (Unsplash, Pexels ou Wikimedia em domínio público/CC0). Não se cita a fonte da foto. Nunca dizer nem sugerir que a foto é de cliente, da Bahia ou da notícia. Pessoas identificáveis não entram.
 - Os slides internos, os Stories e as notícias seguem em ilustração própria, desenhada para a peça: lavoura, pivô, sede, silos, cerca, vereda, cerrado e outros elementos do Oeste.
@@ -36,6 +36,10 @@ Referência para a programação automática. As artes novas seguem o padrão da
 - A fonte vai no rodapé só para lei, norma ou dado oficial.
 - Contato, sempre com o telefone fixo do escritório primeiro e o WhatsApp depois (regra permanente do dono da conta, 02/12/2026, para todo post, Reel e Story):
   - Legenda: "Comente <PALAVRA> ou fale com a Ecoplan:" e, em linhas próprias, "Telefone (77) 3611-2464" e "WhatsApp (77) 99971-4185".
+- Mudanças de 03/12/2026 ("pode as três", depois da revisão com os dados do Metricool):
+  - Horário: o post de serviço sai às 10:00, com o par no Google no mesmo horário (os seguidores estão mais ativos das 10h às 12h e às 18h); Story às 12:00 e notícia às 18:00; datas especiais continuam às 08:30.
+  - Chamada do post de serviço (teste): antes do contato, a linha "Envie este post para quem precisa." (em Reel, "Envie este vídeo para quem precisa."), no lugar da pergunta para os comentários; "Comente <PALAVRA>" continua. Data especial e comunicado não levam essa linha; a notícia das 18:00 segue com a pergunta, para comparar.
+  - Reel sempre com música instrumental: trilha própria, gerada por ferramentas/trilha/trilha.py (python3 trilha.py --embutir <trilha> <vídeo.mp4> <saída.mp4>), uma trilha diferente da do Reel anterior, nunca música de terceiros. O catálogo de áudio do Instagram não está disponível para a conta pelo Metricool (erro 403 em 03/12/2026, conta sem Página do Facebook ligada).
   - Arte (fechamento do carrossel, Story e fim do Reel): rótulo "Telefone" com (77) 3611-2464 e, embaixo, rótulo "WhatsApp" com (77) 99971-4185; números em Poppins Bold branco, rótulos em #B7DE47.
   - Nunca o WhatsApp sozinho nem antes do fixo. No Google (Perfil da Empresa) continua sem telefone.
 - Em consultoria imobiliária, inclua "CRECI-BA nº 35545 – Juliano Marcon da Luz". Nunca use a palavra "corretagem".

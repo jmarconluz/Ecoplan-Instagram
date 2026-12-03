@@ -12,7 +12,7 @@ Legenda proposta
 O prazo do RAPP, o relatório anual do Ibama, abre em 1º de fevereiro e vai até 31 de março.
 O Relatório Anual de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais é obrigatório para as pessoas físicas e jurídicas sujeitas à Taxa de Controle e Fiscalização Ambiental (TCFA). Em 2027, o relatório informa as atividades exercidas de 1º de janeiro a 31 de dezembro de 2026.
 A entrega é feita no Portal de Serviços do Ibama.
-Você entrega o RAPP todos os anos? Conte nos comentários.
+Envie este post para quem precisa.
 Precisa regularizar o cadastro no Ibama antes da entrega? Comente IBAMA ou chame a Ecoplan: (77) 99971-4185.
 Fontes: Ibama (gov.br); Lei nº 6.938/1981, art. 17-C.
 
@@ -21,3 +21,8 @@ Fontes: Ibama (gov.br); Lei nº 6.938/1981, art. 17-C.
 A pedido do dono da conta, o feed alterna foto e arte: a capa do post passou a ser `arte-foto.jpg`, com foto real (banco de imagens com licença que dispensa crédito) no lugar da ilustração. A arte anterior fica na pasta como reserva.
 
 Texto alternativo: Foto de silos metálicos de grãos, com caminhões graneleiros ao lado, sob céu azul com nuvens. Agenda do Oeste. Ibama: o relatório anual abre em 1º de fevereiro. 1º/02: abre o prazo do RAPP, o relatório anual de atividades do Ibama. 31/03: termina o prazo, com os dados de 1º/01 a 31/12/2026. TCFA: quem entrega, pessoas e empresas sujeitas à taxa. A entrega é feita no Portal de Serviços do Ibama. Fonte: Ibama (gov.br); Lei nº 6.938/1981, art. 17-C.
+
+## AJUSTES DE 03/12/2026
+
+- Publicação em 14/01 às 10:00 (antes, 08:30), no Instagram e no Google; Story às 12:00.
+- Legenda: a linha "Envie este post para quem precisa." entra antes da chamada "Comente <PALAVRA>", no lugar da pergunta para os comentários (teste aprovado pelo dono da conta).

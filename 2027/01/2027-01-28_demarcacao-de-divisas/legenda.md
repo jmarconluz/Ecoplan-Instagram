@@ -3,7 +3,7 @@ Formato: Carrossel de 5 imagens + Story
 Também no Google: arte e texto prontos para o Perfil da Empresa; agendar junto com o post do Instagram (ver seção GOOGLE)
 Tipo: serviço
 Serviço: Topografia: demarcação de divisas e locação de cercas
-Publicação prevista: 28/01/2027, feed às 08:30 e Story às 12:00
+Publicação prevista: 28/01/2027, feed às 10:00 e Story às 12:00
 Chamada: TOPOGRAFIA
 Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Arte do feed (slide-1.jpg): versão refinada no Gemini, aprovada pelo dono da conta em 27/11/2026, ajustada para 1080 × 1350 e trocada no Metricool. Story e versão do Google seguem com a arte anterior. O arquivo original do Gemini está em gemini-original.png.
@@ -21,7 +21,7 @@ No fim do serviço, ficam a planta e o memorial descritivo, os marcos e piquetes
 
 Divisa certa evita retrabalho e conflito com o vizinho.
 
-Você já precisou refazer uma cerca? Conte nos comentários.
+Envie este post para quem precisa.
 
 A Ecoplan faz a demarcação de divisas e a locação de cercas, com responsável técnico e ART. Comente TOPOGRAFIA ou chame no WhatsApp: (77) 99971-4185.
 
@@ -29,7 +29,7 @@ STORY (12:00, sem texto de legenda)
 A cerca nova está mesmo na divisa?
 
 GOOGLE (PERFIL DA EMPRESA)
-Pronto para agendar. No Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 08:30: providers gmb, gmbData {"type":"publication"}, imagem google.jpg (1200x900) e o texto abaixo, conferido com a legenda final.
+Pronto para agendar. No Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 10:00: providers gmb, gmbData {"type":"publication"}, imagem google.jpg (1200x900) e o texto abaixo, conferido com a legenda final.
 Texto (a legenda adaptada: sem telefone, que o Google recusa no texto do post, e sem convite para comentar):
 
 A cerca nova está mesmo na divisa?
@@ -53,3 +53,8 @@ TEXTO ALTERNATIVO
 
 FONTES (conferidas em 25/11/2026)
 - Lei nº 6.496/1977 (ART): https://www.planalto.gov.br/ccivil_03/leis/l6496.htm
+
+## AJUSTES DE 03/12/2026
+
+- Publicação em 23/01 às 10:00 (antes, 08:30), no Instagram e no Google; Story às 12:00.
+- Legenda: a linha "Envie este post para quem precisa." entra antes da chamada "Comente <PALAVRA>", no lugar da pergunta para os comentários (teste aprovado pelo dono da conta).

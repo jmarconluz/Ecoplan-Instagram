@@ -16,7 +16,7 @@ Dentro da lei: a produção deve seguir a legislação do país de origem.
 Com geolocalização: a empresa que vende à Europa declara onde o produto foi produzido.
 Para micro e pequenas empresas, a aplicação começa em 30/06/2027.
 A obrigação é de quem coloca o produto no mercado europeu. Por isso, compradores e exportadores podem pedir ao produtor os dados da área.
-O seu comprador já pediu essas informações? Conte nos comentários.
+Envie este post para quem precisa.
 Precisa organizar o mapa das áreas de produção, o CAR e o histórico de uso do solo? Comente ORIGEM ou chame a Ecoplan: (77) 99971-4185.
 Fonte: Regulamento (UE) 2023/1115 e Regulamento (UE) 2025/2650.
 
@@ -25,3 +25,8 @@ Fonte: Regulamento (UE) 2023/1115 e Regulamento (UE) 2025/2650.
 A pedido do dono da conta, o feed alterna foto e arte: a capa do post passou a ser `slide-1-foto.jpg`, com foto real (banco de imagens com licença que dispensa crédito) no lugar da ilustração. A arte anterior fica na pasta como reserva.
 
 Texto alternativo: Foto aérea de colheitadeiras colhendo soja em linhas, em uma lavoura extensa sob céu azul. Agenda do Oeste. Lei antidesmatamento da União Europeia já está em aplicação. Origem: área de produção. Destino: União Europeia. Em aplicação desde 30/12/2026.
+
+## AJUSTES DE 03/12/2026
+
+- Publicação em 02/01 às 10:00 (antes, 08:30), no Instagram e no Google; Story às 12:00.
+- Legenda: a linha "Envie este post para quem precisa." entra antes da chamada "Comente <PALAVRA>", no lugar da pergunta para os comentários (teste aprovado pelo dono da conta).

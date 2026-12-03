@@ -3,7 +3,7 @@ Formato: Carrossel de 5 imagens + Story
 Também no Google: arte e texto prontos para o Perfil da Empresa; agendar junto com o post do Instagram (ver seção GOOGLE)
 Tipo: serviço
 Serviço: Incra: atualização do cadastro e emissão do CCIR
-Publicação prevista: 10/01/2027, feed às 08:30 e Story às 12:00
+Publicação prevista: 10/01/2027, feed às 10:00 e Story às 12:00
 Chamada: CCIR
 Marcar como feito com IA: não (o dono da conta não quer o rótulo "Conteúdo de IA", pedido de 30/11/2026)
 Arte do feed (slide-1.jpg): versão refinada no Gemini, aprovada pelo dono da conta em 27/11/2026, ajustada para 1080 × 1350 e trocada no Metricool. Story e versão do Google seguem com a arte anterior. O arquivo original do Gemini está em gemini-original.png.
@@ -19,7 +19,7 @@ Pela Lei nº 4.947/1966, sem o CCIR não é possível desmembrar, arrendar, hipo
 
 Três pontos para conferir no seu: o exercício do certificado (em janeiro, o vigente é o de 2026), a quitação da taxa e os dados do cadastro, que vão para a escritura. O CCIR é apresentado com a quitação do ITR dos últimos cinco exercícios.
 
-Seu CCIR está em dia? Conte nos comentários.
+Envie este post para quem precisa.
 
 A Ecoplan atualiza o cadastro no Incra e emite o CCIR. Comente CCIR ou chame no WhatsApp: (77) 99971-4185.
 
@@ -29,7 +29,7 @@ STORY (12:00, sem texto de legenda)
 Vai vender, arrendar ou dividir a fazenda? O CCIR vem antes
 
 GOOGLE (PERFIL DA EMPRESA)
-Pronto para agendar. No Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 08:30: providers gmb, gmbData {"type":"publication"}, imagem google.jpg (1200x900) e o texto abaixo, conferido com a legenda final.
+Pronto para agendar. No Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 10:00: providers gmb, gmbData {"type":"publication"}, imagem google.jpg (1200x900) e o texto abaixo, conferido com a legenda final.
 Texto (a legenda adaptada: sem telefone, que o Google recusa no texto do post, e sem convite para comentar):
 
 Vai vender, arrendar ou dividir a fazenda? Antes do contrato, vem o CCIR.
@@ -54,3 +54,8 @@ TEXTO ALTERNATIVO
 FONTES (conferidas em 25/11/2026)
 - Lei nº 4.947/1966, art. 22: https://www.planalto.gov.br/ccivil_03/leis/l4947.htm (§§ 1º, 2º, 3º e 6º)
 - Incra, página do CCIR no gov.br (CCIR 2026 disponível desde 19/05/2026; a taxa de serviços cadastrais valida o certificado)
+
+## AJUSTES DE 03/12/2026
+
+- Publicação em 11/01 às 10:00 (antes, 08:30), no Instagram e no Google; Story às 12:00.
+- Legenda: a linha "Envie este post para quem precisa." entra antes da chamada "Comente <PALAVRA>", no lugar da pergunta para os comentários (teste aprovado pelo dono da conta).

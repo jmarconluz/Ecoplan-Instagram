@@ -48,3 +48,10 @@ Referência para a programação automática. As artes novas seguem o padrão da
 ## Palavras-chave
 
 - Use as palavras-chave de marca/PALAVRAS-CHAVE.md: 1 ou 2 termos do serviço do dia, de forma natural, na primeira frase da legenda, no texto alternativo e no texto do Google. Nos posts do ECOKMZ, sempre "análise de fazendas".
+
+## Link direto do ECOKMZ (regra de 03/12/2026)
+
+- Toda peça sobre o ECOKMZ leva o endereço direto da ferramenta: ecoplanambiental.com.br/#enviar-kml (seção de envio do KML no site oficial; a apresentação fica em /#avaliacao).
+- Legenda de post e de Reel: parágrafo próprio "Acesse a ferramenta direto no site:" e, na linha de baixo, o endereço. Story: quadro verde-claro "Envie o KML direto no site" com o endereço, acima dos telefones. Google: a linha com o endereço completo (https://www.…), sem telefone.
+- Link de legenda não é clicável no Instagram e figurinha de link no Story só existe na publicação manual (por notificação); os Stories seguem automáticos, com o endereço na arte.
+- Os telefones continuam em todas as peças, na ordem de sempre (fixo, depois WhatsApp).

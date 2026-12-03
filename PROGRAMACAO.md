@@ -91,3 +91,8 @@ Lançamento do ECOKMZ, o laudo da fazenda a partir do KML. Peças em campanhas/e
 
 - Agendada em 30/11/2026, a pedido do dono da conta, antes de o ECOKMZ entrar no site oficial: lançamento em 03/12 e Reel em 06/12 (feed às 08:30, Story às 12:00 e o par no Google às 08:30). Os posts de licença (03/12) e do drone (06/12), com o par no Google, passaram para 01/02 e 07/02. As legendas saíram sem a linha do link na bio; quando o ECOKMZ estiver no site, ela pode entrar nos próximos posts.
 - Para enviar a clientes pelo WhatsApp: campanhas/ecokmz/whatsapp (arte 1080 x 1350 e vídeo de 8 s, 1080 x 1920).
+
+## Link direto do ECOKMZ (03/12/2026)
+
+- A pedido do dono da conta, as peças do ECOKMZ passam a levar o endereço direto da ferramenta (ecoplanambiental.com.br/#enviar-kml).
+- Feito em 03/12: Story de 03/12 (trocado antes das 12:00), legenda do Reel de 06/12, Story de 06/12 e texto do Google de 06/12. O carrossel e o Google de 03/12 já estavam publicados e ficaram como estão.

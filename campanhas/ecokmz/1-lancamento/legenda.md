@@ -70,3 +70,9 @@ FONTES (conferidas em 30/11/2026)
 
 - Publicação em 03/12 às 10:00 (antes, 08:30), no Instagram e no Google; Story às 12:00.
 - Legenda: a linha "Envie este post para quem precisa." entra antes da chamada "Comente <PALAVRA>", no lugar da pergunta para os comentários (teste aprovado pelo dono da conta).
+
+## LINK DIRETO DA FERRAMENTA (03/12/2026)
+
+- O ECOKMZ já está no site oficial: seção de envio em https://www.ecoplanambiental.com.br/#enviar-kml (apresentação em /#avaliacao).
+- Story de 03/12 (12:00): trocado antes de sair por story-v0312.jpg, com o quadro "Envie o KML direto no site: ecoplanambiental.com.br/#enviar-kml".
+- Carrossel e post do Google de 03/12 já estavam publicados às 10:00 e não foram alterados (publicado não se mexe); o dono da conta pode editar a legenda no aplicativo.

@@ -60,3 +60,10 @@ FONTES (conferidas em 30/11/2026)
 - Legenda: a linha "Envie este vídeo para quem precisa." entra antes da chamada "Comente <PALAVRA>", no lugar da pergunta para os comentários (teste aprovado pelo dono da conta).
 - Vídeo: reel-v0312.mp4, com a trilha instrumental própria "campo-aberto" (ferramentas/trilha/trilha.py).
 - Trilha retirada em 03/12/2026 (o dono da conta não gostou do áudio): o vídeo agendado voltou a ser o sem som, reel-v0212b.mp4.
+
+## LINK DIRETO DA FERRAMENTA (03/12/2026)
+
+- Legenda do Reel de 06/12: novo parágrafo "Acesse a ferramenta direto no site: ecoplanambiental.com.br/#enviar-kml" (link de legenda não é clicável no Instagram).
+- Story de 06/12 (12:00): story-v0312.jpg, com o quadro "Envie o KML direto no site: ecoplanambiental.com.br/#enviar-kml".
+- Google de 06/12: linha "Envie o KML direto no site: https://www.ecoplanambiental.com.br/#enviar-kml".
+- Vídeo do Reel sem alteração (reel-v0212b.mp4, sem som).

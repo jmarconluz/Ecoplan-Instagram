@@ -11,6 +11,7 @@ As pastas abaixo estão neste ramo (`publicacoes`). Os links "raw" do GitHub sã
 | 27/11 (sex) | Carrossel (5) + Story | Georreferenciamento: divisa certa no campo, no Incra e na matrícula (feed às 11:00, Story às 12:00) | 2026/11/2026-11-29_georreferenciamento-incra |
 | 30/11 (seg) | Carrossel (5) + Story | Alerta: o SEIA para em 07/12, volta prevista em 04/01, atenção ao boleto | 2026/12/2026-12-02_seia-faltam-5-dias (capa: slide-1-30-11.jpg) |
 | 03/12 (qui) | Carrossel (5) + Story | Lançamento do ECOKMZ: envie o KML e receba a fazenda analisada | campanhas/ecokmz/1-lancamento |
+| 03/12 (qui) 18:00 | Imagem (notícia, atualização diária) + Google | Chuva no Oeste deve voltar entre 5 e 10/12 (Inema, Inmet) | — |
 | 06/12 (dom) | Reel + Story | ECOKMZ: antes de assinar, envie o KML | campanhas/ecokmz/2-reel |
 | 09/12 (qua) | Imagem + Story | Crédito rural: organize a pasta da fazenda; custeio ou investimento | 2026/11/2026-11-17_credito-rural-documentos; Story: 2026/11/2026-11-22_story-credito-custeio-investimento |
 | 11/12 (sex) | Carrossel (5) + Story | Data especial: Dia do Engenheiro, topografia | 2026/12/2026-12-11_topografia |
@@ -70,6 +71,11 @@ A pedido do dono da conta, o feed volta a alternar foto e arte: o post de servi�
 
 - Alerta do SEIA: capa refeita para 30/11 ("Falta 1 semana", calendário de 30/11 a 04/12).
 - Algodão: marcador da linha do tempo trocado para "20/01 · faltam 21 dias".
+
+## Situação no Metricool (03/12/2026, conferência semanal)
+
+- Instagram e Google conferidos de 03/12 a 24/12: todos os dias com serviço às 10:00 (11/12 e 24/12 às 08:30), Story às 12:00 e par no Google no mesmo horário. Notícia das 18:00 de 03/12 (chuva no Oeste) publicada nas duas redes.
+- Rascunhos que continuam fora da programação: Story de 05/12 (Dia do Solo) e Reel, Story e Google de 23/12 (due diligence).
 
 ## Situação no Metricool (27/11/2026, 10:35)
 

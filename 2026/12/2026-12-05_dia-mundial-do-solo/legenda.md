@@ -1,4 +1,4 @@
-Situação: Story e Google agendados; carrossel do feed pendente (artes dos slides 1 e 2 sem link público para o Metricool)
+Situação: Agendado, publicação automática (feed e Google às 10:00, Story às 12:00)
 Formato: carrossel de 3 slides (slide-1.jpg a slide-3.jpg) + Story (story.jpg)
 Também no Google: atualização no Perfil da Empresa, 05/12/2026 às 10:00 (google.jpg)
 Tipo: data especial (Dia Mundial do Solo), com ligação ao sensoriamento remoto
@@ -7,6 +7,7 @@ Chamada: SOLO
 Marcar como feito com IA: não
 Foto da capa: Unsplash, licença Unsplash (dispensa crédito), photo-1535379453347-1ffd615e2e08; conferida com conferir_repeticao.py: nunca usada antes
 Ilustrações dos slides 2 e 3 e do Story: desenho próprio
+Metricool: Instagram 455249533 (carrossel), 455243469 (Story, que substituiu o rascunho antigo de 05/12); Google 455243491
 
 LEGENDA
 

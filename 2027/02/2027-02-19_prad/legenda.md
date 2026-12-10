@@ -1,0 +1,32 @@
+Situação: Pronto: agendado no Metricool em 10/12/2026
+Tipo: serviço
+Publicação prevista: 19/02/2027, feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
+Marcar como feito com IA: não
+Arte: ilustração própria (feita em código). Pode ser refinada no Gemini quando o navegador do app estiver disponível.
+
+LEGENDA
+
+Área degradada na fazenda? O PRAD mostra o caminho.
+
+O projeto de recuperação de área degradada parte de um diagnóstico, define técnicas, espécies, cronograma e monitoramento, e segue com relatórios ao órgão até a área se recuperar.
+
+Envie este post para quem precisa.
+
+Comente PRAD ou fale com a Ecoplan:
+Telefone (77) 3611-2464
+WhatsApp (77) 99971-4185
+
+Fonte: Lei nº 12.651/2012; Instrução Normativa Ibama nº 14/2024.
+
+STORY (sem texto de legenda)
+Do solo exposto à área recuperada.
+
+GOOGLE (PERFIL DA EMPRESA)
+
+Área degradada na fazenda? O PRAD mostra o caminho.
+
+O projeto de recuperação de área degradada parte de um diagnóstico, define técnicas, espécies, cronograma e monitoramento, e segue com relatórios ao órgão até a área se recuperar.
+
+Fale com a Ecoplan pelos contatos deste perfil.
+
+Fonte: Lei nº 12.651/2012; Instrução Normativa Ibama nº 14/2024.

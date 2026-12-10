@@ -102,3 +102,25 @@ Lançamento do ECOKMZ, o laudo da fazenda a partir do KML. Peças em campanhas/e
 
 - A pedido do dono da conta, as peças do ECOKMZ passam a levar o endereço direto da ferramenta (ecoplanambiental.com.br/#enviar-kml).
 - Feito em 03/12: Story de 03/12 (trocado antes das 12:00), legenda do Reel de 06/12, Story de 06/12 e texto do Google de 06/12. O carrossel e o Google de 03/12 já estavam publicados e ficaram como estão.
+
+## Fevereiro de 2027 (montada em 10/12/2026)
+
+Regras: um post a cada 3 dias (01, 04, 07, 10, 13, 16, 19, 22, 25 e 28/02), serviço às 10:00 com o par no Google, Story às 12:00 e a notícia às 18:00 em aberto, feita conforme a relevância. Nenhuma arte e nenhum serviço repetidos em relação a todo o histórico (regra permanente de 10/12/2026). Carnaval 2027: 08 e 09/02; Cinzas em 10/02, retorno à tarde.
+
+| Data | Formato | Tema | Pasta |
+|---|---|---|---|
+| 26/01 (ter) 08:30 | Story | Data especial: Dia Mundial da Educação Ambiental | 2027/01/2027-01-26_educacao-ambiental |
+| 01/02 (seg) | Imagem + Story | Licença: renovação (já agendado) | 2026/11/2026-11-25_renovacao-de-licenca |
+| 02/02 (ter) 08:30 | Imagem + Story + Google | Data especial: Dia Mundial das Zonas Úmidas, veredas | 2027/02/2027-02-02_zonas-umidas |
+| 04/02 (qui) | Imagem + Story + Google | Inventário florestal | 2027/02/2027-02-04_inventario-florestal |
+| 05/02 (sex) 08:30 | Imagem + Story + Google | Comunicado: recesso de Carnaval (fechado 08 e 09/02, volta 10/02 à tarde) | 2027/02/2027-02-05_recesso-carnaval |
+| 07/02 (dom) | Reel | A fazenda vista do alto (já agendado) | 2026/12/2026-12-05_fazenda-vista-do-alto |
+| 10/02 (qua) | Story 08:30 + Imagem + Story + Google | Voltamos hoje à tarde; ICMBio e unidades de conservação | 2027/02/2027-02-10_volta-do-carnaval; 2027/02/2027-02-10_icmbio-unidade-de-conservacao |
+| 13/02 (sáb) | Imagem + Story + Google | CAFIR na Receita Federal | 2027/02/2027-02-13_cafir |
+| 16/02 (ter) | Imagem + Story + Google | Compensação de Reserva Legal | 2027/02/2027-02-16_compensacao-reserva-legal |
+| 19/02 (sex) | Imagem + Story + Google | PRAD, recuperação de área degradada | 2027/02/2027-02-19_prad |
+| 22/02 (seg) | Imagem + Story + Google | CTF do Ibama | 2027/02/2027-02-22_ctf-ibama |
+| 25/02 (qui) | Imagem + Story + Google | Laudo de alerta de desmatamento (MapBiomas, Prodes) | 2027/02/2027-02-25_laudo-alerta-desmatamento |
+| 28/02 (dom) | Imagem + Story + Google | ASV, supressão de vegetação | 2027/02/2027-02-28_asv-supressao |
+
+Pendente: as artes são ilustração própria; a troca pelas versões do Gemini e por capas em foto real fica para quando o navegador do app estiver disponível (nesta sessão ele não abriu, e os sites de fotos estão bloqueados no ambiente).

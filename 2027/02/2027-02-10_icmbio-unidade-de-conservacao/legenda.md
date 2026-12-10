@@ -1,0 +1,36 @@
+Situação: Pronto: agendado no Metricool em 10/12/2026
+Tipo: serviço
+Publicação prevista: 10/02/2027, feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
+Marcar como feito com IA: não
+Arte: ilustração própria (feita em código). Pode ser refinada no Gemini quando o navegador do app estiver disponível.
+
+LEGENDA
+
+Sua fazenda fica perto de uma unidade de conservação?
+
+Ao redor de muitas unidades existe a zona de amortecimento, com regras próprias de uso. E a atividade que afete a unidade pode depender de autorização do órgão gestor, como o ICMBio, nas federais.
+
+No Oeste Baiano há unidades federais, como o Refúgio de Vida Silvestre das Veredas do Oeste Baiano.
+
+Envie este post para quem precisa.
+
+Comente ICMBIO ou fale com a Ecoplan:
+Telefone (77) 3611-2464
+WhatsApp (77) 99971-4185
+
+Fonte: Lei nº 9.985/2000; Resolução Conama nº 428/2010.
+
+STORY (sem texto de legenda)
+Unidade de conservação perto da fazenda?
+
+GOOGLE (PERFIL DA EMPRESA)
+
+Sua fazenda fica perto de uma unidade de conservação?
+
+Ao redor de muitas unidades existe a zona de amortecimento, com regras próprias de uso. E a atividade que afete a unidade pode depender de autorização do órgão gestor, como o ICMBio, nas federais.
+
+No Oeste Baiano há unidades federais, como o Refúgio de Vida Silvestre das Veredas do Oeste Baiano.
+
+Fale com a Ecoplan pelos contatos deste perfil.
+
+Fonte: Lei nº 9.985/2000; Resolução Conama nº 428/2010.

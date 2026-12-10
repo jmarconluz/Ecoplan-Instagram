@@ -1,0 +1,36 @@
+Situação: Pronto: agendado no Metricool em 10/12/2026
+Tipo: serviço
+Publicação prevista: 25/02/2027, feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
+Marcar como feito com IA: não
+Arte: ilustração própria (feita em código). Pode ser refinada no Gemini quando o navegador do app estiver disponível.
+
+LEGENDA
+
+Licença ambiental na prefeitura: quando o município licencia.
+
+Atividades de impacto ambiental local são licenciadas pelo município, conforme a lista definida pelo Conselho Estadual de Meio Ambiente. Antes de começar, vale confirmar qual órgão licencia a sua atividade: prefeitura, Inema ou Ibama.
+
+O processo pede projeto, documentos do imóvel e, muitas vezes, o CAR em dia.
+
+Envie este post para quem precisa.
+
+Comente LICENÇA ou fale com a Ecoplan:
+Telefone (77) 3611-2464
+WhatsApp (77) 99971-4185
+
+Fonte: Lei Complementar nº 140/2011, art. 9º, XIV.
+
+STORY (sem texto de legenda)
+Prefeitura, Inema ou Ibama?
+
+GOOGLE (PERFIL DA EMPRESA)
+
+Licença ambiental na prefeitura: quando o município licencia.
+
+Atividades de impacto ambiental local são licenciadas pelo município, conforme a lista definida pelo Conselho Estadual de Meio Ambiente. Antes de começar, vale confirmar qual órgão licencia a sua atividade: prefeitura, Inema ou Ibama.
+
+O processo pede projeto, documentos do imóvel e, muitas vezes, o CAR em dia.
+
+Fale com a Ecoplan pelos contatos deste perfil.
+
+Fonte: Lei Complementar nº 140/2011, art. 9º, XIV.

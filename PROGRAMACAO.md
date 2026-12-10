@@ -120,7 +120,7 @@ Regras: um post a cada 3 dias (01, 04, 07, 10, 13, 16, 19, 22, 25 e 28/02), serv
 | 16/02 (ter) | Imagem + Story + Google | Compensação de Reserva Legal | 2027/02/2027-02-16_compensacao-reserva-legal |
 | 19/02 (sex) | Imagem + Story + Google | PRAD, recuperação de área degradada | 2027/02/2027-02-19_prad |
 | 22/02 (seg) | Imagem + Story + Google | CTF do Ibama | 2027/02/2027-02-22_ctf-ibama |
-| 25/02 (qui) | Imagem + Story + Google | Laudo de alerta de desmatamento (MapBiomas, Prodes) | 2027/02/2027-02-25_laudo-alerta-desmatamento |
+| 25/02 (qui) | Imagem + Story + Google | Licença ambiental municipal (o laudo de alerta foi para 23/01, na troca aprovada) | 2027/02/2027-02-25_licenca-municipal |
 | 28/02 (dom) | Imagem + Story + Google | ASV, supressão de vegetação | 2027/02/2027-02-28_asv-supressao |
 
 Pendente: as artes são ilustração própria; a troca pelas versões do Gemini e por capas em foto real fica para quando o navegador do app estiver disponível (nesta sessão ele não abriu, e os sites de fotos estão bloqueados no ambiente).

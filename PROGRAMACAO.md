@@ -124,3 +124,5 @@ Regras: um post a cada 3 dias (01, 04, 07, 10, 13, 16, 19, 22, 25 e 28/02), serv
 | 28/02 (dom) | Imagem + Story + Google | ASV, supressão de vegetação | 2027/02/2027-02-28_asv-supressao |
 
 Pendente: as artes são ilustração própria; a troca pelas versões do Gemini e por capas em foto real fica para quando o navegador do app estiver disponível (nesta sessão ele não abriu, e os sites de fotos estão bloqueados no ambiente).
+
+**Alternância foto e arte (regra permanente, 10/12/2026):** no feed de fevereiro, 04, 13, 19 e 25/02 têm capa com foto real (padrão capas_foto: foto em cima, faixa verde-escura, mesmo título e selo); 02, 05, 10, 16, 22 e 28/02 ficam em arte; 07/02 é o Reel de drone. Fotos novas em fotos/banco/, conferidas contra todo o histórico (SIFT).

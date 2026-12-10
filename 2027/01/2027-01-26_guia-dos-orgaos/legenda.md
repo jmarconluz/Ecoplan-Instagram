@@ -1,4 +1,4 @@
-Situação: Aprovado pelo dono da conta em 10/12/2026 (versão sem telefone e com legenda curta); agendar no Metricool como está
+Situação: Agendado no Metricool em 10/12/2026, com o sim do dono da conta (versão sem telefone e com legenda curta): Instagram, post às 10:00 e Story às 12:00; Google, publicação às 10:00
 Formato: Carrossel de 9 imagens + Story + Google
 Tipo: serviço (institucional, ângulo novo: "qual órgão resolve o quê")
 Publicação prevista: 26/01/2027, feed às 10:00 e Story às 12:00, com o par no Google às 10:00 (o Reel "Depois da chuva", antes previsto para o dia, segue sem data)

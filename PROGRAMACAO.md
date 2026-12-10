@@ -32,7 +32,7 @@ As pastas abaixo estão neste ramo (`publicacoes`). Os links "raw" do GitHub sã
 | 17/01 (dom) | Carrossel (5) + Story | Acontece no campo: a fiscalização deixou um auto de infração | 2027/01/2027-01-16_defesa-auto-de-infracao |
 | 20/01 (qua) | Imagem + Story | Algodão: semeadura no Oeste até 10/02 (conferir em 19/01) | 2027/01/2027-01-19_algodao-semeadura (arte: arte-20-01.jpg) |
 | 23/01 (sáb) | Carrossel (5) + Story | A cerca nova está mesmo na divisa? | 2027/01/2027-01-28_demarcacao-de-divisas |
-| 26/01 (ter) | Reel + Story | Depois da chuva, o que mudou na fazenda? (vídeo de 6 MB ainda fora do GitHub) | 2027/01/2027-01-22_depois-da-chuva |
+| 26/01 (ter) | Carrossel (9) + Story + Google | Guia do produtor: qual órgão resolve o quê na sua fazenda? (aprovado pelo dono da conta em 10/12/2026; o Reel "Depois da chuva" segue sem data, com o vídeo de 6 MB ainda fora do GitHub, em 2027/01/2027-01-22_depois-da-chuva) | 2027/01/2027-01-26_guia-dos-orgaos |
 | 29/01 (sex) | a definir | Notícia da semana, feita na véspera com a fonte oficial | — |
 | 31/01 (dom) | Imagem + Story | Data especial: Dia do Engenheiro Ambiental | 2027/01/2027-01-31_dia-do-engenheiro-ambiental |
 | 01/02 (seg) | Imagem + Story | Licença: peça a renovação 120 dias antes do vencimento (veio de 03/12) | 2026/11/2026-11-25_renovacao-de-licenca; Story: 2026/11/2026-11-25_story-pergunta-pauta |
@@ -59,7 +59,7 @@ A pedido do dono da conta, o feed volta a alternar foto e arte: o post de servi�
 - Chamada: nos posts de serviço, a pergunta com "Conte nos comentários" deu lugar a "Envie este post para quem precisa." (nos Reels, "este vídeo"). Ficaram sem a linha o comunicado de 18/12 e a foto de 21/12, que mantém a pergunta.
 - Música nos Reels: a trilha gerada por código foi reprovada pelo dono da conta em 03/12/2026 e retirada no mesmo dia. Os Reels de 06/12 (campanhas/ecokmz/2-reel/reel-v0212b.mp4), 12/12 (2026/11/2026-11-16_reel-app-reserva-legal/reel-v0312-sem-som.mp4) e 30/12 (2026/12/2026-12-29_institucional/reel-v0212.mp4) voltaram a sair sem som. O catálogo de áudio do Instagram está fora, porque exige Facebook, e o dono da conta decidiu em 03/12/2026 que a Ecoplan não terá Facebook. Música só entra se ele mandar o arquivo de uma faixa escolhida por ele, com licença para uso comercial.
 - Reel de 12/12: o cartão final trazia só o WhatsApp; agora traz o telefone fixo primeiro e o WhatsApp depois.
-- Dias 26/01 e 29/01: ainda sem post de serviço; entram pela programação automática semanal, às 10:00.
+- Dia 29/01: ainda sem post de serviço; entra pela programação automática semanal, às 10:00. O dia 26/01 foi preenchido em 10/12/2026 com o carrossel "Qual órgão resolve o quê na sua fazenda?" (10:00, Story às 12:00 e par no Google), aprovado pelo dono da conta.
 
 ## Revisão com os dados do Metricool (02/12/2026)
 
@@ -81,7 +81,7 @@ A pedido do dono da conta, o feed volta a alternar foto e arte: o post de servi�
 
 - Agendados e conferidos: 24 dias, de 27/11 a 31/01, feed às 08:30 (27/11 às 11:00) e Story às 12:00, com as artes baixadas deste ramo.
 - Sem Story no dia: 06/12 (Reel do drone) e 21/12 (soja).
-- Pendentes: 26/01 (o vídeo do Reel, de 6 MB, ainda não está neste ramo) e 29/01 (notícia da semana, a fazer na véspera).
+- Pendentes: 26/01 (o vídeo do Reel, de 6 MB, ainda não está neste ramo) e 29/01 (notícia da semana, a fazer na véspera). Atualização de 10/12/2026: 26/01 ficou com o carrossel dos órgãos; o Reel segue sem data.
 - Conferir na véspera: 27/12, 02/01, 08/01, 14/01 e 20/01.
 - Galeria com todas as artes: https://claude.ai/artifact/LZiCVnVxMa2t7tuxwZ1wia
 - Programação automática: toda segunda-feira, às 06:56, uma tarefa confere as notícias na fonte oficial, corrige o que mudou e agenda os dias que faltam nas 3 semanas seguintes. O registro fica em NOTICIAS.md; o padrão das artes, em marca/ESTILO.md.

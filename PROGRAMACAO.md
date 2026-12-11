@@ -12,8 +12,10 @@ As pastas abaixo estão neste ramo (`publicacoes`). Os links "raw" do GitHub sã
 | 30/11 (seg) | Carrossel (5) + Story | Alerta: o SEIA para em 07/12, volta prevista em 04/01, atenção ao boleto | 2026/12/2026-12-02_seia-faltam-5-dias (capa: slide-1-30-11.jpg) |
 | 03/12 (qui) | Carrossel (5) + Story | Lançamento do ECOKMZ: envie o KML e receba a fazenda analisada | campanhas/ecokmz/1-lancamento |
 | 03/12 (qui) 18:00 | Imagem (notícia, atualização diária) + Google | Chuva no Oeste deve voltar entre 5 e 10/12 (Inema, Inmet) | — |
+| 06/12 (dom) 18:00 | Notícia (atualização diária) | CAR da Bahia passa ao SICAR em 17/12 (Inema) | — |
 | 06/12 (dom) | Reel + Story | ECOKMZ: antes de assinar, envie o KML | campanhas/ecokmz/2-reel |
 | 09/12 (qua) | Imagem + Story | Crédito rural: organize a pasta da fazenda; custeio ou investimento | 2026/11/2026-11-17_credito-rural-documentos; Story: 2026/11/2026-11-22_story-credito-custeio-investimento |
+| 09/12 (qua) 18:00 | Notícia (atualização diária), só Google | Dívidas rurais: Lei nº 15.577/2026 (no Instagram não foi agendado) | — |
 | 11/12 (sex) | Carrossel (5) + Story | Data especial: Dia do Engenheiro, topografia | 2026/12/2026-12-11_topografia |
 | 12/12 (sáb) | Reel + Story | O que fica de pé na fazenda do Cerrado (Reserva Legal e APP); abrir área nativa pede autorização | 2026/11/2026-11-16_reel-app-reserva-legal; Story: 2026/11/2026-11-18_story-supressao-vegetacao |
 | 15/12 (ter) | Carrossel (5) + Story | Matrícula: dividiu, juntou ou mediu de novo? | 2026/12/2026-12-17_matricula |
@@ -71,6 +73,12 @@ A pedido do dono da conta, o feed volta a alternar foto e arte: o post de servi�
 
 - Alerta do SEIA: capa refeita para 30/11 ("Falta 1 semana", calendário de 30/11 a 04/12).
 - Algodão: marcador da linha do tempo trocado para "20/01 · faltam 21 dias".
+
+## Situação no Metricool (10/12/2026, conferência semanal)
+
+- Instagram e Google conferidos de 10/12 a 31/12: 11/12 e 24-25/12 às 08:30, demais serviços às 10:00, Story às 12:00 (21/12 sem Story) e par no Google em todos. Nada a agendar na janela.
+- Valem as regras do dono da conta de 10/12/2026 (legendas curtas com "fale com a Ecoplan pelo direct", artes sem telefone, pedido de comentário no máximo uma vez por mês). Ainda fora dessa regra, sem mudança nesta conferência: Reel de 30/12 (legenda e cartão final com os telefones, "Comente REGULARIZAR") e as legendas de 21/12 e 24/12 ("Conte nos comentários"); em dezembro, 11, 12 e 15/12 também pedem comentário ("Comente ...").
+- Rascunhos fora da programação: Reel, Story e Google de 23/12 (due diligence).
 
 ## Situação no Metricool (03/12/2026, conferência semanal)
 

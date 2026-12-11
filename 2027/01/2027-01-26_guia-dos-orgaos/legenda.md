@@ -1,19 +1,19 @@
-Situação: Agendado no Metricool em 10/12/2026, com o sim do dono da conta (versão sem telefone e com legenda curta): Instagram, post às 10:00 e Story às 12:00; Google, publicação às 10:00
+Situação: Agendado no Metricool em 10/12/2026, com o sim do dono da conta (versão sem telefone e com legenda curta): Instagram, post às 10:00 e Story às 12:00; Google, publicação às 10:00. Na mesma noite, com o sim dele, o fecho (slide 9) e a legenda foram trocados por uma versão sem pedido de comentário
 Formato: Carrossel de 9 imagens + Story + Google
 Tipo: serviço (institucional, ângulo novo: "qual órgão resolve o quê")
 Publicação prevista: 26/01/2027, feed às 10:00 e Story às 12:00, com o par no Google às 10:00 (o Reel "Depois da chuva", antes previsto para o dia, segue sem data)
-Chamada: GUIA
+Chamada: direct, sem pedido de comentário (regra do dono da conta de 10/12/2026: pedido de comentário no máximo em um post por mês)
 Marcar como feito com IA: não
 Peças: slide-1.jpg a slide-9.jpg (1080x1350), story.jpg (1080x1920), google.jpg (1200x900). Arte tipográfica, sem foto e sem ilustração de cena. Série nova "Guia do produtor": letra maior e uma ideia por imagem.
 Conferência de repetição: dHash contra as 280 imagens do ramo publicacoes na noite de 10/12/2026 (inclui as versões sem telefone e as capas com foto de fevereiro); a mais parecida ficou a 86 de 256 (nenhuma repetição).
 
-LEGENDA (versão de 10/12/2026 à noite: curta e sem telefone, pelas regras do dono da conta dadas no projeto Instagram nesse dia)
+LEGENDA (versão de 10/12/2026 à noite: curta, sem telefone e sem pedido de comentário, pelas regras do dono da conta dadas nesse dia)
 
 Qual órgão resolve o quê na sua fazenda?
 
 Incra, Receita Federal, cartório, Inema, Ibama, ANA e prefeitura: cada um cuida de uma parte. Arraste e salve o guia.
 
-Comente GUIA ou fale com a Ecoplan pelo direct.
+Fale com a Ecoplan pelo direct.
 
 Fonte: Leis nº 4.947/1966, 5.868/1972, 6.015/1973, 6.938/1981, 9.393/1996, 9.984/2000 e 10.267/2001; Lei Complementar nº 140/2011.
 
@@ -27,7 +27,7 @@ TEXTO ALTERNATIVO
 6. Ibama: cadastros e fiscalização federal. CTF, o Cadastro Técnico Federal; relatório anual (RAPP), até 31/03; autos de infração e embargos. Fonte: Lei nº 6.938/1981, arts. 17 e 17-C, § 1º.
 7. ANA, Agência Nacional de Águas e Saneamento Básico: água dos rios da União. Outorga federal; rios que banham mais de um estado, como o São Francisco; nos rios estaduais, como o Rio Grande e o Rio Corrente, a outorga é do Inema. Fonte: Constituição Federal, art. 20, III; Lei nº 9.984/2000, art. 4º, IV.
 8. Prefeitura, Secretaria de Meio Ambiente: impacto ambiental local. Licença municipal; a lista de atividades é definida pelo Conselho Estadual de Meio Ambiente; antes de começar, confirme o órgão certo: prefeitura, Inema ou Ibama. Fonte: Lei Complementar nº 140/2011, art. 9º, XIV, a.
-9. Não sabe por qual porta começar? A Ecoplan cuida de cada etapa, do Incra à prefeitura. Há mais de 35 anos no Oeste Baiano. Comente GUIA ou fale com a Ecoplan pelo direct. Envie este post para quem precisa.
+9. Não sabe por qual porta começar? A Ecoplan cuida de cada etapa, do Incra à prefeitura. Há mais de 35 anos no Oeste Baiano. Fale com a Ecoplan pelo direct. Envie este post para quem precisa.
 
 STORY (12:00, sem texto de legenda)
 Texto alternativo: Arte sobre fundo verde. Guia do produtor. Qual órgão resolve o quê na sua fazenda? Incra, Receita, cartório, Inema, Ibama, ANA e prefeitura. Veja no post de hoje.

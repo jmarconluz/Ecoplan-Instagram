@@ -18,6 +18,7 @@ As pastas abaixo estão neste ramo (`publicacoes`). Os links "raw" do GitHub sã
 | 09/12 (qua) 18:00 | Notícia (atualização diária), só Google | Dívidas rurais: Lei nº 15.577/2026 (no Instagram não foi agendado) | — |
 | 11/12 (sex) | Carrossel (5) + Story | Data especial: Dia do Engenheiro, topografia | 2026/12/2026-12-11_topografia |
 | 12/12 (sáb) | Reel + Story | O que fica de pé na fazenda do Cerrado (Reserva Legal e APP); abrir área nativa pede autorização | 2026/11/2026-11-16_reel-app-reserva-legal; Story: 2026/11/2026-11-18_story-supressao-vegetacao |
+| 12/12 (sáb) 18:00 | Notícia (atualização diária) + Google | ITR e calamidade: Lei nº 15.574/2026 | — |
 | 15/12 (ter) | Carrossel (5) + Story | Matrícula: dividiu, juntou ou mediu de novo? | 2026/12/2026-12-17_matricula |
 | 18/12 (sex) | Imagem + Story | Comunicado: recesso de 19/12 a 03/01 | 2026/12/2026-12-18_recesso-fim-de-ano |
 | 21/12 (seg) | Imagem (foto) | Fim de ano no campo: soja em fileiras | 2026/11/2026-11-22_soja-em-fileiras |
@@ -73,6 +74,11 @@ A pedido do dono da conta, o feed volta a alternar foto e arte: o post de servi�
 
 - Alerta do SEIA: capa refeita para 30/11 ("Falta 1 semana", calendário de 30/11 a 04/12).
 - Algodão: marcador da linha do tempo trocado para "20/01 · faltam 21 dias".
+
+## Situação no Metricool (17/12/2026, conferência semanal)
+
+- Instagram e Google conferidos de 17/12 a 07/01: todos os dias do calendário com feed, Story e par no Google, no horário certo. Nada a agendar na janela.
+- Ainda fora das regras de 10/12/2026 (sem telefone, contato pelo direct, no máximo um pedido de comentário por mês), aguardando o dono da conta: Reel de 30/12 e carrossel de 05/01 (telefones e "Comente"), 21/12, 24/12 e 01/01 ("Conte nos comentários") e 02/01 ("Comente ORIGEM").
 
 ## Situação no Metricool (10/12/2026, conferência semanal)
 

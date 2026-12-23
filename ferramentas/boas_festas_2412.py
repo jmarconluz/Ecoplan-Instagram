@@ -50,8 +50,8 @@ def main(base, logo, saida):
     im = Image.open(base).convert("RGB")
     assert im.size == (W, H), im.size
     # véus: leve em cima (título) e fechando em verde-escuro embaixo (faixas, apoio e logo)
-    im = grad(im, 330, 0, (4, 14, 22), 0.0, 0.42)
-    im = grad(im, 900, 1075, FUNDO, 0.0, 1.0)
+    im = grad(im, 330, 0, (4, 14, 22), 0.0, 0.24)
+    im = grad(im, 915, 1075, FUNDO, 0.0, 1.0)
     d = ImageDraw.Draw(im)
 
     # etiqueta

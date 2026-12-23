@@ -2,7 +2,8 @@
 
 Pedidos do dono da conta no dia: pessoas variadas (crianças, jovens, adultos, idosos); arte clara
 e nítida; e, por fim, "ainda tem muita gente, muita informação; não está balanceado". Por isso a
-ilustração (ilustracao-v2312d.png, sem texto) tem só seis pessoas, mesa simples e céu limpo.
+ilustração (ilustracao-v2312e.png, sem texto) tem só seis pessoas, mesa simples, céu limpo e um pivô central ao fundo
+(a ligação com o campo, sem repetir a colheitadeira e a sede da arte de Natal).
 O título fica sobre o céu, sem nada atrás; a família fica no meio, sem texto por cima; as frases,
 o apoio e a logo ficam embaixo, sobre o verde-escuro.
 

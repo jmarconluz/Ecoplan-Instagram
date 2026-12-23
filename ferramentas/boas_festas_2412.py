@@ -1,11 +1,12 @@
-"""Arte do feed de Boas festas (24/12/2026), versão equilibrada de 23/12/2026.
+"""Arte do feed de Boas festas (24/12/2026), versão final de 23/12/2026.
 
-Pedido do dono da conta: "a arte está muito carregada; não estamos conseguindo prestar atenção
-no que está escrito; precisa ter equilíbrio". O título sai de cima da ilustração e ganha uma faixa
-calma, verde-escura, só para ele; a ilustração fica numa faixa limpa no meio, sem texto por cima;
-as frases, o apoio e a logo ficam embaixo, sobre o verde-escuro.
+Pedidos do dono da conta no dia: pessoas variadas (crianças, jovens, adultos, idosos); arte clara
+e nítida; e, por fim, "ainda tem muita gente, muita informação; não está balanceado". Por isso a
+ilustração (ilustracao-v2312d.png, sem texto) tem só seis pessoas, mesa simples e céu limpo.
+O título fica sobre o céu, sem nada atrás; a família fica no meio, sem texto por cima; as frases,
+o apoio e a logo ficam embaixo, sobre o verde-escuro.
 
-Uso: python3 boas_festas_v4.py ilustracao.png logo.png saida.jpg
+Uso: python3 boas_festas_2412.py ilustracao.png logo.png saida.jpg
 """
 import sys
 import numpy as np
@@ -17,17 +18,17 @@ W, H = 1080, 1350
 LIMA, ESCURO, CREME, BRANCO = (183, 222, 71), (5, 38, 22), (245, 246, 237), (255, 255, 255)
 FUNDO = (9, 33, 20)
 X = 60
-DESCE = 50          # a ilustração desce 50 px para a faixa do título caber em cima
-TOPO0, TOPO1 = 262, 372      # o verde do título vai até TOPO0 e some até TOPO1
-BASE0, BASE1 = 905, 1040     # a ilustração some no verde entre BASE0 e BASE1
+DESCE = 0           # a ilustração entra na posição original
+TOPO0, TOPO1 = -200, -100    # sem véu em cima: o céu da ilustração já é limpo
+BASE0, BASE1 = 878, 972      # a ilustração some no verde entre BASE0 e BASE1
 
 
 def fonte(p, t):
     return ImageFont.truetype(F.format(p), t)
 
 
-def realce(bgr, ganho=1.18, gama=0.82, wb=(1.0, 1.05, 1.16), sat=0.84, usm=(1.1, 0.6), claridade=0.06):
-    """Mais luz e menos âmbar, com cor e contraste contidos para não disputar com o texto."""
+def realce(bgr, ganho=1.12, gama=0.88, wb=(1.0, 1.03, 1.08), sat=0.95, usm=(1.0, 0.4), claridade=0.04):
+    """Um pouco mais de luz e de nitidez, sem carregar a cor."""
     a = bgr[:, :, ::-1].astype(np.float32) / 255.0 * np.array(wb, np.float32)
     L = 0.2126 * a[:, :, 0] + 0.7152 * a[:, :, 1] + 0.0722 * a[:, :, 2]
     L2 = np.power(np.clip(L * ganho, 0, None), gama)
@@ -69,9 +70,6 @@ def main(base, logo, saida):
     a_topo = 1 - suave(y, TOPO0, TOPO1)
     a_base = suave(y, BASE0, BASE1)
     alfa = np.maximum(a_topo, a_base)[:, None, None]
-    x = np.arange(W, dtype=np.float32)
-    lado = 1 - 0.16 * np.clip(np.abs(x - W / 2) / (W / 2) - 0.72, 0, 1)[None, :, None] / 0.28
-    tela = tela * lado
     tela = tela * (1 - alfa) + np.array(FUNDO, np.float32) * alfa
     im = Image.fromarray(np.clip(tela + 0.5, 0, 255).astype(np.uint8))
     d = ImageDraw.Draw(im)
@@ -79,10 +77,10 @@ def main(base, logo, saida):
     # etiqueta e título, sobre o verde
     fe = fonte("Bold", 27)
     te = "VÉSPERA DE NATAL"
-    caixa(im, (X, 62, int(X + d.textlength(te, font=fe) + 48), 114), LIMA, 10)
+    caixa(im, (X, 84, int(X + d.textlength(te, font=fe) + 48), 136), LIMA, 10)
     d = ImageDraw.Draw(im)
-    texto_centro_v(d, X + 24, 88, te, fe, ESCURO)
-    d.text((X - 6, 250), "Boas festas", font=fonte("Bold", 152), fill=BRANCO, anchor="ls")
+    texto_centro_v(d, X + 24, 110, te, fe, ESCURO)
+    d.text((X - 6, 278), "Boas festas", font=fonte("Bold", 152), fill=BRANCO, anchor="ls")
 
     # frases
     f1, f2 = fonte("Bold", 82), fonte("Bold", 90)

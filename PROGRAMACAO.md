@@ -45,7 +45,8 @@ As pastas abaixo estão neste ramo (`publicacoes`). Os links "raw" do GitHub sã
 
 - Rascunhos antigos de 27/11 (foto do peão já usada em 15/11), 28/11 (CAR e CEFIR, foto do pivô já usada em 12/11), 29/11 (onça), 30/11 (Estatuto da Terra) e 01/12 (plantio): ficam como rascunho no Metricool.
 - Story do Dia Mundial do Solo (05/12): a data saiu da sequência.
-- Reel e Story de due diligence (23/12): repetiam as informações do post de 23/11 (imagens de 20 a 30 anos, embargos, obrigações que passam ao comprador).
+- Story e post do Google de due diligence (23/12): repetiam as informações do post de 23/11 (imagens de 20 a 30 anos, embargos, obrigações que passam ao comprador). Continuam em rascunho.
+- Reel de due diligence (23/12): saiu desta lista em 23/12/2026. O dono da conta, avisado da repetição, mandou corrigir e publicar no mesmo dia: agendado para 23/12 às 18:00, com o cartão final sem telefone e sem pedido de comentário (reel-v2312.mp4) e a legenda curta. Sem Story e sem par no Google.
 - Post antigo de Feliz 2027 (2027 com o zero como pivô): trocado pela arte refeita em 25/11.
 
 ## Capas em foto (02/12/2026)

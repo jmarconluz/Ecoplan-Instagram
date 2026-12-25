@@ -79,7 +79,7 @@ A pedido do dono da conta, o feed volta a alternar foto e arte: o post de servi�
 
 ## Situação no Metricool (24/12/2026, conferência semanal)
 
-- Instagram e Google conferidos de 24/12 a 14/01: todos os dias do calendário com feed, Story e par no Google, no horário certo. Nada a agendar na janela. Os dias 17, 20 e 23/01 entram na próxima conferência (já agendados desde 04/12).
+- Instagram e Google conferidos de 24/12 a 14/01: todos os dias do calendário com feed, Story e par no Google, no horário certo. Nada a agendar na janela. Os dias 17, 20 e 23/01 entram na próxima conferência.
 - Ainda fora das regras de 10/12/2026, aguardando o dono da conta: Reel de 30/12 e carrossel de 05/01 (telefones e "Comente"), 01/01 ("Conte nos comentários"), 02, 08, 11 e 14/01 ("Comente ...").
 
 ## Situação no Metricool (17/12/2026, conferência semanal)

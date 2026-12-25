@@ -22,6 +22,7 @@ As pastas abaixo estão neste ramo (`publicacoes`). Os links "raw" do GitHub sã
 | 15/12 (ter) | Carrossel (5) + Story | Matrícula: dividiu, juntou ou mediu de novo? | 2026/12/2026-12-17_matricula |
 | 18/12 (sex) | Imagem + Story | Comunicado: recesso de 19/12 a 03/01 | 2026/12/2026-12-18_recesso-fim-de-ano |
 | 21/12 (seg) | Imagem (foto) | Fim de ano no campo: soja em fileiras | 2026/11/2026-11-22_soja-em-fileiras |
+| 21/12 (seg) 18:00 | Notícia (atualização diária) | Dívidas rurais: Resolução CMN nº 5.360/2026, contratação até 16/04/2027 | — |
 | 24/12 (qui) | Imagem + Story | Boas festas | 2026/12/2026-12-24_boas-festas |
 | 25/12 (sex) | Imagem + Story | Data especial: Feliz Natal | 2026/12/2026-12-25_feliz-natal |
 | 27/12 (dom) | Carrossel (4) + Story | Agenda da virada: soja até 31/12, novo SEIA e crédito rural em 04/01, cadastro até 15/01 (conferir em 26/12) | 2026/12/2026-12-26_agenda-da-virada |
@@ -75,6 +76,11 @@ A pedido do dono da conta, o feed volta a alternar foto e arte: o post de servi�
 
 - Alerta do SEIA: capa refeita para 30/11 ("Falta 1 semana", calendário de 30/11 a 04/12).
 - Algodão: marcador da linha do tempo trocado para "20/01 · faltam 21 dias".
+
+## Situação no Metricool (24/12/2026, conferência semanal)
+
+- Instagram e Google conferidos de 24/12 a 14/01: todos os dias do calendário com feed, Story e par no Google, no horário certo. Nada a agendar na janela. Os dias 17, 20 e 23/01 entram na próxima conferência (já agendados desde 04/12).
+- Ainda fora das regras de 10/12/2026, aguardando o dono da conta: Reel de 30/12 e carrossel de 05/01 (telefones e "Comente"), 01/01 ("Conte nos comentários"), 02, 08, 11 e 14/01 ("Comente ...").
 
 ## Situação no Metricool (17/12/2026, conferência semanal)
 

@@ -25,7 +25,7 @@ As pastas abaixo estão neste ramo (`publicacoes`). Os links "raw" do GitHub sã
 | 21/12 (seg) 18:00 | Notícia (atualização diária) | Dívidas rurais: Resolução CMN nº 5.360/2026, contratação até 16/04/2027 | — |
 | 24/12 (qui) | Imagem + Story | Boas festas | 2026/12/2026-12-24_boas-festas |
 | 25/12 (sex) | Imagem + Story | Data especial: Feliz Natal | 2026/12/2026-12-25_feliz-natal |
-| 27/12 (dom) | Carrossel (4) + Story | Agenda da virada: soja até 31/12, novo SEIA e crédito rural em 04/01, cadastro até 15/01 (conferir em 26/12) | 2026/12/2026-12-26_agenda-da-virada |
+| 27/12 (dom) | Carrossel (4) + Story | Agenda da virada: novo SEIA e crédito rural em 04/01, soja até 15/01 (prazo prorrogado; conferido e trocado em 26/12) | 2026/12/2026-12-26_agenda-da-virada |
 | 30/12 (qua) | Reel + Story | Regularização completa do imóvel e boas festas | 2026/12/2026-12-29_institucional |
 | 01/01 (sex) | Imagem + Story | Data especial: Feliz 2027, plantar é acreditar no amanhã | 2027/01/2027-01-01_plantar-e-acreditar |
 | 02/01 (sáb) | Carrossel (3) + Story | Lei antidesmatamento da União Europeia em aplicação (conferir em 01/01) | 2027/01/2027-01-07_lei-antidesmatamento-ue |
@@ -76,6 +76,16 @@ A pedido do dono da conta, o feed volta a alternar foto e arte: o post de servi�
 
 - Alerta do SEIA: capa refeita para 30/11 ("Falta 1 semana", calendário de 30/11 a 04/12).
 - Algodão: marcador da linha do tempo trocado para "20/01 · faltam 21 dias".
+
+## Data da soja no post de 27/12 (26/12/2026)
+
+Com o sim do dono da conta ("Trocar a data da soja", em 26/12/2026), os três posts de 27/12 foram trocados no Metricool às 09h05: carrossel das 10:00 (legenda, capa e slide 2), Story das 12:00 (arte e texto alternativo) e publicação do Google das 10:00 (texto, arte e texto alternativo).
+
+- Motivo: a Adab prorrogou a semeadura e o replantio da soja na Região I de 31/12/2026 para 15/01/2027 (Portaria nº 116, de 22/12/2026, Diário Oficial do Estado de 23/12/2026), segundo o Canal Rural e outros quatro veículos. O texto no Diário Oficial não foi aberto.
+- A data de 15/01 para o cadastro da lavoura saiu das peças, porque o prazo depois da prorrogação não foi achado; entrou "confirme o prazo com a Adab".
+- A peça passou de quatro para três datas: novo SEIA em 04/01, crédito rural em 04/01 e fim da semeadura da soja em 15/01. As duas de 04/01 foram conferidas em 26/12 (página de perguntas do Inema; página do Ministério do Meio Ambiente sobre o Manual de Crédito Rural). A bancada do agro pediu em 17/12 o adiamento da regra do crédito rural; não foi achada decisão.
+- Artes novas, com o sufixo -v2612, na pasta do post: slide-1-v2612.jpg, slide-2-v2612.jpg, story-v2612.jpg e google-v2612.jpg. Os slides 3 e 4 não mudaram.
+- Conferido no Metricool depois da troca, em 26/12/2026 às 09h06. "Marcar como feito com IA" segue desligado.
 
 ## Pedidos de comentário retirados (25/12/2026)
 

@@ -69,3 +69,43 @@ FONTES (conferidas em 20/11/2026)
 - Publicação: 27/12/2026, 10:00. Com o sim do dono da conta ("Trocar os 20", em 25/12/2026), o post agendado no Metricool ficou sem pedido de comentário. Regra dele de 10/12/2026: pedido de comentário no máximo em um post por mês (em janeiro fica o de 01/01; em fevereiro, o de 02/02).
 - Legenda no Metricool: não mudou (já não pedia comentário).
 - Arte: slide-4-v2512.jpg no lugar do slide-4-v1012.jpg. Sai "Comente LICENÇA / ou fale com a Ecoplan pelo direct."; entra "Fale com a Ecoplan pelo DIRECT". As outras três imagens não mudaram.
+
+## AJUSTE DE 26/12/2026: DATA NOVA DA SOJA (15/01)
+
+Com o sim do dono da conta ("Trocar a data da soja", em 26/12/2026). A Adab prorrogou a semeadura e o replantio da soja na Região I de 31/12/2026 para 15/01/2027 (Portaria nº 116, de 22/12/2026, Diário Oficial do Estado de 23/12/2026), segundo o Canal Rural e outros quatro veículos; o texto no Diário Oficial não foi aberto. O prazo do cadastro da lavoura depois da prorrogação não foi achado, então a data de 15/01 para o cadastro saiu e entrou "confirme o prazo com a Adab". As legendas e os textos alternativos acima ficam como registro da versão anterior.
+
+- Artes em uso: slide-1-v2612.jpg (capa: "as três datas para anotar"), slide-2-v2612.jpg ("O limite mudou: plantio até 15/01."), slide-3.jpg, slide-4-v2512.jpg, story-v2612.jpg e google-v2612.jpg. Fora de uso: slide-1-foto.jpg, slide-2.jpg, story.jpg e a arte anterior do Google.
+
+LEGENDA NO METRICOOL (Instagram, 27/12 às 10:00)
+
+Virada de ano no Oeste: três datas para anotar.
+
+04/01: novo SEIA do Inema
+04/01: crédito rural checa supressão após 31/07/2019 (imóveis acima de 15 módulos)
+15/01: fim da semeadura da soja, prazo prorrogado pela Adab
+
+O cadastro da lavoura também é obrigatório: confirme o prazo com a Adab.
+
+Salve este post.
+
+Fontes: Adab, Portarias nº 040/2026 e nº 116/2026; Inema; Resolução CMN nº 5.303/2026.
+
+GOOGLE NO METRICOOL (27/12 às 10:00)
+
+Virada de ano no Oeste da Bahia: três datas para anotar.
+
+4 de janeiro: entrada prevista do novo SEIA, do Inema
+4 de janeiro: no crédito rural, o banco passa a checar supressão de vegetação após 31 de julho de 2019 em imóveis com mais de 15 módulos fiscais
+15 de janeiro: fim da semeadura da soja na Região I, que inclui o Oeste, prazo prorrogado pela Adab
+
+O cadastro da lavoura de soja também é obrigatório: confirme o prazo com a Adab.
+
+Fale com a Ecoplan pelos contatos deste perfil.
+
+Fontes: Adab, Portarias nº 040 e nº 116, de 2026; Inema; Resolução CMN nº 5.303, de 2026.
+
+TEXTO ALTERNATIVO NO METRICOOL
+- slide-1-v2612.jpg: Capa com foto de milho ao pôr do sol: virada de ano no campo, as três datas para anotar.
+- slide-2-v2612.jpg: Slide 2: soja no Oeste, plantio até 15/01, prazo prorrogado; confirme com a Adab o prazo do cadastro da lavoura.
+- story-v2612.jpg: Ilustração de uma noite de lua cheia sobre a soja recém-plantada, com a sede da fazenda iluminada ao fundo. Agenda do Oeste: plantio da soja estendido no Oeste até 15/01. Fim da semeadura na Região I, que inclui o Oeste, em 15/01; cadastro da lavoura, confirme o prazo com a Adab. Fonte: Adab, Portaria nº 116, de 22/12/2026.
+- google-v2612.jpg: Arte da Ecoplan em verde-escuro com a ilustração de um pivô central na lavoura ao amanhecer: virada de ano no campo, três datas. Novo SEIA e crédito rural em 04/01 e fim do plantio da soja em 15/01.

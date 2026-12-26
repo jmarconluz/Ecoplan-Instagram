@@ -34,3 +34,9 @@ No Oeste Baiano há unidades federais, como o Refúgio de Vida Silvestre das Ver
 Fale com a Ecoplan pelos contatos deste perfil.
 
 Fonte: Lei nº 9.985/2000; Resolução Conama nº 428/2010.
+
+## AJUSTE DE 25/12/2026: SEM PEDIDO DE COMENTÁRIO
+
+- Publicação: 10/02/2027, 10:00. Com o sim do dono da conta ("Trocar os 20", em 25/12/2026), o post agendado no Metricool ficou sem pedido de comentário. Regra dele de 10/12/2026: pedido de comentário no máximo em um post por mês (em janeiro fica o de 01/01; em fevereiro, o de 02/02).
+- Legenda no Metricool: a chamada "Comente ICMBIO ou fale com a Ecoplan pelo direct." virou "Fale com a Ecoplan pelo direct."; o resto da legenda agendada não mudou.
+- Arte: não mudou.

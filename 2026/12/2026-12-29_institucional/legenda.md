@@ -64,3 +64,10 @@ FONTES (conferidas em 20/11/2026)
 - Legenda: a linha "Envie este vídeo para quem precisa." entra antes da chamada "Comente <PALAVRA>", no lugar da pergunta para os comentários (teste aprovado pelo dono da conta).
 - Vídeo: reel-v0312.mp4, com a trilha instrumental própria "porteira" (ferramentas/trilha/trilha.py).
 - Trilha retirada em 03/12/2026 (o dono da conta não gostou do áudio): o vídeo agendado voltou a ser o sem som, reel-v0212.mp4.
+
+## AJUSTE DE 25/12/2026: SEM PEDIDO DE COMENTÁRIO
+
+- Publicação: 30/12/2026, 10:00 (Reel). Com o sim do dono da conta ("Trocar os 20", em 25/12/2026), o post agendado no Metricool ficou sem pedido de comentário. Regra dele de 10/12/2026: pedido de comentário no máximo em um post por mês (em janeiro fica o de 01/01; em fevereiro, o de 02/02).
+- Legenda no Metricool: "Comente REGULARIZAR ou fale com a Ecoplan:" virou "Fale com a Ecoplan:", com os mesmos telefones (fixo primeiro); o resto não mudou.
+- Vídeo: reel-v2512.mp4 no lugar do reel-v0212.mp4. Só o cartão final muda (sem "Comente REGULARIZAR"); mesma duração, mesmo número de quadros e mesma capa.
+- Texto alternativo: o fim passou a ser "Fale com a Ecoplan: telefone (77) 3611-2464; WhatsApp (77) 99971-4185."

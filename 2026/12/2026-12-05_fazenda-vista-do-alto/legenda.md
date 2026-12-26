@@ -41,3 +41,9 @@ TEXTO ALTERNATIVO
 - capa.jpg: Capa do Reel: ilustração de uma fazenda vista do alto, com talhões, pivôs e rio, e o plano de voo de um drone desenhado por cima. Sensoriamento remoto visual: a fazenda vista do alto conta muita coisa.
 - story.jpg: Ilustração de um talhão visto do alto, com as linhas de plantio, uma falha de plantio, manchas de solo arenoso, terraços e um sulco de erosão. 5 de dezembro, Dia Mundial do Solo: do alto, o solo conta a história da lavoura. Erosão e caminho da água; falhas de plantio e manchas de solo. Fotos e vídeos aéreos: (77) 99971-4185.
 - google.jpg: Arte da Ecoplan em verde-escuro com curvas de nível e a ilustração de uma fazenda vista do alto, com talhões, pivôs e o plano de voo de um drone: a fazenda vista do alto conta muita coisa. Fotos e vídeos aéreos com drone para planejar talhões, estradas e drenagem e acompanhar a lavoura.
+
+## AJUSTE DE 25/12/2026: SEM PEDIDO DE COMENTÁRIO
+
+- Publicação: 07/02/2027, 08:30 (Reel). Com o sim do dono da conta ("Trocar os 20", em 25/12/2026), o post agendado no Metricool ficou sem pedido de comentário. Regra dele de 10/12/2026: pedido de comentário no máximo em um post por mês (em janeiro fica o de 01/01; em fevereiro, o de 02/02).
+- Legenda no Metricool: a chamada "Comente DRONE ou fale com a Ecoplan pelo direct." virou "Fale com a Ecoplan pelo direct."; o resto da legenda agendada não mudou.
+- Vídeo: reel-v2512.mp4 no lugar do reel-v1012.mp4. Só o cartão final muda ("Fale com a Ecoplan pelo DIRECT"); mesma duração, mesmo número de quadros e mesma capa.

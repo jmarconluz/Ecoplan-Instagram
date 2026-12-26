@@ -26,3 +26,9 @@ Texto alternativo: Foto de silos metálicos de grãos, com caminhões graneleiro
 
 - Publicação em 14/01 às 10:00 (antes, 08:30), no Instagram e no Google; Story às 12:00.
 - Legenda: a linha "Envie este post para quem precisa." entra antes da chamada "Comente <PALAVRA>", no lugar da pergunta para os comentários (teste aprovado pelo dono da conta).
+
+## AJUSTE DE 25/12/2026: SEM PEDIDO DE COMENTÁRIO
+
+- Publicação: 14/01/2027, 10:00. Com o sim do dono da conta ("Trocar os 20", em 25/12/2026), o post agendado no Metricool ficou sem pedido de comentário. Regra dele de 10/12/2026: pedido de comentário no máximo em um post por mês (em janeiro fica o de 01/01; em fevereiro, o de 02/02).
+- Legenda no Metricool: a chamada "Comente IBAMA ou fale com a Ecoplan pelo direct." virou "Fale com a Ecoplan pelo direct."; o resto da legenda agendada não mudou.
+- Arte: não mudou.

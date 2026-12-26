@@ -34,3 +34,9 @@ Mudou a atividade, o endereço ou o responsável? O cadastro também precisa mud
 Fale com a Ecoplan pelos contatos deste perfil.
 
 Fonte: Lei nº 6.938/1981, art. 17, II; Instrução Normativa Ibama nº 13/2021.
+
+## AJUSTE DE 25/12/2026: SEM PEDIDO DE COMENTÁRIO
+
+- Publicação: 22/02/2027, 10:00. Com o sim do dono da conta ("Trocar os 20", em 25/12/2026), o post agendado no Metricool ficou sem pedido de comentário. Regra dele de 10/12/2026: pedido de comentário no máximo em um post por mês (em janeiro fica o de 01/01; em fevereiro, o de 02/02).
+- Legenda no Metricool: a chamada "Comente CTF ou fale com a Ecoplan pelo direct." virou "Fale com a Ecoplan pelo direct."; o resto da legenda agendada não mudou.
+- Arte: não mudou.

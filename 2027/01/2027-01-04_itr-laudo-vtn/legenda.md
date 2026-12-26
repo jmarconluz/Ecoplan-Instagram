@@ -60,3 +60,10 @@ FONTES (conferidas em 25/11/2026)
 
 - Publicação em 05/01 às 10:00 (antes, 08:30), no Instagram e no Google; Story às 12:00.
 - Legenda: a linha "Envie este post para quem precisa." entra antes da chamada "Comente <PALAVRA>", no lugar da pergunta para os comentários (teste aprovado pelo dono da conta).
+
+## AJUSTE DE 25/12/2026: SEM PEDIDO DE COMENTÁRIO
+
+- Publicação: 05/01/2027, 10:00. Com o sim do dono da conta ("Trocar os 20", em 25/12/2026), o post agendado no Metricool ficou sem pedido de comentário. Regra dele de 10/12/2026: pedido de comentário no máximo em um post por mês (em janeiro fica o de 01/01; em fevereiro, o de 02/02).
+- Legenda no Metricool: "Comente ITR ou fale com a Ecoplan:" virou "Fale com a Ecoplan:", com os mesmos telefones (fixo primeiro); o resto não mudou.
+- Arte: slide-5-v2512.jpg no lugar do slide-5-v0212.jpg, com "Fale com a Ecoplan" e os dois telefones. As outras quatro imagens não mudaram.
+- Texto alternativo da imagem 5: o fim passou a ser "Fale com a Ecoplan: telefone (77) 3611-2464; WhatsApp (77) 99971-4185."

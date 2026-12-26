@@ -42,3 +42,9 @@ TEXTO ALTERNATIVO
 
 FONTES (conferidas em 25/11/2026)
 - Confea, notícia sobre o Dia do Engenheiro Ambiental (31 de janeiro; primeira turma formada em 31/01/1997, na Unitins, hoje UFT)
+
+## AJUSTE DE 25/12/2026: SEM PEDIDO DE COMENTÁRIO
+
+- Publicação: 31/01/2027, 08:30. Com o sim do dono da conta ("Trocar os 20", em 25/12/2026), o post agendado no Metricool ficou sem pedido de comentário. Regra dele de 10/12/2026: pedido de comentário no máximo em um post por mês (em janeiro fica o de 01/01; em fevereiro, o de 02/02).
+- Legenda no Metricool: saiu a linha "Qual cuidado ambiental faz mais diferença na sua fazenda? Conte nos comentários."; a legenda termina em "...no campo."
+- Arte: não mudou.

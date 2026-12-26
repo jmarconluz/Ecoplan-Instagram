@@ -77,6 +77,21 @@ A pedido do dono da conta, o feed volta a alternar foto e arte: o post de servi�
 - Alerta do SEIA: capa refeita para 30/11 ("Falta 1 semana", calendário de 30/11 a 04/12).
 - Algodão: marcador da linha do tempo trocado para "20/01 · faltam 21 dias".
 
+## Pedidos de comentário retirados (25/12/2026)
+
+Com o sim do dono da conta ("Trocar os 20", em 25/12/2026), 20 dos 25 posts de feed e Reels agendados de 27/12/2026 a 28/02/2027 ficaram sem pedido de comentário no Metricool. Regra dele de 10/12/2026: pedido de comentário no máximo em um post por mês.
+
+- Pedido mantido, um por mês: 01/01 ("O que você vai plantar em 2027? Conte nos comentários.") e 02/02 ("Tem vereda na sua fazenda? Conte nos comentários."). Dezembro já teve pedidos em posts publicados.
+- Legenda com "Fale com a Ecoplan pelo direct." no lugar de "Comente <PALAVRA> ou fale com a Ecoplan pelo direct.": 02, 08, 11, 14, 17 e 23/01; 01, 04, 07, 10, 13, 16, 19, 22, 25 e 28/02.
+- Legenda com "Fale com a Ecoplan:" e os dois telefones (fixo primeiro), sem "Comente": Reel de 30/12 e carrossel de 05/01.
+- 31/01: saiu a pergunta para os comentários; a legenda termina em "...no campo."
+- 27/12: a legenda já não pedia; mudou só a imagem 4.
+- Artes novas, com o sufixo -v2512 na pasta de cada post: imagem 4 de 27/12; vídeo de 30/12; imagem 3 de 02/01; imagem 5 de 05, 11, 17 e 23/01; vídeo de 07/02. Só a chamada muda; o estilo é o das peças já agendadas.
+- Sem pedido desde antes: 20/01, 26/01 e 05/02. Stories e publicações do Google não pediam e não foram tocados.
+- Conferido no Metricool depois da troca, em 25/12/2026 às 22h45: nenhum post agendado até 28/02 tem "Comente"; "Conte nos comentários" só em 01/01 e 02/02. "Marcar como feito com IA" segue desligado em todos.
+- Com isso, deixam de estar pendentes os itens da conferência de 24/12 sobre "Comente" em 30/12, 02, 05, 08, 11 e 14/01. Os telefones de 30/12 e 05/01 continuam nas duas peças.
+- Detalhe de cada troca: seção "AJUSTE DE 25/12/2026" no legenda.md de cada pasta.
+
 ## Situação no Metricool (24/12/2026, conferência semanal)
 
 - Instagram e Google conferidos de 24/12 a 14/01: todos os dias do calendário com feed, Story e par no Google, no horário certo. Nada a agendar na janela. Os dias 17, 20 e 23/01 entram na próxima conferência.

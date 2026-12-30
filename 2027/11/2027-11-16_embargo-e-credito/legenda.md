@@ -1,4 +1,4 @@
-Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO: não agendar sem ele.
+Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO. Sem o vídeo, sai como imagem única (plano B, no fim desta página).
 Tipo: serviço
 Serviço: Crédito rural
 Formato: Reel (capa pronta) + Story + Google
@@ -36,7 +36,13 @@ Fala: Área embargada trava o crédito da fazenda inteira? Depende do embargo e 
 O que filmar: Pergunta na tela e mapa com a área embargada em destaque.
 Fim: logo da Ecoplan e "Fale com a gente pelo direct".
 
+SE O VÍDEO NÃO FOR GRAVADO
+
+Publicar como imagem única: plano-b_arte.jpg no feed e plano-b_story.jpg no Story. O Google fica igual.
+Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post para quem precisa."
+
 TEXTO ALTERNATIVO
 
 - capa: Arte da Ecoplan com o título "Área embargada trava o crédito da fazenda inteira?".
+- plano-b_arte: Arte da Ecoplan com o título "Área embargada trava o crédito da fazenda inteira?".
 - story: "Depende da regra e do caso."

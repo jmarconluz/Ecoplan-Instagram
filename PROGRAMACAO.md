@@ -187,20 +187,20 @@ Pendente: as artes são ilustração própria; a troca pelas versões do Gemini 
 
 ## Março a dezembro de 2027 (montada em 30/12/2026)
 
-A pedido do dono da conta ("Faça já com as artes conforme padrão que já estabelecemos", 30/12/2026): 100 posts com as artes feitas no padrão Essencial, em 28 carrosséis, 41 Reels (capa e roteiro) e 31 imagens únicas, cada um com Story e imagem do Google. Cada pasta tem o legenda.md com a legenda, o texto do Google, o roteiro do vídeo, o texto alternativo e o que conferir antes. Galeria com todas as artes: https://claude.ai/artifact/321VeEiqpAnXSDxrDmVVTP. Gerador das peças: ferramentas/essencial_2027.
+A pedido do dono da conta ("Faça já com as artes conforme padrão que já estabelecemos", 30/12/2026): 100 posts com as artes feitas no padrão Essencial, em 28 carrosséis, 41 Reels (capa e roteiro) e 31 imagens únicas, cada um com Story e imagem do Google. Dos 41 Reels, 38 têm também um plano B em imagem única, para o caso de o vídeo não ser gravado. Cada pasta tem o legenda.md com a legenda, o texto do Google, o roteiro do vídeo, o texto alternativo e o que conferir antes. Galeria com todas as artes: https://claude.ai/artifact/321VeEiqpAnXSDxrDmVVTP. Gerador das peças: ferramentas/essencial_2027.
 
 **Agendamento: aguardando o sim do dono da conta.** Enquanto esta linha não mudar, a conferência semanal avisa que faltam estes posts, mas não agenda nenhum deles.
 
 Como usar cada situação, depois do sim:
 
 - **Pronta:** agendar dentro da janela da conferência semanal. Conferir antes o item "Conferir antes" do legenda.md, na fonte oficial; se algo mudou, corrigir o texto e a arte.
-- **Falta gravar:** é Reel, com a capa e o roteiro na pasta. Não agendar sem o vídeo gravado pela equipe. Se o vídeo não chegar até uma semana antes da data, avisar o dono da conta.
+- **Falta gravar:** é Reel, com a capa e o roteiro na pasta. O vídeo gravado pela equipe entra na mesma pasta, como reel.mp4, e o post sai como Reel. Se, na última conferência semanal antes da data, o vídeo não estiver lá, o post sai como imagem única: plano-b_arte.jpg no feed, plano-b_story.jpg no Story e o ajuste da legenda que está no legenda.md. Em 04/06, 10/06 e 25/11 não há plano B, porque o assunto só funciona em vídeo: avisar o dono da conta na conferência anterior e não agendar sem o vídeo.
 - **Falta confirmar:** a arte ou a legenda tem um trecho entre colchetes, à espera de data ou número. Buscar o dado na fonte oficial, trocar o trecho no gerador, refazer a peça e só então agendar. Nunca publicar texto entre colchetes.
 
 Regras desta parte do ano:
 
-- Um post a cada 3 dias, em média (de 2 a 5 dias entre um e outro), sem sábado nem domingo. Feed e Google às 10:00 (datas com 08:30 na tabela, às 08:30), Story às 12:00 e notícia às 18:00 em aberto.
-- O mesmo serviço pode voltar com outro assunto: são 23 serviços para 100 posts, e o dono da conta foi avisado disso em 30/12/2026. Continua proibido repetir arte, foto ou informação.
+- Os dias de post de serviço são só os das tabelas abaixo. A contagem fixa de 3 em 3 dias do roteiro da tarefa não vale neste período: não criar post de serviço em outro dia. A média continua de um post a cada 3 dias (de 2 a 5 dias entre um e outro), sem sábado nem domingo. Feed e Google às 10:00 (datas com 08:30 na tabela, às 08:30), Story às 12:00 e notícia às 18:00 em aberto.
+- O mesmo serviço pode voltar com outro assunto: são 23 serviços para 100 posts, e o dono da conta foi avisado disso em 30/12/2026. O intervalo pode ser menor que 30 dias quando o prazo do ano pede (ITR em agosto e calendário do campo entre setembro e outubro). Continua proibido repetir arte, foto ou informação.
 - Capa com foto e capa com arte se alternam, com no máximo três seguidas do mesmo tipo. Quem trocar uma capa mantém a alternância.
 - Pedido de comentário, um por mês: 22/03, 14/04, 26/05, 10/06, 28/07, 27/08, 10/09, 08/10, 04/11 e 28/12. Telefone na arte ou na legenda: 22/03, 12/04, 24/05, 07/06, 13/07, 24/08, 27/09, 18/10, 10/11, 01/12 e 16/12.
 - Os posts "Mais de ..." usam os números do site da Ecoplan (até novembro de 2026). Atualizar com o escritório antes de agendar.

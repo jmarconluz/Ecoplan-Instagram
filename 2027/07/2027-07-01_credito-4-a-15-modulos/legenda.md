@@ -1,4 +1,4 @@
-Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO: não agendar sem ele. FALTA CONFIRMAR A DATA (ver Conferir antes).
+Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO. Sem o vídeo, sai como imagem única (plano B, no fim desta página). FALTA CONFIRMAR A DATA (ver Conferir antes).
 Tipo: serviço
 Serviço: Crédito rural
 Formato: Reel (capa pronta) + Story + Google
@@ -38,7 +38,13 @@ Fala: [CONFIRMAR A DATA] A partir de hoje, quem tem fazenda de 4 a 15 módulos f
 O que filmar: Pergunta na tela, mapa da fazenda e documentos.
 Fim: logo da Ecoplan e "Fale com a gente pelo direct".
 
+SE O VÍDEO NÃO FOR GRAVADO
+
+Publicar como imagem única: plano-b_arte.jpg no feed e plano-b_story.jpg no Story. O Google fica igual.
+Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post para quem precisa."
+
 TEXTO ALTERNATIVO
 
 - capa: Arte da Ecoplan sobre foto com o título "Começa hoje: banco confere desmate em fazenda de 4 a 15 módulos".
+- plano-b_arte: Arte da Ecoplan sobre foto com o título "Começa hoje: banco confere desmate em fazenda de 4 a 15 módulos".
 - story: "O que o banco passa a olhar."

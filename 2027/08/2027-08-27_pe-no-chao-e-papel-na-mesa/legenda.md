@@ -1,4 +1,4 @@
-Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO: não agendar sem ele.
+Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO. Sem o vídeo, sai como imagem única (plano B, no fim desta página).
 Tipo: serviço
 Serviço: Consultoria imobiliária
 Formato: Reel (capa pronta) + Story + Google
@@ -37,7 +37,12 @@ Fala: Comprar fazenda é pé no chão e papel na mesa. Pé no chão para ver a t
 O que filmar: Juliano na câmera, com o CRECI na tela.
 Fim: logo da Ecoplan e "Fale com a gente pelo direct".
 
+SE O VÍDEO NÃO FOR GRAVADO
+
+Publicar como imagem única: plano-b_arte.jpg no feed e plano-b_story.jpg no Story. O Google fica igual.
+
 TEXTO ALTERNATIVO
 
 - capa: Arte da Ecoplan com o título "Comprar fazenda: pé no chão e papel na mesa".
+- plano-b_arte: Arte da Ecoplan com o título "Comprar fazenda: pé no chão e papel na mesa".
 - story: "Hoje é o Dia do Corretor de Imóveis."

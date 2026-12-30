@@ -32,6 +32,10 @@ Fala: A mesma área, seis meses depois. Em maio, a seca chegando. Em novembro, a
 O que filmar: Dois voos no mesmo ponto: um em maio, outro em novembro.
 Fim: logo da Ecoplan e "Fale com a gente pelo direct".
 
+SE O VÍDEO NÃO FOR GRAVADO
+
+Sem plano B: o assunto só funciona em vídeo. Avisar o dono da conta com uma semana de antecedência.
+
 TEXTO ALTERNATIVO
 
 - capa: Arte da Ecoplan sobre foto com o título "A mesma área, seis meses depois".

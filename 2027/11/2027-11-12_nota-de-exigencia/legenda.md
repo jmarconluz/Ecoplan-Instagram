@@ -1,4 +1,4 @@
-Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO: não agendar sem ele.
+Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO. Sem o vídeo, sai como imagem única (plano B, no fim desta página).
 Tipo: serviço
 Serviço: Cartório e matrícula
 Formato: Reel (capa pronta) + Story + Google
@@ -35,7 +35,13 @@ Fala: O cartório devolveu o documento? Calma. A nota de exigência diz o que fa
 O que filmar: Nota fictícia na tela, com cada item sendo marcado.
 Fim: logo da Ecoplan e "Fale com a gente pelo direct".
 
+SE O VÍDEO NÃO FOR GRAVADO
+
+Publicar como imagem única: plano-b_arte.jpg no feed e plano-b_story.jpg no Story. O Google fica igual.
+Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post para quem precisa."
+
 TEXTO ALTERNATIVO
 
 - capa: Arte da Ecoplan com o título "O cartório devolveu o documento? Veja como responder".
+- plano-b_arte: Arte da Ecoplan com o título "O cartório devolveu o documento? Veja como responder".
 - story: "Nota de exigência se responde."

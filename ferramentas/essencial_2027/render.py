@@ -21,7 +21,7 @@ def tam(txt,a):            # tamanho inicial pelo comprimento
     for lim,px in a:
         if n<=lim: return px
     return a[-1][1]
-def fit(cls,txt,px,st=""): return f'<div class="{cls} fit" style="font-size:{px}px;{st}">{E(txt)}</div>'
+def fit(cls,txt,px,st=""): txt=txt.replace(" equipe de "," equipe\u00a0de "); return f'<div class="{cls} fit" style="font-size:{px}px;{st}">{E(txt)}</div>'
 def rot(p): return f'<div class="rot">{E(S[p["serv"]])}</div>'
 def setas(cor="#BFE5B3"): return f'<div class="abs pag" style="right:76px;top:104px;display:flex;align-items:center;gap:16px">Arraste <svg width="54" height="24" viewBox="0 0 54 24" fill="none" stroke="#4CBD38" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h46M39 3l10 9-10 9"/></svg></div>'
 OP={18:"40% 60%",38:"60% 50%",44:"50% 60%",5:"50% 30%",12:"50% 70%",13:"50% 62%",61:"50% 60%"}
@@ -37,7 +37,7 @@ def capa(p,w=1080,h=1350):
         num=f'<div class="t" style="font-size:210px;line-height:.95;margin-top:8px">{p["num"]}</div>' if p.get("num") else ""
         tit=p["rot"] if p.get("num") else p["titulo"]
         px=78 if p.get("num") else tam(tit,[(34,98),(48,90),(62,82),(200,74)])
-        return "ft esc",foto_fundo(p["foto"],G45)+seta+f'<div class="abs box" style="left:76px;right:76px;bottom:70px"><div>{rot(p)}</div>{num}{fit("t",tit,px,"margin-top:20px")}<div style="display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-top:28px;min-height:150px"><div class="ap" style="font-size:40px;padding-bottom:6px">{E(a)}{"<br>Desde 2009, até novembro de 2026." if p.get("num") and False else ""}</div><img src="logo3x.png" style="width:236px;flex:none"></div></div>'
+        return "ft esc",foto_fundo(p["foto"],G45)+seta+f'<div class="abs box" style="left:76px;right:76px;bottom:70px"><div>{rot(p)}</div>{num}{fit("t",tit,px,"margin-top:20px")}{url(p,43,26) if p.get("pb") else ""}<div style="display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-top:28px;min-height:150px"><div class="ap" style="font-size:40px;padding-bottom:6px">{E(a)}{f'<div style="font-size:27px;margin-top:10px;white-space:nowrap">{CRE}</div>' if p.get("pb") and p["serv"]=="imob" else ""}</div><img src="logo3x.png" style="width:236px;flex:none"></div></div>'
     if p.get("num"):   # dado grande sem foto
         return "cla",f'<div class="abs" style="left:86px;top:110px">{rot(p)}</div><div class="abs" style="right:80px;top:80px;width:210px;height:210px">{ic(ICO[p["data"][5:]],"#007A38","#4CBD38",3)}</div><div class="abs t fit1" style="left:80px;top:430px;width:920px;font-size:210px;color:#005C2A;white-space:nowrap">{E(p["num"])}</div><div class="abs" style="left:86px;right:120px;top:700px;font-size:62px;line-height:1.35">{E(p["rot"])}</div><div class="abs fon" style="left:86px;bottom:84px;width:600px">Fonte: {E(p["fonte"] or "")}</div>'+LG%(270,"right:72px;bottom:60px")
     if p.get("itens"):
@@ -45,7 +45,7 @@ def capa(p,w=1080,h=1350):
         return "bra",f'<div class="abs eco" style="left:0;right:0;top:0;height:470px"></div><div class="abs eco box" style="left:86px;right:300px;top:84px;height:330px;justify-content:center">{rot(p)}{fit("t",p["titulo"],tam(p["titulo"],[(40,72),(60,64),(200,56)]),"margin-top:26px")}</div><div class="abs" style="right:76px;top:96px;width:190px;height:190px">{ic(ICO[p["data"][5:]])}</div><div class="abs box" style="left:86px;right:86px;top:500px;height:600px">{its}</div><div class="abs fon" style="left:86px;bottom:84px;width:600px">{("Fonte: "+E(p["fonte"])) if p.get("fonte") else ""}</div>'+LG%(270,"right:72px;bottom:56px")
     px=tam(p["titulo"],[(34,104),(48,94),(62,86),(200,78)])
     des=ICO[p["data"][5:]]
-    return "esc",LG%(330,"left:66px;top:66px")+seta+f'<div class="abs" style="right:84px;top:236px;width:330px;height:330px;opacity:.95">{ic(des)}</div><div class="abs box" style="left:86px;right:86px;bottom:92px"><div class="fil"></div>{fit("t",p["titulo"],px,"margin-top:56px;max-height:520px")}<div class="ap" style="font-size:44px;margin-top:34px">{E(a)}</div><div class="fon" style="margin-top:56px;font-size:36px">Barreiras-BA · Oeste Baiano</div></div>'
+    return "esc",LG%(330,"left:66px;top:66px")+seta+f'<div class="abs" style="right:84px;top:236px;width:330px;height:330px;opacity:.95">{ic(des)}</div><div class="abs box" style="left:86px;right:86px;bottom:92px"><div class="fil"></div>{fit("t",p["titulo"],px,"margin-top:56px;max-height:520px")}<div class="ap" style="font-size:44px;margin-top:34px">{E(a)}</div>{url(p,43,10)+cre(p,"margin-top:14px") if p.get("pb") else ""}<div class="fon" style="margin-top:56px;font-size:36px">Barreiras-BA · Oeste Baiano</div></div>'
 def interno(p,s,i,n):
     pag=f'<div class="abs pag" style="left:86px;bottom:88px">{i} de {n}</div>'; lg=LG%(230,"right:76px;bottom:58px")
     if s["t"] in "LP":
@@ -96,6 +96,12 @@ for(const e of document.querySelectorAll('.fit')){let f=parseFloat(getComputedSt
 for(const e of document.querySelectorAll('.fit1')){let f=parseFloat(getComputedStyle(e).fontSize);while(f>60&&e.scrollWidth>e.clientWidth+1){f-=6;e.style.fontSize=f+'px'}}
 for(const e of document.querySelectorAll('#p div,#p span')){if(!e.innerText||e.children.length)continue;const b=e.getBoundingClientRect();if(b.right>P.right-30||b.left<P.left+30||b.bottom>P.bottom-20||b.top<P.top+20||e.scrollWidth>e.clientWidth+3)r.push(e.innerText.slice(0,40)+' '+[b.left|0,b.top|0,b.right|0,b.bottom|0])}
 return r}"""
+SOVIDEO=("06-04","06-10","11-25")      # o assunto só funciona em vídeo: sem plano B
+def plano_b(p,idx):
+    # se o vídeo não for gravado, o Reel sai como imagem única, com estas duas peças
+    if p["tipo"]!="R" or p["data"][5:] in SOVIDEO: return []
+    q=dict(p,tipo="U",pb=1,apoio="" if p["serv"]=="kmz" else p["st"])
+    return [("plano-b_arte",1080,1350,capa(q)),("plano-b_story",1080,1920,story(q,idx%2))]
 def pecas(p,idx):
     d=p["dir"]; o=[]
     if p["tipo"]=="R": o.append(("capa",1080,1920,reel(p)))
@@ -106,7 +112,7 @@ def pecas(p,idx):
         for i,s in enumerate(p["slides"],2): o.append((f"slide-{i}",1080,1350,interno(p,s,i,n)))
         if n>1: o.append((f"slide-{n}",1080,1350,fecho(p,n)))
     else: o.append(("arte",1080,1350,capa(p)))
-    o.append(("story",1080,1920,story(p,idx%2))); o.append(("google",1200,900,google(p)))
+    o.append(("story",1080,1920,story(p,idx%2))); o.append(("google",1200,900,google(p))); o+=plano_b(p,idx)
     return [(f"{OUT}/{d}/{n}.jpg",w,h,c,b) for n,w,h,(c,b) in o]
 if __name__=="__main__":
     sel=sys.argv[1:]; av=0; tot=0

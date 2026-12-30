@@ -1,4 +1,4 @@
-Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO: não agendar sem ele.
+Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO. Sem o vídeo, sai como imagem única (plano B, no fim desta página).
 Tipo: data especial ou comunicado
 Serviço: Ecoplan
 Formato: Reel (capa pronta) + Story + Google
@@ -30,7 +30,12 @@ Fala: Barreiras faz 136 anos. Foi daqui que a Ecoplan acompanhou o Oeste virar u
 O que filmar: Imagens reais da cidade, do campo e da equipe.
 Fim: logo da Ecoplan e "Fale com a gente pelo direct".
 
+SE O VÍDEO NÃO FOR GRAVADO
+
+Publicar como imagem única: plano-b_arte.jpg no feed e plano-b_story.jpg no Story. O Google fica igual.
+
 TEXTO ALTERNATIVO
 
 - capa: Arte da Ecoplan com o título "Barreiras, 136 anos: a gente faz parte dessa história".
+- plano-b_arte: Arte da Ecoplan com o título "Barreiras, 136 anos: a gente faz parte dessa história".
 - story: "Parabéns, Barreiras!"

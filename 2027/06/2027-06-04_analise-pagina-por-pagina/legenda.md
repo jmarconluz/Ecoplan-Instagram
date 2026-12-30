@@ -40,6 +40,10 @@ Fala: Quer ver uma análise de fazendas por dentro? Este é o relatório de uma 
 O que filmar: Tela do relatório de uma fazenda fictícia, passando as páginas.
 Fim: logo da Ecoplan e "Fale com a gente pelo direct".
 
+SE O VÍDEO NÃO FOR GRAVADO
+
+Sem plano B: o assunto só funciona em vídeo. Avisar o dono da conta com uma semana de antecedência.
+
 TEXTO ALTERNATIVO
 
 - capa: Arte da Ecoplan com o título "Veja uma análise de fazenda pronta, página por página".

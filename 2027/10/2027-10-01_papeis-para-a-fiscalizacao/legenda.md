@@ -1,4 +1,4 @@
-Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO: não agendar sem ele.
+Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO. Sem o vídeo, sai como imagem única (plano B, no fim desta página).
 Tipo: serviço
 Serviço: Multas e embargos
 Formato: Reel (capa pronta) + Story + Google
@@ -38,7 +38,13 @@ Fala: A fiscalização chegou na fazenda. Quais papéis deixar à mão? CAR, lic
 O que filmar: Pasta sendo aberta na mesa da sede.
 Fim: logo da Ecoplan e "Fale com a gente pelo direct".
 
+SE O VÍDEO NÃO FOR GRAVADO
+
+Publicar como imagem única: plano-b_arte.jpg no feed e plano-b_story.jpg no Story. O Google fica igual.
+Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post para quem precisa."
+
 TEXTO ALTERNATIVO
 
 - capa: Arte da Ecoplan sobre foto com o título "A fiscalização chegou: quais papéis deixar à mão?".
+- plano-b_arte: Arte da Ecoplan sobre foto com o título "A fiscalização chegou: quais papéis deixar à mão?".
 - story: "Pasta pronta deixa a visita mais tranquila."

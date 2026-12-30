@@ -29,9 +29,10 @@ def alt(p,n,s=None):
     if s["t"]=="F": return s["texto"]
     if s["t"]=="N": return f'{s["num"]}: {s["texto"]}. {s["fonte"]}'
     return f'Desenho. {s["titulo"]}: {s["texto"]}'
+SOVIDEO=("06-04","06-10","11-25")
 def pend(p): return any(k in (p.get("conf") or "")+p["leg"]+p.get("apoio","") for k in ("CONFIRMAR","PREENCHER"))
 def situacao(p):
-    if p["tipo"]=="R": return "Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO: não agendar sem ele."+(" FALTA CONFIRMAR A DATA (ver Conferir antes)." if pend(p) else "")
+    if p["tipo"]=="R": return "Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO"+(": não agendar sem ele." if p["data"][5:] in SOVIDEO else ". Sem o vídeo, sai como imagem única (plano B, no fim desta página).")+(" FALTA CONFIRMAR A DATA (ver Conferir antes)." if pend(p) else "")
     return ("Arte pronta em 30/12/2026. FALTA CONFIRMAR (ver Conferir antes): não agendar com texto entre colchetes." if pend(p) else "Arte pronta em 30/12/2026, sem agendamento.")
 def md(p):
     d,m=p["data"][8:],p["data"][5:7]; h=p.get("hora","10:00").zfill(5); n=len(p["slides"])+2
@@ -43,10 +44,12 @@ def md(p):
     if p.get("conf"): o.append("Conferir antes: "+p["conf"])
     o+=["","LEGENDA","",p["leg"],"",fim(p),"","STORY (sem texto de legenda)",p["st"],"","GOOGLE (PERFIL DA EMPRESA)",""]+([] if p["leg"].split()[:3]==p["titulo"].split()[:3] else [p["titulo"]+("" if p["titulo"].endswith("?") else "."),""])+[p["leg"],"",fim(p,True)]
     if p["tipo"]=="R": o+=["","ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)","",f'Na tela, desde o primeiro segundo: "{p["titulo"]}"',f'Fala: {p["leg"]}',f'O que filmar: {p["grav"]}','Fim: logo da Ecoplan e "Fale com a gente pelo direct".']
+    if p["tipo"]=="R": o+=["","SE O VÍDEO NÃO FOR GRAVADO",""]+(["Sem plano B: o assunto só funciona em vídeo. Avisar o dono da conta com uma semana de antecedência."] if p["data"][5:] in SOVIDEO else ['Publicar como imagem única: plano-b_arte.jpg no feed e plano-b_story.jpg no Story. O Google fica igual.']+([] if p.get("hom") or p.get("q") else ['Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post para quem precisa."']))
     o+=["","TEXTO ALTERNATIVO",""]
     if p["tipo"]=="C" and p["slides"]:
         o.append(f'- slide-1: {alt(p,"slide-1")}'); o+=[f"- slide-{i}: {alt(p,'',s)}" for i,s in enumerate(p["slides"],2)]; o.append(f"- slide-{n}: Fechamento da Ecoplan, com o convite para falar pelo direct.")
     else: o.append(f'- {"arte" if p["tipo"]=="U" else "capa"}: {alt(p,"arte")}')
+    if p["tipo"]=="R" and p["data"][5:] not in SOVIDEO: o.append(f'- plano-b_arte: {alt(p,"arte")}')
     o.append(f'- story: "{p["st"]}"'); return re.sub(r"\n{3,}","\n\n","\n".join(o))+"\n"
 if __name__=="__main__":
     R=sys.argv[1] if len(sys.argv)>1 else str(AQUI.parents[1]); mx=[]

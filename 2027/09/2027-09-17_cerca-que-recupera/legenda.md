@@ -1,4 +1,4 @@
-Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO: não agendar sem ele.
+Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO. Sem o vídeo, sai como imagem única (plano B, no fim desta página).
 Tipo: serviço
 Serviço: Recuperação de área
 Formato: Reel (capa pronta) + Story + Google
@@ -35,7 +35,13 @@ Fala: Recuperar a área pode começar com uma cerca. Onde ainda há raiz e semen
 O que filmar: A mesma área cercada, antes e depois.
 Fim: logo da Ecoplan e "Fale com a gente pelo direct".
 
+SE O VÍDEO NÃO FOR GRAVADO
+
+Publicar como imagem única: plano-b_arte.jpg no feed e plano-b_story.jpg no Story. O Google fica igual.
+Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post para quem precisa."
+
 TEXTO ALTERNATIVO
 
 - capa: Arte da Ecoplan sobre foto com o título "Recuperar a área pode começar com uma cerca".
+- plano-b_arte: Arte da Ecoplan sobre foto com o título "Recuperar a área pode começar com uma cerca".
 - story: "Às vezes, basta deixar a área descansar."

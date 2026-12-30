@@ -1,4 +1,4 @@
-Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO: não agendar sem ele.
+Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO. Sem o vídeo, sai como imagem única (plano B, no fim desta página).
 Tipo: serviço
 Serviço: Consultoria imobiliária
 Formato: Reel (capa pronta) + Story + Google
@@ -39,7 +39,13 @@ Fala: Vai vender a fazenda? Monte a pasta antes do anúncio: matrícula atualiza
 O que filmar: Pasta aberta na mesa, com os seis documentos entrando um a um.
 Fim: logo da Ecoplan e "Fale com a gente pelo direct".
 
+SE O VÍDEO NÃO FOR GRAVADO
+
+Publicar como imagem única: plano-b_arte.jpg no feed e plano-b_story.jpg no Story. O Google fica igual.
+Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post para quem precisa."
+
 TEXTO ALTERNATIVO
 
 - capa: Arte da Ecoplan sobre foto com o título "Vai vender a fazenda? Monte esta pasta antes do anúncio".
+- plano-b_arte: Arte da Ecoplan sobre foto com o título "Vai vender a fazenda? Monte esta pasta antes do anúncio".
 - story: "Papel em ordem ajuda a fechar negócio."

@@ -1,4 +1,4 @@
-Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO: não agendar sem ele.
+Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO. Sem o vídeo, sai como imagem única (plano B, no fim desta página).
 Tipo: serviço
 Serviço: Reserva Legal e APP
 Formato: Reel (capa pronta) + Story + Google
@@ -36,7 +36,12 @@ Fala: Cerrado em pé também trabalha pela lavoura. Ele guarda água no solo, se
 O que filmar: Imagens reais do Cerrado perto da lavoura.
 Fim: logo da Ecoplan e "Fale com a gente pelo direct".
 
+SE O VÍDEO NÃO FOR GRAVADO
+
+Publicar como imagem única: plano-b_arte.jpg no feed e plano-b_story.jpg no Story. O Google fica igual.
+
 TEXTO ALTERNATIVO
 
 - capa: Arte da Ecoplan sobre foto com o título "Cerrado em pé também trabalha pela lavoura".
+- plano-b_arte: Arte da Ecoplan sobre foto com o título "Cerrado em pé também trabalha pela lavoura".
 - story: "Amanhã é o Dia do Cerrado."

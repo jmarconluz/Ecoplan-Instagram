@@ -34,6 +34,10 @@ Fala: Fomos à feira com uma pergunta: o que mais trava o financiamento da fazen
 O que filmar: Três respostas curtas de produtores, com legenda na tela.
 Fim: logo da Ecoplan e "Fale com a gente pelo direct".
 
+SE O VÍDEO NÃO FOR GRAVADO
+
+Sem plano B: o assunto só funciona em vídeo. Avisar o dono da conta com uma semana de antecedência.
+
 TEXTO ALTERNATIVO
 
 - capa: Arte da Ecoplan com o título "Na feira: o que mais trava o financiamento da fazenda?".

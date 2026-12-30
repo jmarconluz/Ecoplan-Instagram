@@ -1,0 +1,41 @@
+Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO: não agendar sem ele.
+Tipo: serviço
+Serviço: Drone
+Formato: Reel (capa pronta) + Story + Google
+Publicação prevista: 09/07/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
+Marcar como feito com IA: não
+Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Arte: foto Pexels 15060612 (licença livre, sem crédito obrigatório)
+
+LEGENDA
+
+Do drone ao mapa em três passos. Primeiro, o voo cobre a área inteira. Depois, o programa junta centenas de fotos em uma imagem só. No fim, dá para medir talhão, estrada e represa na tela. Para a divisa no cartório, vale o georreferenciamento. Para o dia a dia da fazenda, o mapa resolve.
+
+Envie este vídeo para quem precisa.
+
+Fale com a Ecoplan pelo direct ou pelo link do perfil.
+
+Fonte: Lei nº 6.496/1977 (ART).
+
+STORY (sem texto de legenda)
+Foto de cima também mede.
+
+GOOGLE (PERFIL DA EMPRESA)
+
+Do drone ao mapa em três passos. Primeiro, o voo cobre a área inteira. Depois, o programa junta centenas de fotos em uma imagem só. No fim, dá para medir talhão, estrada e represa na tela. Para a divisa no cartório, vale o georreferenciamento. Para o dia a dia da fazenda, o mapa resolve.
+
+Fale com a Ecoplan pelos contatos deste perfil.
+
+Fonte: Lei nº 6.496/1977 (ART).
+
+ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
+
+Na tela, desde o primeiro segundo: "Do drone ao mapa: a imagem vira medida"
+Fala: Do drone ao mapa em três passos. Primeiro, o voo cobre a área inteira. Depois, o programa junta centenas de fotos em uma imagem só. No fim, dá para medir talhão, estrada e represa na tela. Para a divisa no cartório, vale o georreferenciamento. Para o dia a dia da fazenda, o mapa resolve.
+O que filmar: Voo, montagem da imagem e medição na tela.
+Fim: logo da Ecoplan e "Fale com a gente pelo direct".
+
+TEXTO ALTERNATIVO
+
+- capa: Arte da Ecoplan sobre foto com o título "Do drone ao mapa: a imagem vira medida".
+- story: "Foto de cima também mede."

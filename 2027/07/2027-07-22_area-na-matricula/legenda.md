@@ -1,0 +1,41 @@
+Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO: não agendar sem ele.
+Tipo: serviço
+Serviço: Topografia
+Formato: Reel (capa pronta) + Story + Google
+Publicação prevista: 22/07/2027 (quinta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
+Marcar como feito com IA: não
+Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Arte: foto Pexels 96715 (licença livre, sem crédito obrigatório)
+
+LEGENDA
+
+Sua fazenda tem o tamanho que está na matrícula? Muita medida antiga foi feita com corda, bússola ou só por estimativa. Hoje, a medição em campo mostra a área real. Se houver diferença, a lei permite corrigir direto no cartório, com planta, memorial e a concordância dos vizinhos.
+
+Envie este vídeo para quem precisa.
+
+Fale com a Ecoplan pelo direct ou pelo link do perfil.
+
+Fonte: Lei nº 6.015/1973, art. 213.
+
+STORY (sem texto de legenda)
+Medição antiga pode ter erro.
+
+GOOGLE (PERFIL DA EMPRESA)
+
+Sua fazenda tem o tamanho que está na matrícula? Muita medida antiga foi feita com corda, bússola ou só por estimativa. Hoje, a medição em campo mostra a área real. Se houver diferença, a lei permite corrigir direto no cartório, com planta, memorial e a concordância dos vizinhos.
+
+Fale com a Ecoplan pelos contatos deste perfil.
+
+Fonte: Lei nº 6.015/1973, art. 213.
+
+ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
+
+Na tela, desde o primeiro segundo: "Sua fazenda tem o tamanho que está na matrícula?"
+Fala: Sua fazenda tem o tamanho que está na matrícula? Muita medida antiga foi feita com corda, bússola ou só por estimativa. Hoje, a medição em campo mostra a área real. Se houver diferença, a lei permite corrigir direto no cartório, com planta, memorial e a concordância dos vizinhos.
+O que filmar: Medição em campo e a comparação das duas áreas na tela.
+Fim: logo da Ecoplan e "Fale com a gente pelo direct".
+
+TEXTO ALTERNATIVO
+
+- capa: Arte da Ecoplan sobre foto com o título "Sua fazenda tem o tamanho que está na matrícula?".
+- story: "Medição antiga pode ter erro."

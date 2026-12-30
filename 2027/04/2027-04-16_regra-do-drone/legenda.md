@@ -1,0 +1,42 @@
+Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO: não agendar sem ele.
+Tipo: serviço
+Serviço: Drone
+Formato: Reel (capa pronta) + Story + Google
+Publicação prevista: 16/04/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
+Marcar como feito com IA: não
+Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Arte: foto Pexels 20207947 (licença livre, sem crédito obrigatório)
+Conferir antes: Texto do RBAC 100 e regra do DECEA em vigor.
+
+LEGENDA
+
+Tem drone na fazenda? A regra do voo mudou em 2026. Três cuidados antes de decolar: confira se o aparelho está cadastrado na ANAC, veja se a área permite o voo e fique longe de pessoas e de pista de pouso. Voo certo protege a equipe e o equipamento.
+
+Envie este vídeo para quem precisa.
+
+Fale com a Ecoplan pelo direct ou pelo link do perfil.
+
+Fonte: ANAC, RBAC nº 100; DECEA.
+
+STORY (sem texto de legenda)
+Drone na fazenda também tem regra.
+
+GOOGLE (PERFIL DA EMPRESA)
+
+Tem drone na fazenda? A regra do voo mudou em 2026. Três cuidados antes de decolar: confira se o aparelho está cadastrado na ANAC, veja se a área permite o voo e fique longe de pessoas e de pista de pouso. Voo certo protege a equipe e o equipamento.
+
+Fale com a Ecoplan pelos contatos deste perfil.
+
+Fonte: ANAC, RBAC nº 100; DECEA.
+
+ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
+
+Na tela, desde o primeiro segundo: "Tem drone na fazenda? A regra do voo mudou"
+Fala: Tem drone na fazenda? A regra do voo mudou em 2026. Três cuidados antes de decolar: confira se o aparelho está cadastrado na ANAC, veja se a área permite o voo e fique longe de pessoas e de pista de pouso. Voo certo protege a equipe e o equipamento.
+O que filmar: Drone decolando na beira da lavoura e a imagem de cima.
+Fim: logo da Ecoplan e "Fale com a gente pelo direct".
+
+TEXTO ALTERNATIVO
+
+- capa: Arte da Ecoplan sobre foto com o título "Tem drone na fazenda? A regra do voo mudou".
+- story: "Drone na fazenda também tem regra."

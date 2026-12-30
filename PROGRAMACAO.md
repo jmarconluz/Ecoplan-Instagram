@@ -1,6 +1,6 @@
-# Programação do Instagram @ecoplanbarreiras: 27/11/2026 a 31/01/2027
+# Programação do Instagram @ecoplanbarreiras: 27/11/2026 a 30/12/2027
 
-Refeita em 27/11/2026, a pedido do dono da conta: um post a cada 3 dias a partir de 27/11, com exceção das datas especiais (11/12, Dia do Engenheiro; 25/12, Natal; 01/01, Ano Novo; 31/01, Dia do Engenheiro Ambiental). Feed às 08:30 e Story às 12:00 (horário de Brasília). Em janeiro de 2027 valem as datas da troca de 30/12/2026 (seção abaixo da tabela).
+Refeita em 27/11/2026, a pedido do dono da conta: um post a cada 3 dias a partir de 27/11, com exceção das datas especiais (11/12, Dia do Engenheiro; 25/12, Natal; 01/01, Ano Novo; 31/01, Dia do Engenheiro Ambiental). Feed às 08:30 e Story às 12:00 (horário de Brasília). Em janeiro de 2027 valem as datas da troca de 30/12/2026 (seção abaixo da tabela). Fevereiro e o período de março a dezembro de 2027 têm seção própria, no fim da página.
 
 Regra: nenhuma arte ou informação repetida, nem entre as peças nem com o que já foi publicado. O Story de cada dia reforça o post do mesmo dia.
 
@@ -184,3 +184,174 @@ Regras: um post a cada 3 dias (01, 04, 07, 10, 13, 16, 19, 22, 25 e 28/02), serv
 Pendente: as artes são ilustração própria; a troca pelas versões do Gemini e por capas em foto real fica para quando o navegador do app estiver disponível (nesta sessão ele não abriu, e os sites de fotos estão bloqueados no ambiente).
 
 **Alternância foto e arte (regra permanente, 10/12/2026):** no feed de fevereiro, 04, 13, 19 e 25/02 têm capa com foto real (padrão capas_foto: foto em cima, faixa verde-escura, mesmo título e selo); 02, 05, 10, 16, 22 e 28/02 ficam em arte; 07/02 é o Reel de drone. Fotos novas em fotos/banco/, conferidas contra todo o histórico (SIFT).
+
+## Março a dezembro de 2027 (montada em 30/12/2026)
+
+A pedido do dono da conta ("Faça já com as artes conforme padrão que já estabelecemos", 30/12/2026): 100 posts com as artes feitas no padrão Essencial, em 28 carrosséis, 41 Reels (capa e roteiro) e 31 imagens únicas, cada um com Story e imagem do Google. Cada pasta tem o legenda.md com a legenda, o texto do Google, o roteiro do vídeo, o texto alternativo e o que conferir antes. Galeria com todas as artes: https://claude.ai/artifact/321VeEiqpAnXSDxrDmVVTP. Gerador das peças: ferramentas/essencial_2027.
+
+**Agendamento: aguardando o sim do dono da conta.** Enquanto esta linha não mudar, a conferência semanal avisa que faltam estes posts, mas não agenda nenhum deles.
+
+Como usar cada situação, depois do sim:
+
+- **Pronta:** agendar dentro da janela da conferência semanal. Conferir antes o item "Conferir antes" do legenda.md, na fonte oficial; se algo mudou, corrigir o texto e a arte.
+- **Falta gravar:** é Reel, com a capa e o roteiro na pasta. Não agendar sem o vídeo gravado pela equipe. Se o vídeo não chegar até uma semana antes da data, avisar o dono da conta.
+- **Falta confirmar:** a arte ou a legenda tem um trecho entre colchetes, à espera de data ou número. Buscar o dado na fonte oficial, trocar o trecho no gerador, refazer a peça e só então agendar. Nunca publicar texto entre colchetes.
+
+Regras desta parte do ano:
+
+- Um post a cada 3 dias, em média (de 2 a 5 dias entre um e outro), sem sábado nem domingo. Feed e Google às 10:00 (datas com 08:30 na tabela, às 08:30), Story às 12:00 e notícia às 18:00 em aberto.
+- O mesmo serviço pode voltar com outro assunto: são 23 serviços para 100 posts, e o dono da conta foi avisado disso em 30/12/2026. Continua proibido repetir arte, foto ou informação.
+- Capa com foto e capa com arte se alternam, com no máximo três seguidas do mesmo tipo. Quem trocar uma capa mantém a alternância.
+- Pedido de comentário, um por mês: 22/03, 14/04, 26/05, 10/06, 28/07, 27/08, 10/09, 08/10, 04/11 e 28/12. Telefone na arte ou na legenda: 22/03, 12/04, 24/05, 07/06, 13/07, 24/08, 27/09, 18/10, 10/11, 01/12 e 16/12.
+- Os posts "Mais de ..." usam os números do site da Ecoplan (até novembro de 2026). Atualizar com o escritório antes de agendar.
+- 12/10, Dia do Engenheiro Agrônomo: a foto é de lavoura. Se o dono da conta mandar uma foto dele em campo, ela entra no lugar.
+
+### Março
+
+| Data | Formato | Tema | Pasta | Situação |
+|---|---|---|---|---|
+| 03/03 (qua) | Carrossel (5) + Story + Google | CAR e CEFIR: Seu cadastro foi para o SICAR. Chegou tudo certo? | 2027/03/2027-03-03_cadastro-no-sicar | Pronta |
+| 05/03 (sex) | Reel + Story + Google | Topografia: Mediu a fazenda no celular? Veja para que serve | 2027/03/2027-03-05_medicao-no-celular | Falta gravar |
+| 09/03 (ter) | Carrossel (5) + Story + Google | Georreferenciamento: Sobreposição no SIGEF: dois imóveis no mesmo chão | 2027/03/2027-03-09_sobreposicao-no-sigef | Pronta |
+| 12/03 (sex) | Reel + Story + Google | Cartório e matrícula: Escritura assinada não basta: falta registrar | 2027/03/2027-03-12_escritura-e-registro | Falta gravar |
+| 15/03 (seg) | Carrossel (4) + Story + Google | Laudos técnicos: Banco, Receita e Justiça: cada um pede um laudo diferente | 2027/03/2027-03-15_um-laudo-para-cada-uso | Pronta |
+| 18/03 (qui) | Reel + Story + Google | Consultoria imobiliária: Vai arrendar terra? Confira isto antes do aperto de mão | 2027/03/2027-03-18_antes-de-arrendar | Falta gravar |
+| 22/03 (seg) | Imagem + Story + Google | Outorga e poços: Mais de 350 outorgas de água desde 2009 | 2027/03/2027-03-22_350-outorgas | Pronta |
+| 25/03 (qui) | Imagem + Story + Google | Ibama: RAPP: o envio ao Ibama termina em 31 de março | 2027/03/2027-03-25_rapp-ultima-semana | Pronta |
+| 30/03 (ter) | Carrossel (4) + Story + Google | Reserva Legal e APP: Represa e piscinão precisam de faixa de mata em volta? | 2027/03/2027-03-30_represa-e-app | Pronta |
+
+### Abril
+
+| Data | Formato | Tema | Pasta | Situação |
+|---|---|---|---|---|
+| 02/04 (sex) | Reel + Story + Google | ECOKMZ: Como salvar o KML da fazenda no Google Earth | 2027/04/2027-04-02_como-salvar-o-kml | Falta gravar |
+| 05/04 (seg) | Carrossel (4) + Story + Google | Cadastros do Incra: Os 4 números da sua fazenda: sabe onde está cada um? | 2027/04/2027-04-05_quatro-numeros-da-fazenda | Pronta |
+| 08/04 (qui) | Reel + Story + Google | Multas e embargos: Notificação não é multa, mas tem prazo | 2027/04/2027-04-08_notificacao-tem-prazo | Falta gravar |
+| 12/04 (seg) | Imagem + Story + Google | Cartório e matrícula: Mais de 800 processos de matrícula e cartório | 2027/04/2027-04-12_800-matriculas | Pronta |
+| 14/04 (qua) | Carrossel (4) + Story + Google | Topografia: Curva de nível: a linha que segura a água e o solo | 2027/04/2027-04-14_curva-de-nivel | Pronta |
+| 16/04 (sex) | Reel + Story + Google | Drone: Tem drone na fazenda? A regra do voo mudou | 2027/04/2027-04-16_regra-do-drone | Falta gravar |
+| 20/04 (ter) | Carrossel (4) + Story + Google | Licenciamento: Licença na mão? Agora começam as condicionantes | 2027/04/2027-04-20_condicionantes-da-licenca | Pronta |
+| 23/04 (sex) | Reel + Story + Google | Georreferenciamento: Precisa da assinatura do vizinho para georreferenciar? | 2027/04/2027-04-23_assinatura-do-vizinho | Falta gravar |
+| 26/04 (seg) | Carrossel (4) + Story + Google | ITR e Receita: De onde sai o valor da terra usado no ITR? | 2027/04/2027-04-26_valor-da-terra-no-itr | Pronta |
+| 29/04 (qui) | Reel + Story + Google | Fogo e aceiros: Aceiro: planeje antes da seca | 2027/04/2027-04-29_aceiro-antes-da-seca | Falta gravar |
+
+### Maio
+
+| Data | Formato | Tema | Pasta | Situação |
+|---|---|---|---|---|
+| 03/05 (seg) | Carrossel (5) + Story + Google | Crédito rural: Quantos módulos fiscais tem a sua fazenda? | 2027/05/2027-05-03_modulos-fiscais | Pronta |
+| 05/05 (qua) | Imagem + Story + Google | Reserva Legal e APP: Reserva Legal não é área perdida: veja o que pode | 2027/05/2027-05-05_usar-a-reserva-legal | Pronta |
+| 07/05 (sex) | Reel + Story + Google | Inventário florestal: Como se mede uma floresta? Parcela por parcela | 2027/05/2027-05-07_como-medir-uma-floresta | Falta gravar |
+| 11/05 (ter) | Imagem + Story + Google | Outorga e poços: Usa pouca água? Veja se basta o cadastro | 2027/05/2027-05-11_uso-insignificante | Pronta |
+| 14/05 (sex) | Reel + Story + Google | Cartório e matrícula: Dá para dividir a fazenda em qualquer tamanho? | 2027/05/2027-05-14_fracao-minima | Falta gravar |
+| 17/05 (seg) | Imagem + Story + Google | CAR e CEFIR: Vendeu parte da fazenda? O CAR também muda | 2027/05/2027-05-17_car-depois-da-venda | Pronta |
+| 20/05 (qui) | Reel + Story + Google | Consultoria imobiliária: Vai vender a fazenda? Monte esta pasta antes do anúncio | 2027/05/2027-05-20_pasta-para-vender | Falta gravar |
+| 24/05 (seg) | Carrossel (4) + Story + Google | Cadastros do Incra: CCIR 2027: emita e pague a taxa no prazo | 2027/05/2027-05-24_ccir-2027 | Falta confirmar |
+| 26/05 (qua) 8:30 | Reel + Story + Google | Institucional: Barreiras, 136 anos: a gente faz parte dessa história | 2027/05/2027-05-26_barreiras-136-anos | Falta gravar |
+| 28/05 (sex) | Imagem + Story + Google | Silvicultura: Plantou eucalipto? Informe o plantio em até 1 ano | 2027/05/2027-05-28_informe-o-plantio | Pronta |
+
+### Junho
+
+| Data | Formato | Tema | Pasta | Situação |
+|---|---|---|---|---|
+| 01/06 (ter) | Carrossel (4) + Story + Google | Alertas de desmatamento: Alerta de satélite na fazenda nem sempre é desmate | 2027/06/2027-06-01_alerta-nem-sempre-e-desmate | Pronta |
+| 04/06 (sex) | Reel + Story + Google | ECOKMZ: Veja uma análise de fazenda pronta, página por página | 2027/06/2027-06-04_analise-pagina-por-pagina | Falta gravar |
+| 07/06 (seg) | Imagem + Story + Google | Institucional: Começa hoje a Bahia Farm Show | 2027/06/2027-06-07_bahia-farm-show | Pronta |
+| 10/06 (qui) | Reel + Story + Google | Institucional: Na feira: o que mais trava o financiamento da fazenda? | 2027/06/2027-06-10_o-que-trava-o-financiamento | Falta gravar |
+| 14/06 (seg) | Imagem + Story + Google | Fogo e aceiros: Queima controlada: só com autorização e fora do período proibido | 2027/06/2027-06-14_queima-controlada | Falta confirmar |
+| 16/06 (qua) | Imagem + Story + Google | Georreferenciamento: Achou um marco na divisa? Deixe onde está | 2027/06/2027-06-16_marco-na-divisa | Pronta |
+| 18/06 (sex) | Reel + Story + Google | Licenciamento: Tanque de diesel na fazenda: quando precisa de licença? | 2027/06/2027-06-18_tanque-de-diesel | Falta gravar |
+| 22/06 (ter) | Reel + Story + Google | Reserva Legal e APP: O gado pode beber água no rio? | 2027/06/2027-06-22_gado-e-agua-do-rio | Falta gravar |
+| 25/06 (sex) | Imagem + Story + Google | Calendário do campo: Soja: amanhã começa o vazio sanitário no Oeste | 2027/06/2027-06-25_vazio-sanitario-da-soja | Falta confirmar |
+| 28/06 (seg) | Carrossel (4) + Story + Google | CAR e CEFIR: Quem compra a sua soja vai pedir a origem | 2027/06/2027-06-28_origem-da-soja | Pronta |
+
+### Julho
+
+| Data | Formato | Tema | Pasta | Situação |
+|---|---|---|---|---|
+| 01/07 (qui) | Reel + Story + Google | Crédito rural: Começa hoje: banco confere desmate em fazenda de 4 a 15 módulos | 2027/07/2027-07-01_credito-4-a-15-modulos | Falta gravar e confirmar |
+| 05/07 (seg) | Carrossel (4) + Story + Google | ITR e Receita: Duas fazendas iguais, ITR diferente. Por quê? | 2027/07/2027-07-05_mesma-area-itr-diferente | Pronta |
+| 07/07 (qua) | Imagem + Story + Google | Outorga e poços: Três anos sem usar a água? Cuidado com a outorga | 2027/07/2027-07-07_outorga-sem-uso | Pronta |
+| 09/07 (sex) | Reel + Story + Google | Drone: Do drone ao mapa: a imagem vira medida | 2027/07/2027-07-09_do-drone-ao-mapa | Falta gravar |
+| 13/07 (ter) | Imagem + Story + Google | Laudos técnicos: Mais de 700 laudos técnicos, sempre com responsável | 2027/07/2027-07-13_700-laudos | Pronta |
+| 16/07 (sex) | Reel + Story + Google | Consultoria imobiliária: Fazenda embargada: dá para comprar? | 2027/07/2027-07-16_fazenda-embargada | Falta gravar |
+| 19/07 (seg) | Carrossel (5) + Story + Google | Cartório e matrícula: Como ler a matrícula da fazenda em 1 minuto | 2027/07/2027-07-19_como-ler-a-matricula | Pronta |
+| 22/07 (qui) | Reel + Story + Google | Topografia: Sua fazenda tem o tamanho que está na matrícula? | 2027/07/2027-07-22_area-na-matricula | Falta gravar |
+| 26/07 (seg) | Carrossel (4) + Story + Google | Supressão de vegetação: Limpar o pasto ou suprimir vegetação: onde está a linha? | 2027/07/2027-07-26_limpeza-ou-supressao | Pronta |
+| 28/07 (qua) 8:30 | Imagem + Story + Google | Institucional: Dia do Agricultor: o Oeste começa na sua mão | 2027/07/2027-07-28_dia-do-agricultor | Pronta |
+| 30/07 (sex) | Reel + Story + Google | Reserva Legal e APP: Nascente que seca na estiagem também é protegida? | 2027/07/2027-07-30_nascente-que-seca | Falta gravar |
+
+### Agosto
+
+| Data | Formato | Tema | Pasta | Situação |
+|---|---|---|---|---|
+| 03/08 (ter) | Carrossel (4) + Story + Google | Licenciamento: Já opera sem licença? Existe caminho para regularizar | 2027/08/2027-08-03_regularizar-sem-licenca | Pronta |
+| 06/08 (sex) | Reel + Story + Google | Fogo e aceiros: Fogo entrou na fazenda: registre tudo no mesmo dia | 2027/08/2027-08-06_fogo-na-fazenda | Falta gravar |
+| 09/08 (seg) | Imagem + Story + Google | ITR e Receita: ITR 2027: separe estes documentos antes de declarar | 2027/08/2027-08-09_documentos-do-itr | Falta confirmar |
+| 12/08 (qui) | Reel + Story + Google | Georreferenciamento: Um dia com a equipe de georreferenciamento | 2027/08/2027-08-12_um-dia-com-a-equipe | Falta gravar |
+| 16/08 (seg) | Carrossel (4) + Story + Google | Multas e embargos: Embargo e multa são diferentes: veja o caminho de cada um | 2027/08/2027-08-16_embargo-e-multa | Pronta |
+| 18/08 (qua) | Imagem + Story + Google | Ibama: Parou a atividade? Dê baixa no cadastro do Ibama | 2027/08/2027-08-18_baixa-no-cadastro-do-ibama | Pronta |
+| 20/08 (sex) | Reel + Story + Google | ECOKMZ: Chuva, relevo e solo da fazenda em um só documento | 2027/08/2027-08-20_chuva-relevo-e-solo | Falta gravar |
+| 24/08 (ter) | Imagem + Story + Google | ITR e Receita: Área preservada fora do ITR: o CAR ajuda a provar | 2027/08/2027-08-24_area-preservada-e-itr | Pronta |
+| 27/08 (sex) | Reel + Story + Google | Consultoria imobiliária: Comprar fazenda: pé no chão e papel na mesa | 2027/08/2027-08-27_pe-no-chao-e-papel-na-mesa | Falta gravar |
+| 30/08 (seg) | Carrossel (4) + Story + Google | Cartório e matrícula: A terra ainda está no nome do avô? | 2027/08/2027-08-30_terra-no-nome-do-avo | Pronta |
+
+### Setembro
+
+| Data | Formato | Tema | Pasta | Situação |
+|---|---|---|---|---|
+| 02/09 (qui) | Reel + Story + Google | Licenciamento: Vai construir silo ou armazém? Veja a licença antes | 2027/09/2027-09-02_silo-e-armazem | Falta gravar |
+| 06/09 (seg) | Imagem + Story + Google | Silvicultura: Vai colher eucalipto? Veja o que informar ao órgão | 2027/09/2027-09-06_colheita-do-eucalipto | Pronta |
+| 08/09 (qua) | Imagem + Story + Google | Topografia: Estrada mal locada vira erosão na primeira chuva | 2027/09/2027-09-08_estrada-e-erosao | Pronta |
+| 10/09 (sex) | Reel + Story + Google | Reserva Legal e APP: Cerrado em pé também trabalha pela lavoura | 2027/09/2027-09-10_cerrado-em-pe | Falta gravar |
+| 14/09 (ter) | Carrossel (4) + Story + Google | Alertas de desmatamento: Crédito travado por alerta de satélite? Veja como contestar | 2027/09/2027-09-14_contestar-alerta-no-credito | Pronta |
+| 17/09 (sex) | Reel + Story + Google | Recuperação de área: Recuperar a área pode começar com uma cerca | 2027/09/2027-09-17_cerca-que-recupera | Falta gravar |
+| 20/09 (seg) | Imagem + Story + Google | Calendário do campo: Algodão: começa hoje o vazio sanitário no Oeste | 2027/09/2027-09-20_vazio-sanitario-do-algodao | Falta confirmar |
+| 23/09 (qui) | Reel + Story + Google | Outorga e poços: Sabe quanta água o seu poço tira por dia? | 2027/09/2027-09-23_quanta-agua-o-poco-tira | Falta gravar |
+| 27/09 (seg) | Imagem + Story + Google | CAR e CEFIR: Mais de 900 projetos de CAR e Cefir | 2027/09/2027-09-27_900-cadastros | Pronta |
+| 29/09 (qua) | Imagem + Story + Google | ITR e Receita: ITR: amanhã é o último dia para declarar | 2027/09/2027-09-29_ultimo-dia-do-itr | Falta confirmar |
+
+### Outubro
+
+| Data | Formato | Tema | Pasta | Situação |
+|---|---|---|---|---|
+| 01/10 (sex) | Reel + Story + Google | Multas e embargos: A fiscalização chegou: quais papéis deixar à mão? | 2027/10/2027-10-01_papeis-para-a-fiscalizacao | Falta gravar |
+| 05/10 (ter) | Imagem + Story + Google | Supressão de vegetação: Árvore sozinha no meio do talhão: pode tirar? | 2027/10/2027-10-05_arvore-isolada | Pronta |
+| 08/10 (sex) | Reel + Story + Google | Calendário do campo: Soja: plantio liberado no Oeste | 2027/10/2027-10-08_plantio-da-soja | Falta gravar e confirmar |
+| 12/10 (ter) 8:30 | Imagem + Story + Google | Institucional: Por trás de cada laudo, um engenheiro agrônomo | 2027/10/2027-10-12_dia-do-engenheiro-agronomo | Pronta |
+| 14/10 (qui) | Reel + Story + Google | Consultoria imobiliária: A área tem disputa? Onde procurar antes de comprar | 2027/10/2027-10-14_area-em-disputa | Falta gravar |
+| 18/10 (seg) | Carrossel (4) + Story + Google | Licenciamento: Mais de 500 licenciamentos: veja o caminho de um deles | 2027/10/2027-10-18_500-licenciamentos | Pronta |
+| 20/10 (qua) | Carrossel (4) + Story + Google | Georreferenciamento: Georreferenciamento: faltam 2 anos para o prazo | 2027/10/2027-10-20_prazo-do-georreferenciamento | Falta confirmar |
+| 22/10 (sex) | Reel + Story + Google | Reserva Legal e APP: Borda de chapada também tem faixa protegida | 2027/10/2027-10-22_borda-de-chapada | Falta gravar |
+| 26/10 (ter) | Imagem + Story + Google | Ibama: Lenha e madeira nativa só viajam com documento | 2027/10/2027-10-26_madeira-com-documento | Pronta |
+| 29/10 (sex) | Reel + Story + Google | Outorga e poços: Vendeu a fazenda? A outorga não muda de dono sozinha | 2027/10/2027-10-29_outorga-na-venda | Falta gravar |
+
+### Novembro
+
+| Data | Formato | Tema | Pasta | Situação |
+|---|---|---|---|---|
+| 01/11 (seg) | Carrossel (4) + Story + Google | ITR e Receita: Errou na declaração do ITR? Dá para corrigir | 2027/11/2027-11-01_corrigir-o-itr | Pronta |
+| 04/11 (qui) | Reel + Story + Google | Recuperação de área: Choveu: hora de plantar as mudas | 2027/11/2027-11-04_mudas-na-chuva | Falta gravar |
+| 08/11 (seg) | Carrossel (4) + Story + Google | ECOKMZ: O que esta área plantou nas três últimas safras? | 2027/11/2027-11-08_tres-ultimas-safras | Pronta |
+| 10/11 (qua) | Imagem + Story + Google | Inventário florestal: Mais de 400 inventários florestais feitos em campo | 2027/11/2027-11-10_400-inventarios | Pronta |
+| 12/11 (sex) | Reel + Story + Google | Cartório e matrícula: O cartório devolveu o documento? Veja como responder | 2027/11/2027-11-12_nota-de-exigencia | Falta gravar |
+| 16/11 (ter) | Reel + Story + Google | Crédito rural: Área embargada trava o crédito da fazenda inteira? | 2027/11/2027-11-16_embargo-e-credito | Falta gravar |
+| 19/11 (sex) | Imagem + Story + Google | Calendário do campo: Algodão: domingo abre o plantio no Oeste | 2027/11/2027-11-19_plantio-do-algodao | Falta confirmar |
+| 22/11 (seg) | Carrossel (4) + Story + Google | Silvicultura: Eucalipto: o que a lei mudou e o que ficou | 2027/11/2027-11-22_eucalipto-na-lei | Pronta |
+| 25/11 (qui) | Reel + Story + Google | Drone: A mesma área, seis meses depois | 2027/11/2027-11-25_seis-meses-depois | Falta gravar |
+| 29/11 (seg) | Carrossel (4) + Story + Google | Laudos técnicos: Como um laudo chega ao valor da terra | 2027/11/2027-11-29_como-se-avalia-a-terra | Pronta |
+
+### Dezembro
+
+| Data | Formato | Tema | Pasta | Situação |
+|---|---|---|---|---|
+| 01/12 (qua) | Imagem + Story + Google | Multas e embargos: Mais de 500 casos de multas e embargos | 2027/12/2027-12-01_500-multas-e-embargos | Pronta |
+| 03/12 (sex) | Reel + Story + Google | CAR e CEFIR: Chegou pendência no CAR? Veja onde responder | 2027/12/2027-12-03_pendencia-no-car | Falta gravar |
+| 07/12 (ter) | Carrossel (4) + Story + Google | Licenciamento: Anote os vencimentos de 2028: licença, outorga e cadastros | 2027/12/2027-12-07_vencimentos-de-2028 | Pronta |
+| 10/12 (sex) | Reel + Story + Google | Topografia: Represa nova: quanto de área vai alagar? | 2027/12/2027-12-10_area-de-alagamento | Falta gravar |
+| 13/12 (seg) | Reel + Story + Google | Consultoria imobiliária: Três perguntas para o dono antes de visitar a fazenda | 2027/12/2027-12-13_tres-perguntas-ao-dono | Falta gravar |
+| 16/12 (qui) | Imagem + Story + Google | Institucional: Recesso de fim de ano | 2027/12/2027-12-16_recesso-2027 | Falta confirmar |
+| 20/12 (seg) | Carrossel (4) + Story + Google | Crédito rural: Em 03/01, a regra do crédito chega ao imóvel pequeno | 2027/12/2027-12-20_credito-ate-4-modulos | Falta confirmar |
+| 24/12 (sex) 8:30 | Imagem + Story + Google | Institucional: Boas festas a quem faz o Oeste produzir | 2027/12/2027-12-24_boas-festas-2027 | Pronta |
+| 28/12 (ter) | Carrossel (capa pronta; páginas em dezembro) + Story + Google | Institucional: 2027 em números: obrigado pela confiança | 2027/12/2027-12-28_2027-em-numeros | Falta confirmar |
+| 30/12 (qui) | Imagem + Story + Google | Institucional: Janeiro de 2028: os primeiros prazos do ano | 2027/12/2027-12-30_prazos-de-janeiro-de-2028 | Pronta |

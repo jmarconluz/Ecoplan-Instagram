@@ -1,0 +1,46 @@
+Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO: não agendar sem ele.
+Tipo: serviço
+Serviço: ECOKMZ
+Formato: Reel (capa pronta) + Story + Google
+Publicação prevista: 20/08/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
+Marcar como feito com IA: não
+Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Arte: foto Pexels 34748280 (licença livre, sem crédito obrigatório)
+Conferir antes: O que a análise entrega na data.
+
+LEGENDA
+
+Quanto chove nesta fazenda? O terreno é plano? Qual é o tipo de solo? A análise de fazendas junta chuva, relevo e solo em um só documento, com a fonte de cada dado. É um bom começo para quem vai comprar, arrendar ou planejar a lavoura. Envie o KML da área e receba a sua.
+
+Envie este vídeo para quem precisa.
+
+Acesse a ferramenta direto no site:
+ecoplanambiental.com.br/#enviar-kml
+
+Fale com a Ecoplan pelo direct ou pelo link do perfil.
+
+STORY (sem texto de legenda)
+O que o mapa da fazenda conta.
+
+GOOGLE (PERFIL DA EMPRESA)
+
+Chuva, relevo e solo da fazenda em um só documento.
+
+Quanto chove nesta fazenda? O terreno é plano? Qual é o tipo de solo? A análise de fazendas junta chuva, relevo e solo em um só documento, com a fonte de cada dado. É um bom começo para quem vai comprar, arrendar ou planejar a lavoura. Envie o KML da área e receba a sua.
+
+Acesse a ferramenta direto no site:
+https://www.ecoplanambiental.com.br/#enviar-kml
+
+Fale com a Ecoplan pelos contatos deste perfil.
+
+ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
+
+Na tela, desde o primeiro segundo: "Chuva, relevo e solo da fazenda em um só documento"
+Fala: Quanto chove nesta fazenda? O terreno é plano? Qual é o tipo de solo? A análise de fazendas junta chuva, relevo e solo em um só documento, com a fonte de cada dado. É um bom começo para quem vai comprar, arrendar ou planejar a lavoura. Envie o KML da área e receba a sua.
+O que filmar: Telas do relatório: mapa de chuva, altitude e solo.
+Fim: logo da Ecoplan e "Fale com a gente pelo direct".
+
+TEXTO ALTERNATIVO
+
+- capa: Arte da Ecoplan sobre foto com o título "Chuva, relevo e solo da fazenda em um só documento".
+- story: "O que o mapa da fazenda conta."

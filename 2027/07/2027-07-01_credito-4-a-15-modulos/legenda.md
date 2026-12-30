@@ -1,0 +1,44 @@
+Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO: não agendar sem ele. FALTA CONFIRMAR A DATA (ver Conferir antes).
+Tipo: serviço
+Serviço: Crédito rural
+Formato: Reel (capa pronta) + Story + Google
+Publicação prevista: 01/07/2027 (quinta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
+Marcar como feito com IA: não
+Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Arte: foto Pexels 38555859 (licença livre, sem crédito obrigatório)
+Conferir antes: CONFIRMAR A DATA: Resolução CMN 5.303 (houve pedido de adiamento).
+
+LEGENDA
+
+[CONFIRMAR A DATA] A partir de hoje, quem tem fazenda de 4 a 15 módulos fiscais também passa pela conferência de desmatamento no crédito rural. O banco verifica se houve retirada de vegetação nativa depois de 31 de julho de 2019. Se houve, é preciso mostrar a autorização ou a regularização. Confira o seu imóvel antes de ir ao banco.
+
+Envie este vídeo para quem precisa.
+
+Fale com a Ecoplan pelo direct ou pelo link do perfil.
+
+Fonte: Resolução CMN nº 5.303/2026.
+
+STORY (sem texto de legenda)
+O que o banco passa a olhar.
+
+GOOGLE (PERFIL DA EMPRESA)
+
+Começa hoje: banco confere desmate em fazenda de 4 a 15 módulos.
+
+[CONFIRMAR A DATA] A partir de hoje, quem tem fazenda de 4 a 15 módulos fiscais também passa pela conferência de desmatamento no crédito rural. O banco verifica se houve retirada de vegetação nativa depois de 31 de julho de 2019. Se houve, é preciso mostrar a autorização ou a regularização. Confira o seu imóvel antes de ir ao banco.
+
+Fale com a Ecoplan pelos contatos deste perfil.
+
+Fonte: Resolução CMN nº 5.303/2026.
+
+ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
+
+Na tela, desde o primeiro segundo: "Começa hoje: banco confere desmate em fazenda de 4 a 15 módulos"
+Fala: [CONFIRMAR A DATA] A partir de hoje, quem tem fazenda de 4 a 15 módulos fiscais também passa pela conferência de desmatamento no crédito rural. O banco verifica se houve retirada de vegetação nativa depois de 31 de julho de 2019. Se houve, é preciso mostrar a autorização ou a regularização. Confira o seu imóvel antes de ir ao banco.
+O que filmar: Pergunta na tela, mapa da fazenda e documentos.
+Fim: logo da Ecoplan e "Fale com a gente pelo direct".
+
+TEXTO ALTERNATIVO
+
+- capa: Arte da Ecoplan sobre foto com o título "Começa hoje: banco confere desmate em fazenda de 4 a 15 módulos".
+- story: "O que o banco passa a olhar."

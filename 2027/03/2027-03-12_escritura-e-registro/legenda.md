@@ -1,0 +1,43 @@
+Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO: não agendar sem ele.
+Tipo: serviço
+Serviço: Cartório e matrícula
+Formato: Reel (capa pronta) + Story + Google
+Publicação prevista: 12/03/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
+Marcar como feito com IA: não
+Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Arte: foto Pexels 34066105 (licença livre, sem crédito obrigatório)
+
+LEGENDA
+
+Comprou a fazenda e assinou a escritura? Ainda falta um passo. Pela lei, a terra só passa para o seu nome com o registro na matrícula, no cartório de imóveis. Até lá, o vendedor continua como dono no papel. Assinou, registre.
+
+Envie este vídeo para quem precisa.
+
+Fale com a Ecoplan pelo direct ou pelo link do perfil.
+
+Fonte: Código Civil, art. 1.245.
+
+STORY (sem texto de legenda)
+Quem é o dono? Quem está no registro.
+
+GOOGLE (PERFIL DA EMPRESA)
+
+Escritura assinada não basta: falta registrar.
+
+Comprou a fazenda e assinou a escritura? Ainda falta um passo. Pela lei, a terra só passa para o seu nome com o registro na matrícula, no cartório de imóveis. Até lá, o vendedor continua como dono no papel. Assinou, registre.
+
+Fale com a Ecoplan pelos contatos deste perfil.
+
+Fonte: Código Civil, art. 1.245.
+
+ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
+
+Na tela, desde o primeiro segundo: "Escritura assinada não basta: falta registrar"
+Fala: Comprou a fazenda e assinou a escritura? Ainda falta um passo. Pela lei, a terra só passa para o seu nome com o registro na matrícula, no cartório de imóveis. Até lá, o vendedor continua como dono no papel. Assinou, registre.
+O que filmar: Escritura sobre a mesa; depois, a matrícula fictícia com o nome do novo dono.
+Fim: logo da Ecoplan e "Fale com a gente pelo direct".
+
+TEXTO ALTERNATIVO
+
+- capa: Arte da Ecoplan sobre foto com o título "Escritura assinada não basta: falta registrar".
+- story: "Quem é o dono? Quem está no registro."

@@ -1,0 +1,44 @@
+Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO: não agendar sem ele.
+Tipo: serviço
+Serviço: Multas e embargos
+Formato: Reel (capa pronta) + Story + Google
+Publicação prevista: 08/04/2027 (quinta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
+Marcar como feito com IA: não
+Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Arte: ilustração própria
+Conferir antes: O prazo é o que está escrito na notificação.
+
+LEGENDA
+
+Chegou uma notificação do órgão ambiental? Ela não é multa. É um pedido de documento ou de providência, e tem prazo. Primeiro, anote a data do recebimento. Depois, separe o que foi pedido e responda por escrito, com protocolo. Notificação sem resposta pode virar auto de infração.
+
+Envie este vídeo para quem precisa.
+
+Fale com a Ecoplan pelo direct ou pelo link do perfil.
+
+Fonte: Decreto nº 6.514/2008.
+
+STORY (sem texto de legenda)
+Recebeu uma notificação? Olhe a data.
+
+GOOGLE (PERFIL DA EMPRESA)
+
+Notificação não é multa, mas tem prazo.
+
+Chegou uma notificação do órgão ambiental? Ela não é multa. É um pedido de documento ou de providência, e tem prazo. Primeiro, anote a data do recebimento. Depois, separe o que foi pedido e responda por escrito, com protocolo. Notificação sem resposta pode virar auto de infração.
+
+Fale com a Ecoplan pelos contatos deste perfil.
+
+Fonte: Decreto nº 6.514/2008.
+
+ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
+
+Na tela, desde o primeiro segundo: "Notificação não é multa, mas tem prazo"
+Fala: Chegou uma notificação do órgão ambiental? Ela não é multa. É um pedido de documento ou de providência, e tem prazo. Primeiro, anote a data do recebimento. Depois, separe o que foi pedido e responda por escrito, com protocolo. Notificação sem resposta pode virar auto de infração.
+O que filmar: Papel na mesa, caneta circulando a data, pasta com os documentos.
+Fim: logo da Ecoplan e "Fale com a gente pelo direct".
+
+TEXTO ALTERNATIVO
+
+- capa: Arte da Ecoplan com o título "Notificação não é multa, mas tem prazo".
+- story: "Recebeu uma notificação? Olhe a data."

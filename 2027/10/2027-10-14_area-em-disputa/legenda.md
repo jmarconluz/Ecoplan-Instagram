@@ -1,0 +1,45 @@
+Situação: Capa e roteiro prontos em 30/12/2026. FALTA GRAVAR O VÍDEO: não agendar sem ele.
+Tipo: serviço
+Serviço: Consultoria imobiliária
+Formato: Reel (capa pronta) + Story + Google
+Publicação prevista: 14/10/2027 (quinta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
+Marcar como feito com IA: não
+Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Arte: ilustração própria
+
+LEGENDA
+
+A área tem disputa? Antes de comprar, procure em quatro lugares. Na matrícula, veja bloqueios e ações anotadas. No SIGEF, veja se há sobreposição. Na Justiça, tire as certidões do vendedor e do imóvel. E, no campo, converse com os vizinhos. Quem mora ao lado costuma saber primeiro.
+
+Envie este vídeo para quem precisa.
+
+Fale com a Ecoplan pelo direct ou pelo link do perfil.
+
+Consultoria imobiliária: CRECI-BA nº 35545 – Juliano Marcon da Luz.
+
+Fonte: Lei nº 6.015/1973, art. 167.
+
+STORY (sem texto de legenda)
+Quatro lugares para olhar.
+
+GOOGLE (PERFIL DA EMPRESA)
+
+A área tem disputa? Antes de comprar, procure em quatro lugares. Na matrícula, veja bloqueios e ações anotadas. No SIGEF, veja se há sobreposição. Na Justiça, tire as certidões do vendedor e do imóvel. E, no campo, converse com os vizinhos. Quem mora ao lado costuma saber primeiro.
+
+Fale com a Ecoplan pelos contatos deste perfil.
+
+Consultoria imobiliária: CRECI-BA nº 35545 – Juliano Marcon da Luz.
+
+Fonte: Lei nº 6.015/1973, art. 167.
+
+ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
+
+Na tela, desde o primeiro segundo: "A área tem disputa? Onde procurar antes de comprar"
+Fala: A área tem disputa? Antes de comprar, procure em quatro lugares. Na matrícula, veja bloqueios e ações anotadas. No SIGEF, veja se há sobreposição. Na Justiça, tire as certidões do vendedor e do imóvel. E, no campo, converse com os vizinhos. Quem mora ao lado costuma saber primeiro.
+O que filmar: Quatro cenas curtas: matrícula, mapa, certidão e cerca.
+Fim: logo da Ecoplan e "Fale com a gente pelo direct".
+
+TEXTO ALTERNATIVO
+
+- capa: Arte da Ecoplan com o título "A área tem disputa? Onde procurar antes de comprar".
+- story: "Quatro lugares para olhar."

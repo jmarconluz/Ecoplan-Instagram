@@ -6,6 +6,8 @@ Referência para a programação automática e para qualquer conversa que faça 
 
 Situação em 25/12/2026: o texto das tarefas agendadas do Instagram foi escrito antes de 21/12/2026 e ainda resume o estilo anterior (Poppins, fundo #0D3E2B e verde-limão #B7DE47); só o dono da conta troca esse texto. As peças de dezembro de 2026 a fevereiro de 2027 deste ramo e os programas de `ferramentas/` também são do estilo anterior: servem de referência de composição e de conteúdo, não de cores nem de letras.
 
+Desde 30/12/2026: as peças de março a dezembro de 2027 já estão no Essencial. Arte nova sai do gerador `ferramentas/essencial_2027/` (leia o README da pasta), que tem as letras, as cores, os desenhos e os modelos de carrossel, imagem única, capa de Reel, Story e Google.
+
 ## Formatos
 
 - Feed: 1080 × 1350 px, em JPEG. Pode ser imagem única ou carrossel de até 5 slides, com capa, 3 slides de conteúdo e fechamento com a chamada.

@@ -1,6 +1,6 @@
 # Programação do Instagram @ecoplanbarreiras: 27/11/2026 a 31/01/2027
 
-Refeita em 27/11/2026, a pedido do dono da conta: um post a cada 3 dias a partir de 27/11, com exceção das datas especiais (11/12, Dia do Engenheiro; 25/12, Natal; 01/01, Ano Novo; 31/01, Dia do Engenheiro Ambiental). Feed às 08:30 e Story às 12:00 (horário de Brasília).
+Refeita em 27/11/2026, a pedido do dono da conta: um post a cada 3 dias a partir de 27/11, com exceção das datas especiais (11/12, Dia do Engenheiro; 25/12, Natal; 01/01, Ano Novo; 31/01, Dia do Engenheiro Ambiental). Feed às 08:30 e Story às 12:00 (horário de Brasília). Em janeiro de 2027 valem as datas da troca de 30/12/2026 (seção abaixo da tabela).
 
 Regra: nenhuma arte ou informação repetida, nem entre as peças nem com o que já foi publicado. O Story de cada dia reforça o post do mesmo dia.
 
@@ -28,19 +28,31 @@ As pastas abaixo estão neste ramo (`publicacoes`). Os links "raw" do GitHub sã
 | 27/12 (dom) | Carrossel (4) + Story | Agenda da virada: novo SEIA e crédito rural em 04/01, soja até 15/01 (prazo prorrogado; conferido e trocado em 26/12) | 2026/12/2026-12-26_agenda-da-virada |
 | 30/12 (qua) | Reel + Story | Regularização completa do imóvel e boas festas | 2026/12/2026-12-29_institucional |
 | 01/01 (sex) | Imagem + Story | Data especial: Feliz 2027, plantar é acreditar no amanhã | 2027/01/2027-01-01_plantar-e-acreditar |
-| 02/01 (sáb) | Carrossel (3) + Story | Lei antidesmatamento da União Europeia em aplicação (conferir em 01/01) | 2027/01/2027-01-07_lei-antidesmatamento-ue |
-| 05/01 (ter) | Carrossel (5) + Story | Acontece no campo: a Receita questionou o valor da terra no ITR | 2027/01/2027-01-04_itr-laudo-vtn |
+| 04/01 (seg) | Carrossel (5) + Story | Acontece no campo: a Receita questionou o valor da terra no ITR (veio de 05/01) | 2027/01/2027-01-04_itr-laudo-vtn |
+| 06/01 (qua) | Carrossel (3) + Story | Lei antidesmatamento da União Europeia em aplicação (veio de 02/01; conferir em 05/01) | 2027/01/2027-01-07_lei-antidesmatamento-ue |
 | 08/01 (sex) | Imagem + Story | ANA: declaração de uso da água até 31/01 (conferir em 07/01) | 2027/01/2027-01-13_ana-declaracao-uso-da-agua |
 | 11/01 (seg) | Carrossel (5) + Story | Vender, arrendar ou dividir? O CCIR vem antes | 2027/01/2027-01-10_ccir |
 | 14/01 (qui) | Imagem + Story | Ibama: o relatório anual (RAPP) abre em 1º/02 (conferir em 13/01) | 2027/01/2027-01-25_ibama-rapp |
-| 17/01 (dom) | Carrossel (5) + Story | Acontece no campo: a fiscalização deixou um auto de infração | 2027/01/2027-01-16_defesa-auto-de-infracao |
+| 19/01 (ter) | Carrossel (5) + Story | Acontece no campo: a fiscalização deixou um auto de infração (veio de 17/01) | 2027/01/2027-01-16_defesa-auto-de-infracao |
 | 20/01 (qua) | Imagem + Story | Algodão: semeadura no Oeste até 10/02 (conferir em 19/01) | 2027/01/2027-01-19_algodao-semeadura (arte: arte-20-01.jpg) |
-| 23/01 (sáb) | Carrossel (5) + Story | A cerca nova está mesmo na divisa? | 2027/01/2027-01-28_demarcacao-de-divisas |
+| 22/01 (sex) | Carrossel (5) + Story | A cerca nova está mesmo na divisa? (veio de 23/01) | 2027/01/2027-01-28_demarcacao-de-divisas |
 | 26/01 (ter) | Carrossel (9) + Story + Google | Guia do produtor: qual órgão resolve o quê na sua fazenda? (aprovado pelo dono da conta em 10/12/2026; o Reel "Depois da chuva" segue sem data, com o vídeo de 6 MB ainda fora do GitHub, em 2027/01/2027-01-22_depois-da-chuva) | 2027/01/2027-01-26_guia-dos-orgaos |
 | 29/01 (sex) | a definir | Notícia da semana, feita na véspera com a fonte oficial | — |
 | 31/01 (dom) | Imagem + Story | Data especial: Dia do Engenheiro Ambiental | 2027/01/2027-01-31_dia-do-engenheiro-ambiental |
 | 01/02 (seg) | Imagem + Story | Licença: peça a renovação 120 dias antes do vencimento (veio de 03/12) | 2026/11/2026-11-25_renovacao-de-licenca; Story: 2026/11/2026-11-25_story-pergunta-pauta |
 | 07/02 (dom) | Reel | A fazenda vista do alto (veio de 06/12) | 2026/12/2026-12-05_fazenda-vista-do-alto |
+
+## Troca de datas em janeiro (30/12/2026)
+
+Com o sim do dono da conta, em 30/12/2026, quatro posts de serviço de janeiro mudaram de dia no Metricool, com o Story e a publicação do Google de cada um. Só a data mudou: horários, legendas e artes ficaram iguais.
+
+- Valor da terra no ITR: de 05/01 para 04/01 (a arte diz "Segunda-feira, 8h10", e 04/01 é a volta do recesso).
+- Lei antidesmatamento da União Europeia: de 02/01 para 06/01.
+- Auto de infração: de 17/01 para 19/01 (a arte diz "Terça-feira, 15h40").
+- Cerca na divisa: de 23/01 para 22/01.
+- Os dias 02, 05, 17 e 23/01 ficam sem post de propósito: não criar nada para eles e não voltar as datas. Os dias regulares de janeiro são 04, 06, 08, 11, 14, 19, 20, 22, 26 e 29/01.
+- As anotações mais antigas desta página que citam 02, 05, 17 e 23/01 falam das datas anteriores à troca.
+- Conferido no Metricool depois da troca: 12 itens (4 posts, 4 Stories e 4 publicações do Google), todos agendados no horário certo.
 
 ## Fora da programação (não vão ao ar)
 

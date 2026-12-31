@@ -45,7 +45,7 @@ Pedido do dono da conta em 31/12/2026: "Procure ver as artes de outras grandes c
 
 O que vale para a Ecoplan:
 
-1. **Movimento.** Todas as peças acima são vídeo curto. Em data especial, além da imagem do feed, faça a mesma arte em movimento, de 8 a 10 segundos, para o Story: título e logo no primeiro segundo, sem som. Modelo em `ferramentas/nivel_campanha/ano_novo_2027/video/`. Situação: a do Ano Novo está pronta e aguarda o sim do dono da conta; até ele responder, o Story das datas continua em imagem.
+1. **Movimento.** Essas contas fizeram vídeo curto para a data. A pesquisa foi no YouTube, que só tem vídeo: não prova que no Instagram elas deixem de usar imagem. No perfil da Ecoplan, de 03/11 a 30/12/2026, os 6 Reels alcançaram em média 32 pessoas (metade deles, até 23) e os 34 posts de imagem e carrossel, 22 (Metricool, 31/12/2026); a amostra é pequena. Em data especial, além da imagem do feed, faça a mesma arte em movimento, de 8 a 10 segundos, para o Story: título e logo no primeiro segundo, sem som. Modelo em `ferramentas/nivel_campanha/ano_novo_2027/video/`. Situação: a do Ano Novo está pronta e aguarda o sim do dono da conta; até ele responder, o Story das datas continua em imagem.
 2. **Gente do campo na cena,** também nos posts de serviço, quando o assunto permitir: de costas, de lado, mãos ou silhueta, sem rosto identificável em foto de banco. Rosto, só o do dono da conta ou da equipe, em foto ou vídeo que ele mandar.
 3. **O próprio serviço vira a cena:** palavra ou número feito de marcos, estacas, linhas de plantio ou trilha no talhão, sobre foto real.
 4. **Frase curta,** uma ideia por peça.

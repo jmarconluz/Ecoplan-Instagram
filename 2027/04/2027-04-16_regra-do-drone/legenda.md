@@ -46,3 +46,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "Tem drone na fazenda? A regra do voo mudou".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "Tem drone na fazenda? A regra do voo mudou".
 - story: "Drone na fazenda também tem regra."
+- google: Arte da Ecoplan com o título "Tem drone na fazenda? A regra do voo mudou".

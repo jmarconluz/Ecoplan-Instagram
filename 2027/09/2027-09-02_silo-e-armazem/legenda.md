@@ -46,3 +46,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan com o título "Vai construir silo ou armazém? Veja a licença antes".
 - plano-b_arte: Arte da Ecoplan com o título "Vai construir silo ou armazém? Veja a licença antes".
 - story: "Obra parada custa mais que conferir."
+- google: Arte da Ecoplan com o título "Vai construir silo ou armazém? Veja a licença antes".

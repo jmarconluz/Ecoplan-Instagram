@@ -48,3 +48,4 @@ TEXTO ALTERNATIVO
 
 - capa: Arte da Ecoplan com o título "Veja uma análise de fazenda pronta, página por página".
 - story: "Do contorno da área ao relatório."
+- google: Arte da Ecoplan com o título "Veja uma análise de fazenda pronta, página por página".

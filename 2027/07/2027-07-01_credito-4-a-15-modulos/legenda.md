@@ -29,7 +29,7 @@ Começa hoje: banco confere desmate em fazenda de 4 a 15 módulos.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Resolução CMN nº 5.303/2026.
+Fonte: Resolução CMN nº 5.303, de 2026.
 
 ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
 
@@ -48,3 +48,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "Começa hoje: banco confere desmate em fazenda de 4 a 15 módulos".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "Começa hoje: banco confere desmate em fazenda de 4 a 15 módulos".
 - story: "O que o banco passa a olhar."
+- google: Arte da Ecoplan com o título "Começa hoje: banco confere desmate em fazenda de 4 a 15 módulos".

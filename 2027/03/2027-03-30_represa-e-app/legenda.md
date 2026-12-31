@@ -30,7 +30,7 @@ Com menos de 1 hectare de lâmina, a faixa é dispensada, mas continua proibido 
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 12.651/2012, art. 4º, III e §§ 1º e 4º.
+Fonte: Lei nº 12.651, de 2012, art. 4º, III e §§ 1º e 4º.
 
 TEXTO ALTERNATIVO
 
@@ -39,3 +39,4 @@ TEXTO ALTERNATIVO
 - slide-3: Antes da obra: Outorga da água; Licença ambiental; Topografia da área que vai alagar; Projeto com responsável técnico.
 - slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "Nem todo reservatório tem a mesma regra."
+- google: Arte da Ecoplan com o título "Represa e piscinão precisam de faixa de mata em volta?".

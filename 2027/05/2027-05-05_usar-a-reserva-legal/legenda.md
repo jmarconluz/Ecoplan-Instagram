@@ -30,9 +30,10 @@ O que não pode é derrubar para plantar.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 12.651/2012, arts. 17 e 20 a 24.
+Fonte: Lei nº 12.651, de 2012, arts. 17 e 20 a 24.
 
 TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan sobre foto com o título "Reserva Legal não é área perdida: veja o que pode".
 - story: "A Reserva Legal pode ser usada, com regra."
+- google: Arte da Ecoplan com o título "Reserva Legal não é área perdida: veja o que pode".

@@ -32,7 +32,7 @@ Fale com a Ecoplan pelos contatos deste perfil.
 
 Consultoria imobiliária: CRECI-BA nº 35545 – Juliano Marcon da Luz.
 
-Fonte: Lei nº 4.947/1966, art. 22.
+Fonte: Lei nº 4.947, de 1966, art. 22.
 
 ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
 
@@ -51,3 +51,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan com o título "Vai arrendar terra? Confira isto antes do aperto de mão".
 - plano-b_arte: Arte da Ecoplan com o título "Vai arrendar terra? Confira isto antes do aperto de mão".
 - story: "Arrendar também pede conferência."
+- google: Arte da Ecoplan com o título "Vai arrendar terra? Confira isto antes do aperto de mão".

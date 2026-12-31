@@ -30,9 +30,10 @@ Com o levantamento do relevo, a estrada acompanha o terreno e a água sai pelos 
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 6.496/1977 (ART).
+Fonte: Lei nº 6.496, de 1977 (ART).
 
 TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan sobre foto com o título "Estrada mal locada vira erosão na primeira chuva".
 - story: "A água escolhe o caminho mais fácil: a estrada."
+- google: Arte da Ecoplan com o título "Estrada mal locada vira erosão na primeira chuva".

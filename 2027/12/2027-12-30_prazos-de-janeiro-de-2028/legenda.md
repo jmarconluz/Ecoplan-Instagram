@@ -39,3 +39,4 @@ TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan com o título "Janeiro de 2028: os primeiros prazos do ano".
 - story: "Três datas para começar 2028 em dia."
+- google: Arte da Ecoplan com o título "Janeiro de 2028: os primeiros prazos do ano".

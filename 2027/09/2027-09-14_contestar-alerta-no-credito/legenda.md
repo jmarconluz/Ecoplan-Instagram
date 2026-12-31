@@ -33,7 +33,7 @@ Se havia autorização ou se não houve desmate, junte os documentos e o laudo t
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Manual de Crédito Rural; Resolução CMN nº 5.303/2026.
+Fonte: Manual de Crédito Rural; Resolução CMN nº 5.303, de 2026.
 
 TEXTO ALTERNATIVO
 
@@ -42,3 +42,4 @@ TEXTO ALTERNATIVO
 - slide-3: Documentos que ajudam: Autorização de supressão; Imagens de antes e depois; Laudo técnico com ART; Termo de compromisso, se houver.
 - slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "Alerta não é sentença."
+- google: Arte da Ecoplan com o título "Crédito travado por alerta de satélite? Veja como contestar".

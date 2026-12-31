@@ -30,3 +30,4 @@ TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan sobre foto com o título "Boas festas a quem faz o Oeste produzir".
 - story: "Boas festas!"
+- google: Arte da Ecoplan com o título "Boas festas a quem faz o Oeste produzir".

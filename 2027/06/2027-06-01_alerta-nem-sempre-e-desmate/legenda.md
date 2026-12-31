@@ -39,3 +39,4 @@ TEXTO ALTERNATIVO
 - slide-3: Como responder: Localize o alerta no mapa da fazenda; Reúna imagens de antes e depois; Separe as autorizações e o CAR; Faça o laudo técnico com vistoria.
 - slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "O satélite aponta. O laudo explica."
+- google: Arte da Ecoplan com o título "Alerta de satélite na fazenda nem sempre é desmate".

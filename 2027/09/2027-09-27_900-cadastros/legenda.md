@@ -35,9 +35,10 @@ Se o seu está parado ou com pendência, vale conferir antes de o prazo chegar.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 12.651/2012, art. 29.
+Fonte: Lei nº 12.651, de 2012, art. 29.
 
 TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan sobre foto com o título "+900 projetos de CAR e Cefir".
 - story: "CAR certo é a base de tudo: crédito, licença e venda."
+- google: Arte da Ecoplan com o título "Mais de 900 projetos de CAR e Cefir".

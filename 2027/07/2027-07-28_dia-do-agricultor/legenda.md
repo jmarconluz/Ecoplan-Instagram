@@ -30,3 +30,4 @@ TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan sobre foto com o título "Dia do Agricultor: o Oeste começa na sua mão".
 - story: "Hoje o dia é de quem planta."
+- google: Arte da Ecoplan com o título "Dia do Agricultor: o Oeste começa na sua mão".

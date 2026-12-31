@@ -48,3 +48,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "Fogo entrou na fazenda: registre tudo no mesmo dia".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "Fogo entrou na fazenda: registre tudo no mesmo dia".
 - story: "O registro ajuda a mostrar de onde o fogo veio."
+- google: Arte da Ecoplan com o título "Fogo entrou na fazenda: registre tudo no mesmo dia".

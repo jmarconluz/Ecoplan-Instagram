@@ -42,3 +42,4 @@ TEXTO ALTERNATIVO
 - slide-3: Para quem serve: Quem vai comprar a terra; Quem vai arrendar; Quem financia a safra.
 - slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "A área que o anúncio mostra é a que produz?"
+- google: Arte da Ecoplan com o título "O que esta área plantou nas três últimas safras?".

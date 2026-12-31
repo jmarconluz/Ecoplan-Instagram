@@ -37,3 +37,4 @@ TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan sobre foto com o título "Começa hoje a Bahia Farm Show".
 - story: "Semana de Bahia Farm Show em Luís Eduardo Magalhães."
+- google: Arte da Ecoplan com o título "Começa hoje a Bahia Farm Show".

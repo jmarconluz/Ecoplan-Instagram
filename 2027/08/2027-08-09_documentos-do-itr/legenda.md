@@ -33,9 +33,10 @@ A declaração do ITR de 2027 vem aí. [CONFIRMAR: prazo na norma da Receita.] A
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 9.393/1996.
+Fonte: Lei nº 9.393, de 1996.
 
 TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan com o título "ITR 2027: separe estes documentos antes de declarar".
 - story: "Declaração do ITR começa pelos papéis."
+- google: Arte da Ecoplan com o título "ITR 2027: separe estes documentos antes de declarar".

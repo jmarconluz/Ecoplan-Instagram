@@ -33,9 +33,10 @@ Antes de cortar, identifique a árvore e peça a autorização.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 12.651/2012; Inema.
+Fonte: Lei nº 12.651, de 2012; Inema.
 
 TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan sobre foto com o título "Árvore sozinha no meio do talhão: pode tirar?".
 - story: "Uma árvore só também tem regra."
+- google: Arte da Ecoplan com o título "Árvore sozinha no meio do talhão: pode tirar?".

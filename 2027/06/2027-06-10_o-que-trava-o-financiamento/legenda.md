@@ -42,3 +42,4 @@ TEXTO ALTERNATIVO
 
 - capa: Arte da Ecoplan com o título "Na feira: o que mais trava o financiamento da fazenda?".
 - story: "A resposta é de quem produz."
+- google: Arte da Ecoplan com o título "Na feira: o que mais trava o financiamento da fazenda?".

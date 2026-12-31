@@ -31,7 +31,7 @@ Separe agora o mapa da área, o CAR e as autorizações.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Regulamento (UE) 2023/1115.
+Fonte: Regulamento da União Europeia 1115, de 2023.
 
 TEXTO ALTERNATIVO
 
@@ -40,3 +40,4 @@ TEXTO ALTERNATIVO
 - slide-3: Mesmo quem vende aqui dentro pode receber o pedido, porque o comprador exporta.
 - slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "De qual área veio esta soja?"
+- google: Arte da Ecoplan com o título "Quem compra a sua soja vai pedir a origem".

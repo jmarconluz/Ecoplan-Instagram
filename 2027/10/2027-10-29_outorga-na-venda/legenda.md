@@ -27,7 +27,7 @@ Vendeu a fazenda? A outorga da água não muda de dono sozinha. O novo propriet�
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 9.433/1997; Inema.
+Fonte: Lei nº 9.433, de 1997; Inema.
 
 ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
 
@@ -46,3 +46,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "Vendeu a fazenda? A outorga não muda de dono sozinha".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "Vendeu a fazenda? A outorga não muda de dono sozinha".
 - story: "Precisa pedir a transferência."
+- google: Arte da Ecoplan com o título "Vendeu a fazenda? A outorga não muda de dono sozinha".

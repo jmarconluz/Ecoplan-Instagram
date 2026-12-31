@@ -44,3 +44,4 @@ TEXTO ALTERNATIVO
 - slide-3: O que mais atrasa: Documento do imóvel vencido; Área diferente no mapa e na matrícula; Exigência sem resposta no prazo.
 - slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "Licença é um processo com começo, meio e tarefa."
+- google: Arte da Ecoplan com o título "Mais de 500 licenciamentos: veja o caminho de um deles".

@@ -26,7 +26,7 @@ Dá para dividir a fazenda em qualquer tamanho? Não. A lei fixa a menor parte e
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 5.868/1972, art. 8º.
+Fonte: Lei nº 5.868, de 1972, art. 8º.
 
 ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
 
@@ -45,3 +45,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "Dá para dividir a fazenda em qualquer tamanho?".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "Dá para dividir a fazenda em qualquer tamanho?".
 - story: "A menor parte permitida está no CCIR."
+- google: Arte da Ecoplan com o título "Dá para dividir a fazenda em qualquer tamanho?".

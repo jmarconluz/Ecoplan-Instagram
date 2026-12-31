@@ -33,9 +33,10 @@ Antes de enviar, confira a área, o valor da terra e as áreas de Reserva Legal 
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 9.393/1996.
+Fonte: Lei nº 9.393, de 1996.
 
 TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan com o título "Amanhã é o último dia para declarar o ITR".
 - story: "Declarou? Guarde o recibo."
+- google: Arte da Ecoplan com o título "ITR: amanhã é o último dia para declarar".

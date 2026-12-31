@@ -26,7 +26,7 @@ Precisa da assinatura do vizinho para georreferenciar? Desde 2019, a lei dispens
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 6.015/1973, art. 176, § 13.
+Fonte: Lei nº 6.015, de 1973, art. 176, § 13.
 
 ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
 
@@ -45,3 +45,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "Precisa da assinatura do vizinho para georreferenciar?".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "Precisa da assinatura do vizinho para georreferenciar?".
 - story: "A lei dispensa a assinatura, não o respeito à divisa."
+- google: Arte da Ecoplan com o título "Precisa da assinatura do vizinho para georreferenciar?".

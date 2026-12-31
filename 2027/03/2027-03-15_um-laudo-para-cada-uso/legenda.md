@@ -32,7 +32,7 @@ Antes de contratar, diga para que o laudo vai servir.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: ABNT NBR 14.653-3; Lei nº 6.496/1977.
+Fonte: ABNT NBR 14.653-3; Lei nº 6.496, de 1977.
 
 TEXTO ALTERNATIVO
 
@@ -41,3 +41,4 @@ TEXTO ALTERNATIVO
 - slide-3: Todo laudo precisa ter: Objetivo claro; Vistoria e fonte dos dados; Método explicado; Responsável técnico e ART.
 - slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "Para que o laudo vai servir? Comece por aí."
+- google: Arte da Ecoplan com o título "Banco, Receita e Justiça: cada um pede um laudo diferente".

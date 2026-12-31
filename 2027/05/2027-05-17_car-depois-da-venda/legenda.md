@@ -32,9 +32,10 @@ Sem isso, o mapa mostra um imóvel que já não existe.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Decreto nº 7.830/2012, art. 6º.
+Fonte: Decreto nº 7.830, de 2012, art. 6º.
 
 TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan com o título "Vendeu parte da fazenda? O CAR também muda".
 - story: "Dividiu a terra? Atualize o cadastro."
+- google: Arte da Ecoplan com o título "Vendeu parte da fazenda? O CAR também muda".

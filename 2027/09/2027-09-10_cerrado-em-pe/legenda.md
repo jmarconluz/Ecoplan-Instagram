@@ -45,3 +45,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "Cerrado em pé também trabalha pela lavoura".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "Cerrado em pé também trabalha pela lavoura".
 - story: "Amanhã é o Dia do Cerrado."
+- google: Arte da Ecoplan com o título "Cerrado em pé também trabalha pela lavoura".

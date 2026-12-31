@@ -47,3 +47,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan com o título "Soja: plantio liberado no Oeste".
 - plano-b_arte: Arte da Ecoplan com o título "Soja: plantio liberado no Oeste".
 - story: "A janela abriu."
+- google: Arte da Ecoplan com o título "Soja: plantio liberado no Oeste".

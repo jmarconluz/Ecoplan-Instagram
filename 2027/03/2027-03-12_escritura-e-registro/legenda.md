@@ -47,3 +47,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "Escritura assinada não basta: falta registrar".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "Escritura assinada não basta: falta registrar".
 - story: "Quem é o dono? Quem está no registro."
+- google: Arte da Ecoplan com o título "Escritura assinada não basta: falta registrar".

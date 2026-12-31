@@ -41,3 +41,4 @@ TEXTO ALTERNATIVO
 - slide-3: Monte o seu calendário: Leia a licença inteira; Anote cada prazo; Guarde o protocolo de cada entrega; Programe um aviso 30 dias antes.
 - slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "Licença tem data de vencimento e tarefa a cumprir."
+- google: Arte da Ecoplan com o título "Licença na mão? Agora começam as condicionantes".

@@ -26,7 +26,7 @@ Recuperar a área pode começar com uma cerca. Onde ainda há raiz e semente no 
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 12.651/2012, art. 61-A, § 13.
+Fonte: Lei nº 12.651, de 2012, art. 61-A, § 13.
 
 ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
 
@@ -45,3 +45,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "Recuperar a área pode começar com uma cerca".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "Recuperar a área pode começar com uma cerca".
 - story: "Às vezes, basta deixar a área descansar."
+- google: Arte da Ecoplan com o título "Recuperar a área pode começar com uma cerca".

@@ -33,7 +33,7 @@ O processo começa com um diagnóstico do imóvel e termina com condicionantes e
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 15.190/2025.
+Fonte: Lei nº 15.190, de 2025.
 
 TEXTO ALTERNATIVO
 
@@ -42,3 +42,4 @@ TEXTO ALTERNATIVO
 - slide-3: Regularizar por conta própria é diferente de responder a uma multa.
 - slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "Regularizar antes é diferente de responder a uma multa."
+- google: Arte da Ecoplan com o título "Já opera sem licença? Existe caminho para regularizar".

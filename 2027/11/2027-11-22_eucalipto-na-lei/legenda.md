@@ -33,7 +33,7 @@ Antes de plantar, confira o CAR e a regra do estado.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 14.876/2024; Lei nº 12.651/2012, art. 35.
+Fonte: Lei nº 14.876, de 2024; Lei nº 12.651, de 2012, art. 35.
 
 TEXTO ALTERNATIVO
 
@@ -42,3 +42,4 @@ TEXTO ALTERNATIVO
 - slide-3: Antes de plantar: CAR em dia; Área já aberta; Distância de rios e nascentes; Plantio informado ao órgão.
 - slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "Plantar eucalipto ficou mais simples, não sem regra."
+- google: Arte da Ecoplan com o título "Eucalipto: o que a lei mudou e o que ficou".

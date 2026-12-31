@@ -30,7 +30,7 @@ Fale com a Ecoplan pelos contatos deste perfil.
 
 Consultoria imobiliária: CRECI-BA nº 35545 – Juliano Marcon da Luz.
 
-Fonte: Lei nº 12.651/2012, art. 2º, § 2º.
+Fonte: Lei nº 12.651, de 2012, art. 2º, § 2º.
 
 ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
 
@@ -49,3 +49,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan com o título "Fazenda embargada: dá para comprar?".
 - plano-b_arte: Arte da Ecoplan com o título "Fazenda embargada: dá para comprar?".
 - story: "O embargo acompanha a área."
+- google: Arte da Ecoplan com o título "Fazenda embargada: dá para comprar?".

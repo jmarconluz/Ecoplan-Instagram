@@ -48,3 +48,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan com o título "Tanque de diesel na fazenda: quando precisa de licença?".
 - plano-b_arte: Arte da Ecoplan com o título "Tanque de diesel na fazenda: quando precisa de licença?".
 - story: "O tamanho do tanque faz diferença."
+- google: Arte da Ecoplan com o título "Tanque de diesel na fazenda: quando precisa de licença?".

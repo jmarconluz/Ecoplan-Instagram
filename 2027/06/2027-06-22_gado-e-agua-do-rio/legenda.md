@@ -26,7 +26,7 @@ O gado pode beber água no rio? Pode. A lei permite o acesso de pessoas e animai
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 12.651/2012, art. 9º.
+Fonte: Lei nº 12.651, de 2012, art. 9º.
 
 ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
 
@@ -45,3 +45,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "O gado pode beber água no rio?".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "O gado pode beber água no rio?".
 - story: "Pode, com cuidado para a margem."
+- google: Arte da Ecoplan com o título "O gado pode beber água no rio?".

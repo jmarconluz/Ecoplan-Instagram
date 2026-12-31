@@ -32,9 +32,10 @@ Guarde o comprovante do encerramento junto com os papéis da fazenda.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 6.938/1981, arts. 17-B a 17-G.
+Fonte: Lei nº 6.938, de 1981, arts. 17-B a 17-G.
 
 TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan com o título "Parou a atividade? Dê baixa no cadastro do Ibama".
 - story: "Taxa do Ibama chega a cada três meses."
+- google: Arte da Ecoplan com o título "Parou a atividade? Dê baixa no cadastro do Ibama".

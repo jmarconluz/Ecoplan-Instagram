@@ -39,3 +39,4 @@ TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan com o título "Algodão: começa hoje o vazio sanitário no Oeste".
 - story: "Sem algodão no campo, o bicudo perde abrigo."
+- google: Arte da Ecoplan com o título "Algodão: começa hoje o vazio sanitário no Oeste".

@@ -33,9 +33,10 @@ Antes de instalar a bomba, confira em qual caso você está.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 9.433/1997, art. 12, § 1º.
+Fonte: Lei nº 9.433, de 1997, art. 12, § 1º.
 
 TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan com o título "Usa pouca água? Veja se basta o cadastro".
 - story: "Pouca água também precisa ser informada."
+- google: Arte da Ecoplan com o título "Usa pouca água? Veja se basta o cadastro".

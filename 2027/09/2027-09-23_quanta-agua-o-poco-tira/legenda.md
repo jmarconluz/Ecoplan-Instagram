@@ -26,7 +26,7 @@ Sabe quanta água o seu poço tira por dia? O hidrômetro mostra o volume. O hor
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 9.433/1997; condicionantes da outorga.
+Fonte: Lei nº 9.433, de 1997; condicionantes da outorga.
 
 ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
 
@@ -45,3 +45,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "Sabe quanta água o seu poço tira por dia?".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "Sabe quanta água o seu poço tira por dia?".
 - story: "A outorga diz quanto pode. O medidor mostra quanto foi."
+- google: Arte da Ecoplan com o título "Sabe quanta água o seu poço tira por dia?".

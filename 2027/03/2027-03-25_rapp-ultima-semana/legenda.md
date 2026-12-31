@@ -33,9 +33,10 @@ Separe os dados do ano passado, envie pelo site e guarde o comprovante.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 6.938/1981, art. 17-C; Ibama.
+Fonte: Lei nº 6.938, de 1981, art. 17-C; Ibama.
 
 TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan com o título "RAPP: o envio ao Ibama termina em 31 de março".
 - story: "Falta menos de uma semana para o RAPP."
+- google: Arte da Ecoplan com o título "RAPP: o envio ao Ibama termina em 31 de março".

@@ -27,7 +27,7 @@ Um dia com a equipe de georreferenciamento. De manhã, a gente confere o mapa e 
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 10.267/2001.
+Fonte: Lei nº 10.267, de 2001.
 
 ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
 
@@ -46,3 +46,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "Um dia com a equipe de georreferenciamento".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "Um dia com a equipe de georreferenciamento".
 - story: "Da estrada de terra ao mapa."
+- google: Arte da Ecoplan com o título "Um dia com a equipe de georreferenciamento".

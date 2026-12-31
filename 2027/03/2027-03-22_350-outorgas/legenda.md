@@ -33,3 +33,4 @@ TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan sobre foto com o título "+350 outorgas de água".
 - story: "Outorga é a autorização para usar a água do rio ou do poço."
+- google: Arte da Ecoplan com o título "Mais de 350 outorgas de água desde 2009".

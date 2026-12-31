@@ -29,7 +29,7 @@ A chuva está acabando no Oeste da Bahia. É a hora de planejar o aceiro, não q
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 14.944/2024; Inema.
+Fonte: Lei nº 14.944, de 2024; Inema.
 
 ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
 
@@ -48,3 +48,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan com o título "Aceiro: planeje antes da seca".
 - plano-b_arte: Arte da Ecoplan com o título "Aceiro: planeje antes da seca".
 - story: "A hora do aceiro é antes do fogo."
+- google: Arte da Ecoplan com o título "Aceiro: planeje antes da seca".

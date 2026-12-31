@@ -29,7 +29,7 @@ Chegou uma notificação do órgão ambiental? Ela não é multa. É um pedido d
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Decreto nº 6.514/2008.
+Fonte: Decreto nº 6.514, de 2008.
 
 ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
 
@@ -48,3 +48,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan com o título "Notificação não é multa, mas tem prazo".
 - plano-b_arte: Arte da Ecoplan com o título "Notificação não é multa, mas tem prazo".
 - story: "Recebeu uma notificação? Olhe a data."
+- google: Arte da Ecoplan com o título "Notificação não é multa, mas tem prazo".

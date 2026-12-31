@@ -33,9 +33,10 @@ Antes de acender, confira se o pedido foi aceito e se o período está liberado.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 14.944/2024; Inema.
+Fonte: Lei nº 14.944, de 2024; Inema.
 
 TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan com o título "Queima controlada: só com autorização e fora do período proibido".
 - story: "Fogo sem autorização vira problema."
+- google: Arte da Ecoplan com o título "Queima controlada: só com autorização e fora do período proibido".

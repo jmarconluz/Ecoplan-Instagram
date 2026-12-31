@@ -26,7 +26,7 @@ Do drone ao mapa em três passos. Primeiro, o voo cobre a área inteira. Depois,
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 6.496/1977 (ART).
+Fonte: Lei nº 6.496, de 1977 (ART).
 
 ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
 
@@ -45,3 +45,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "Do drone ao mapa: a imagem vira medida".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "Do drone ao mapa: a imagem vira medida".
 - story: "Foto de cima também mede."
+- google: Arte da Ecoplan com o título "Do drone ao mapa: a imagem vira medida".

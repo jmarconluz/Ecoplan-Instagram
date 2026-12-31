@@ -33,3 +33,4 @@ TEXTO ALTERNATIVO
 - slide-3: Como se faz: Levantar o relevo da área; Calcular a distância entre as linhas; Marcar as linhas em campo; Conferir depois das chuvas.
 - slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "Linha marcada a olho pode juntar água no lugar errado."
+- google: Arte da Ecoplan com o título "Curva de nível: a linha que segura a água e o solo".

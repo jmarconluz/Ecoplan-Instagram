@@ -46,3 +46,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "Mediu a fazenda no celular? Veja para que serve".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "Mediu a fazenda no celular? Veja para que serve".
 - story: "A medida do celular serve para se orientar, não para o cartório."
+- google: Arte da Ecoplan com o título "Mediu a fazenda no celular? Veja para que serve".

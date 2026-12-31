@@ -40,3 +40,4 @@ TEXTO ALTERNATIVO
 
 - capa: Arte da Ecoplan sobre foto com o título "A mesma área, seis meses depois".
 - story: "Maio e novembro, vistos do mesmo ponto."
+- google: Arte da Ecoplan com o título "A mesma área, seis meses depois".

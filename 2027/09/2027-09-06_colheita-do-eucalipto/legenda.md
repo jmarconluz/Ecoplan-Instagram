@@ -31,9 +31,10 @@ Confira antes de contratar a máquina e o transporte.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 12.651/2012, art. 35.
+Fonte: Lei nº 12.651, de 2012, art. 35.
 
 TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan sobre foto com o título "Vai colher eucalipto? Veja o que informar ao órgão".
 - story: "Madeira com origem comprovada vende melhor."
+- google: Arte da Ecoplan com o título "Vai colher eucalipto? Veja o que informar ao órgão".

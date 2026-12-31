@@ -39,3 +39,4 @@ TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan com o título "Domingo abre o plantio do algodão no Oeste".
 - story: "Domingo começa a janela do algodão."
+- google: Arte da Ecoplan com o título "Algodão: domingo abre o plantio no Oeste".

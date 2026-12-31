@@ -30,7 +30,7 @@ A parte jurídica é com o advogado da família. A medição, a divisão e os ca
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Código Civil, art. 1.784; Lei nº 6.015/1973.
+Fonte: Código Civil, art. 1.784; Lei nº 6.015, de 1973.
 
 TEXTO ALTERNATIVO
 
@@ -39,3 +39,4 @@ TEXTO ALTERNATIVO
 - slide-3: Quanto mais gerações passam, mais assinaturas são necessárias.
 - slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "Herança sem registro trava a venda e o crédito."
+- google: Arte da Ecoplan com o título "A terra ainda está no nome do avô?".

@@ -46,3 +46,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "Choveu: hora de plantar as mudas".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "Choveu: hora de plantar as mudas".
 - story: "A chuva é a melhor irrigação."
+- google: Arte da Ecoplan com o título "Choveu: hora de plantar as mudas".

@@ -35,9 +35,10 @@ Cada um tem vistoria ou fonte dos dados, método explicado e responsável técni
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 6.496/1977.
+Fonte: Lei nº 6.496, de 1977.
 
 TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan sobre foto com o título "+700 laudos técnicos".
 - story: "Laudo bom é o que se explica sozinho."
+- google: Arte da Ecoplan com o título "Mais de 700 laudos técnicos, sempre com responsável".

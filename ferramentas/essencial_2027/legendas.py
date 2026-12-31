@@ -9,6 +9,10 @@ import c1,c2,c3
 FT=json.load(open(AQUI/'fotos.json',encoding='utf-8'))
 CRE="Consultoria imobiliária: CRECI-BA nº 35545 – Juliano Marcon da Luz."
 TEL="Fale com a Ecoplan:\nTelefone (77) 3611-2464\nWhatsApp (77) 99971-4185"
+def goo(t):
+    # o Google lê como telefone 8 ou mais dígitos juntos, mesmo com ponto ou barra: "Lei 12.651/2012" vira "Lei 12.651, de 2012"
+    t=t.replace("(UE) 2023/1115","da União Europeia 1115, de 2023")
+    return re.sub(r"(\d{1,2}\.\d{3})/(\d{4})",r"\1, de \2",t)
 def fonte_foto(n): f=FT[f"{n:02d}"]; return f'{f["banco"]} {f["id"]}'
 def fim(p,g=False):
     o=[]
@@ -42,7 +46,7 @@ def md(p):
        "Marcar como feito com IA: não","Estilo: Essencial (gerador em ferramentas/essencial_2027)"]
     o.append("Arte: "+(f'foto {fonte_foto(p["foto"])} (licença livre, sem crédito obrigatório)' if p.get("foto") is not None else "ilustração própria"))
     if p.get("conf"): o.append("Conferir antes: "+p["conf"])
-    o+=["","LEGENDA","",p["leg"],"",fim(p),"","STORY (sem texto de legenda)",p["st"],"","GOOGLE (PERFIL DA EMPRESA)",""]+([] if p["leg"].split()[:3]==p["titulo"].split()[:3] else [p["titulo"]+("" if p["titulo"].endswith("?") else "."),""])+[p["leg"],"",fim(p,True)]
+    o+=["","LEGENDA","",p["leg"],"",fim(p),"","STORY (sem texto de legenda)",p["st"],"","GOOGLE (PERFIL DA EMPRESA)",""]+([] if p["leg"].split()[:3]==p["titulo"].split()[:3] else [p["titulo"]+("" if p["titulo"].endswith("?") else "."),""])+[goo(p["leg"]),"",goo(fim(p,True))]
     if p["tipo"]=="R": o+=["","ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)","",f'Na tela, desde o primeiro segundo: "{p["titulo"]}"',f'Fala: {p["leg"]}',f'O que filmar: {p["grav"]}','Fim: logo da Ecoplan e "Fale com a gente pelo direct".']
     if p["tipo"]=="R": o+=["","SE O VÍDEO NÃO FOR GRAVADO",""]+(["Sem plano B: o assunto só funciona em vídeo. Avisar o dono da conta com uma semana de antecedência."] if p["data"][5:] in SOVIDEO else ['Publicar como imagem única: plano-b_arte.jpg no feed e plano-b_story.jpg no Story. O Google fica igual.']+([] if p.get("hom") or p.get("q") else ['Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post para quem precisa."']))
     o+=["","TEXTO ALTERNATIVO",""]
@@ -50,7 +54,7 @@ def md(p):
         o.append(f'- slide-1: {alt(p,"slide-1")}'); o+=[f"- slide-{i}: {alt(p,'',s)}" for i,s in enumerate(p["slides"],2)]; o.append(f"- slide-{n}: Fechamento da Ecoplan, com o convite para falar pelo direct.")
     else: o.append(f'- {"arte" if p["tipo"]=="U" else "capa"}: {alt(p,"arte")}')
     if p["tipo"]=="R" and p["data"][5:] not in SOVIDEO: o.append(f'- plano-b_arte: {alt(p,"arte")}')
-    o.append(f'- story: "{p["st"]}"'); return re.sub(r"\n{3,}","\n\n","\n".join(o))+"\n"
+    o.append(f'- story: "{p["st"]}"'); o.append(f'- google: Arte da Ecoplan com o título "{p["titulo"]}".'); return re.sub(r"\n{3,}","\n\n","\n".join(o))+"\n"
 if __name__=="__main__":
     R=sys.argv[1] if len(sys.argv)>1 else str(AQUI.parents[1]); mx=[]
     for p in P:

@@ -43,3 +43,4 @@ TEXTO ALTERNATIVO
 - slide-4: O CEFIR completo migrou sozinho. O incompleto precisa ser refeito no SICAR.
 - slide-5: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "O CAR da Bahia mudou de sistema. Confira o seu."
+- google: Arte da Ecoplan com o título "Seu cadastro foi para o SICAR. Chegou tudo certo?".

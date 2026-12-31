@@ -47,3 +47,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "Três perguntas para o dono antes de visitar a fazenda".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "Três perguntas para o dono antes de visitar a fazenda".
 - story: "As respostas economizam a viagem."
+- google: Arte da Ecoplan com o título "Três perguntas para o dono antes de visitar a fazenda".

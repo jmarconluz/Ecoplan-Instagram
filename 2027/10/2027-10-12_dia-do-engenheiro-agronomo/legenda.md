@@ -29,3 +29,4 @@ TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan sobre foto com o título "Por trás de cada laudo, um engenheiro agrônomo".
 - story: "Quem assina também pisa na terra."
+- google: Arte da Ecoplan com o título "Por trás de cada laudo, um engenheiro agrônomo".

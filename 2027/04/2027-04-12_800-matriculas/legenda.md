@@ -35,9 +35,10 @@ Matrícula em ordem facilita a venda, a partilha e o crédito.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 6.015/1973.
+Fonte: Lei nº 6.015, de 1973.
 
 TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan sobre foto com o título "+800 processos de matrícula e cartório".
 - story: "Matrícula certa abre caminho para venda, partilha e crédito."
+- google: Arte da Ecoplan com o título "Mais de 800 processos de matrícula e cartório".

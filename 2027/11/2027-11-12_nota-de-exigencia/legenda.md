@@ -26,7 +26,7 @@ O cartório devolveu o documento? Calma. A nota de exigência diz o que falta pa
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 6.015/1973, art. 198.
+Fonte: Lei nº 6.015, de 1973, art. 198.
 
 ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
 
@@ -45,3 +45,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan com o título "O cartório devolveu o documento? Veja como responder".
 - plano-b_arte: Arte da Ecoplan com o título "O cartório devolveu o documento? Veja como responder".
 - story: "Nota de exigência se responde."
+- google: Arte da Ecoplan com o título "O cartório devolveu o documento? Veja como responder".

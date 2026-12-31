@@ -46,3 +46,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan com o título "Comprar fazenda: pé no chão e papel na mesa".
 - plano-b_arte: Arte da Ecoplan com o título "Comprar fazenda: pé no chão e papel na mesa".
 - story: "Hoje é o Dia do Corretor de Imóveis."
+- google: Arte da Ecoplan com o título "Comprar fazenda: pé no chão e papel na mesa".

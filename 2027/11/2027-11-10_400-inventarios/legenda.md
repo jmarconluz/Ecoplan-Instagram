@@ -35,9 +35,10 @@ Sem ele, o pedido não anda.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 6.496/1977 (ART).
+Fonte: Lei nº 6.496, de 1977 (ART).
 
 TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan sobre foto com o título "+400 inventários florestais".
 - story: "O inventário vem antes da autorização."
+- google: Arte da Ecoplan com o título "Mais de 400 inventários florestais feitos em campo".

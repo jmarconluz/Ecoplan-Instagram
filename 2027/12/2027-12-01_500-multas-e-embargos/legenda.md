@@ -35,9 +35,10 @@ Recebeu um documento da fiscalização? Não deixe na gaveta.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Decreto nº 6.514/2008.
+Fonte: Decreto nº 6.514, de 2008.
 
 TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan sobre foto com o título "+500 casos de multas e embargos".
 - story: "Prazo perdido é defesa perdida."
+- google: Arte da Ecoplan com o título "Mais de 500 casos de multas e embargos".

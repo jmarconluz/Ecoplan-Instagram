@@ -27,7 +27,7 @@ Como se mede uma floresta? Ninguém conta árvore por árvore. A equipe sorteia 
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 6.496/1977 (ART).
+Fonte: Lei nº 6.496, de 1977 (ART).
 
 ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
 
@@ -46,3 +46,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "Como se mede uma floresta? Parcela por parcela".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "Como se mede uma floresta? Parcela por parcela".
 - story: "Ninguém conta árvore por árvore."
+- google: Arte da Ecoplan com o título "Como se mede uma floresta? Parcela por parcela".

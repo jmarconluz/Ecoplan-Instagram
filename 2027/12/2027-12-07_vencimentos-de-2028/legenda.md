@@ -41,3 +41,4 @@ TEXTO ALTERNATIVO
 - slide-3: 120 dias: antes do vencimento: é o prazo para pedir a renovação da licença. Lei Complementar nº 140/2011, art. 14, § 4º
 - slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "Dezembro é bom para olhar as datas do ano que vem."
+- google: Arte da Ecoplan com o título "Anote os vencimentos de 2028: licença, outorga e cadastros".

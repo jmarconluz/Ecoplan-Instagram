@@ -33,7 +33,7 @@ Por isso, declarar certo a lavoura e o pasto faz diferença na conta.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 9.393/1996, arts. 10 e 11 e anexo.
+Fonte: Lei nº 9.393, de 1996, arts. 10 e 11 e anexo.
 
 TEXTO ALTERNATIVO
 
@@ -42,3 +42,4 @@ TEXTO ALTERNATIVO
 - slide-3: O que conta como área usada: Lavoura plantada no ano anterior; Pasto com a lotação mínima de gado; Extração vegetal autorizada; Granja e criação de peixes.
 - slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "Terra parada paga mais imposto."
+- google: Arte da Ecoplan com o título "Duas fazendas iguais, ITR diferente. Por quê?".

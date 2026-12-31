@@ -46,3 +46,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "Chegou pendência no CAR? Veja onde responder".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "Chegou pendência no CAR? Veja onde responder".
 - story: "O aviso fica dentro do sistema."
+- google: Arte da Ecoplan com o título "Chegou pendência no CAR? Veja onde responder".

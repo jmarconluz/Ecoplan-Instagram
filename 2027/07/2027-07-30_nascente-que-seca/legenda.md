@@ -26,7 +26,7 @@ Nascente que seca na estiagem também é protegida? Sim. O Supremo decidiu que a
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 12.651/2012, art. 4º, IV; STF, ADI 4.903.
+Fonte: Lei nº 12.651, de 2012, art. 4º, IV; STF, ADI 4.903.
 
 ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
 
@@ -45,3 +45,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan com o título "Nascente que seca na estiagem também é protegida?".
 - plano-b_arte: Arte da Ecoplan com o título "Nascente que seca na estiagem também é protegida?".
 - story: "O Supremo já respondeu."
+- google: Arte da Ecoplan com o título "Nascente que seca na estiagem também é protegida?".

@@ -31,7 +31,7 @@ Se a sua área vale menos que a média, o laudo técnico mostra o motivo.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 9.393/1996, art. 14; IN RFB nº 1.877/2019.
+Fonte: Lei nº 9.393, de 1996, art. 14; IN RFB nº 1.877, de 2019.
 
 TEXTO ALTERNATIVO
 
@@ -40,3 +40,4 @@ TEXTO ALTERNATIVO
 - slide-3: O que muda o valor da terra: Aptidão do solo; Localização e acesso; Tamanho do imóvel.
 - slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "O valor da terra do município muda todo ano."
+- google: Arte da Ecoplan com o título "De onde sai o valor da terra usado no ITR?".

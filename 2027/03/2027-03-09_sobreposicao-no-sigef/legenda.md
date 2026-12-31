@@ -32,7 +32,7 @@ O caminho é comparar os levantamentos, conferir a divisa em campo e corrigir a 
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 10.267/2001; Manual do SIGEF (Incra).
+Fonte: Lei nº 10.267, de 2001; Manual do SIGEF (Incra).
 
 TEXTO ALTERNATIVO
 
@@ -42,3 +42,4 @@ TEXTO ALTERNATIVO
 - slide-4: Como resolver: Comparar os dois levantamentos; Conferir a divisa em campo, com o vizinho; Corrigir a peça técnica errada; Pedir a análise no Incra.
 - slide-5: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "Duas medições não podem ocupar o mesmo chão."
+- google: Arte da Ecoplan com o título "Sobreposição no SIGEF: dois imóveis no mesmo chão".

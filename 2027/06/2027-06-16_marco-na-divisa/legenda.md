@@ -36,3 +36,4 @@ TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan sobre foto com o título "Achou um marco na divisa? Deixe onde está".
 - story: "Marco fora do lugar vira discussão de divisa."
+- google: Arte da Ecoplan com o título "Achou um marco na divisa? Deixe onde está".

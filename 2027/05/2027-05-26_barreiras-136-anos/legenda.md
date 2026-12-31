@@ -39,3 +39,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan com o título "Barreiras, 136 anos: a gente faz parte dessa história".
 - plano-b_arte: Arte da Ecoplan com o título "Barreiras, 136 anos: a gente faz parte dessa história".
 - story: "Parabéns, Barreiras!"
+- google: Arte da Ecoplan com o título "Barreiras, 136 anos: a gente faz parte dessa história".

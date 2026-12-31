@@ -35,7 +35,7 @@ Desde 2009, a Ecoplan já cuidou de mais de 500 projetos de CCIR.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 4.947/1966, art. 22; Incra.
+Fonte: Lei nº 4.947, de 1966, art. 22; Incra.
 
 TEXTO ALTERNATIVO
 
@@ -44,3 +44,4 @@ TEXTO ALTERNATIVO
 - slide-3: +500: projetos de CCIR desde 2009. Números da Ecoplan até novembro de 2026.
 - slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "O CCIR vale depois da taxa paga."
+- google: Arte da Ecoplan com o título "CCIR 2027: emita e pague a taxa no prazo".

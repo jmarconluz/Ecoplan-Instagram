@@ -35,9 +35,10 @@ Desde 2009, a Ecoplan já fez mais de 350 projetos de ITR e VTN.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 14.932/2024; Lei nº 9.393/1996, art. 10.
+Fonte: Lei nº 14.932, de 2024; Lei nº 9.393, de 1996, art. 10.
 
 TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan sobre foto com o título "Área preservada fora do ITR: o CAR ajuda a provar".
 - story: "Reserva Legal e APP não entram na conta do ITR."
+- google: Arte da Ecoplan com o título "Área preservada fora do ITR: o CAR ajuda a provar".

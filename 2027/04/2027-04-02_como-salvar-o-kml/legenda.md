@@ -50,3 +50,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan com o título "Como salvar o KML da fazenda no Google Earth".
 - plano-b_arte: Arte da Ecoplan com o título "Como salvar o KML da fazenda no Google Earth".
 - story: "O arquivo KML guarda o contorno da fazenda."
+- google: Arte da Ecoplan com o título "Como salvar o KML da fazenda no Google Earth".

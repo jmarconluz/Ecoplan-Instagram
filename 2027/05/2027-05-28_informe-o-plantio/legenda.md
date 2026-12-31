@@ -28,9 +28,10 @@ Plantou eucalipto? O plantio não precisa de autorização, mas deve ser informa
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 12.651/2012, art. 35, § 1º.
+Fonte: Lei nº 12.651, de 2012, art. 35, § 1º.
 
 TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan sobre foto com o título "Plantou eucalipto? Informe o plantio em até 1 ano".
 - story: "Plantar é livre. Informar é obrigação."
+- google: Arte da Ecoplan com o título "Plantou eucalipto? Informe o plantio em até 1 ano".

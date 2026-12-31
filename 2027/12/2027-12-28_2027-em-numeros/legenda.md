@@ -31,3 +31,4 @@ TEXTO ALTERNATIVO
 
 - capa: Arte da Ecoplan com o título "2027 em números: obrigado pela confiança".
 - story: "Obrigado por este ano."
+- google: Arte da Ecoplan com o título "2027 em números: obrigado pela confiança".

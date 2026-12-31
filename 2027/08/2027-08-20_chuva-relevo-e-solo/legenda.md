@@ -50,3 +50,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "Chuva, relevo e solo da fazenda em um só documento".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "Chuva, relevo e solo da fazenda em um só documento".
 - story: "O que o mapa da fazenda conta."
+- google: Arte da Ecoplan com o título "Chuva, relevo e solo da fazenda em um só documento".

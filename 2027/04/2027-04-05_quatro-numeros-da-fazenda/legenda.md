@@ -42,3 +42,4 @@ TEXTO ALTERNATIVO
 - slide-3: Área, dono e município precisam ser iguais nos quatro. Se um não bate, comece por ele.
 - slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "A fazenda tem quatro números. Anote todos."
+- google: Arte da Ecoplan com o título "Os 4 números da sua fazenda: sabe onde está cada um?".

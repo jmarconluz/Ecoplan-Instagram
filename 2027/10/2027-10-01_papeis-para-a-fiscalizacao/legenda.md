@@ -48,3 +48,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "A fiscalização chegou: quais papéis deixar à mão?".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "A fiscalização chegou: quais papéis deixar à mão?".
 - story: "Pasta pronta deixa a visita mais tranquila."
+- google: Arte da Ecoplan com o título "A fiscalização chegou: quais papéis deixar à mão?".

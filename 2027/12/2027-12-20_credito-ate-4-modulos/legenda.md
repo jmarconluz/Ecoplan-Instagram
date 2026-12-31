@@ -27,13 +27,13 @@ GOOGLE (PERFIL DA EMPRESA)
 
 Em 03/01, a regra do crédito chega ao imóvel pequeno.
 
-Em 3 de janeiro de 2028, a conferência de desmatamento no crédito rural chega às fazendas de até 4 módulos fiscais. [CONFIRMAR: Resolução CMN nº 5.303/2026.]
+Em 3 de janeiro de 2028, a conferência de desmatamento no crédito rural chega às fazendas de até 4 módulos fiscais. [CONFIRMAR: Resolução CMN nº 5.303, de 2026.]
 
 Use os dias de recesso para conferir o CAR e os alertas da sua área.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Resolução CMN nº 5.303/2026.
+Fonte: Resolução CMN nº 5.303, de 2026.
 
 TEXTO ALTERNATIVO
 
@@ -42,3 +42,4 @@ TEXTO ALTERNATIVO
 - slide-3: Confira no recesso: CAR em dia; Alertas de desmatamento no imóvel; Autorização das áreas abertas; Laudo técnico, se houver dúvida.
 - slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "Use o recesso para conferir o seu imóvel."
+- google: Arte da Ecoplan com o título "Em 03/01, a regra do crédito chega ao imóvel pequeno".

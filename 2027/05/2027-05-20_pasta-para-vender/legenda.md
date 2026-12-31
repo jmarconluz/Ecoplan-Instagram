@@ -30,7 +30,7 @@ Fale com a Ecoplan pelos contatos deste perfil.
 
 Consultoria imobiliária: CRECI-BA nº 35545 – Juliano Marcon da Luz.
 
-Fonte: Lei nº 6.015/1973; Lei nº 4.947/1966, art. 22.
+Fonte: Lei nº 6.015, de 1973; Lei nº 4.947, de 1966, art. 22.
 
 ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
 
@@ -49,3 +49,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "Vai vender a fazenda? Monte esta pasta antes do anúncio".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "Vai vender a fazenda? Monte esta pasta antes do anúncio".
 - story: "Papel em ordem ajuda a fechar negócio."
+- google: Arte da Ecoplan com o título "Vai vender a fazenda? Monte esta pasta antes do anúncio".

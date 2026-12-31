@@ -30,7 +30,7 @@ Pagar a multa não libera a área. Para isso, é preciso pedir o desembargo com 
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Decreto nº 6.514/2008, arts. 3º, 15-B e 113.
+Fonte: Decreto nº 6.514, de 2008, arts. 3º, 15-B e 113.
 
 TEXTO ALTERNATIVO
 
@@ -39,3 +39,4 @@ TEXTO ALTERNATIVO
 - slide-3: Para levantar o embargo: Não use a área embargada; Reúna o que regulariza a atividade; Faça o pedido no processo; Acompanhe a decisão do órgão.
 - slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "Pagar a multa não libera a área embargada."
+- google: Arte da Ecoplan com o título "Embargo e multa são diferentes: veja o caminho de cada um".

@@ -26,7 +26,7 @@ Sua fazenda tem o tamanho que está na matrícula? Muita medida antiga foi feita
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 6.015/1973, art. 213.
+Fonte: Lei nº 6.015, de 1973, art. 213.
 
 ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
 
@@ -45,3 +45,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "Sua fazenda tem o tamanho que está na matrícula?".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "Sua fazenda tem o tamanho que está na matrícula?".
 - story: "Medição antiga pode ter erro."
+- google: Arte da Ecoplan com o título "Sua fazenda tem o tamanho que está na matrícula?".

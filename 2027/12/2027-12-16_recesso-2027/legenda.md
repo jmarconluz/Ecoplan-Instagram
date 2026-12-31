@@ -37,3 +37,4 @@ TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan com o título "Recesso de fim de ano".
 - story: "Voltamos em janeiro."
+- google: Arte da Ecoplan com o título "Recesso de fim de ano".

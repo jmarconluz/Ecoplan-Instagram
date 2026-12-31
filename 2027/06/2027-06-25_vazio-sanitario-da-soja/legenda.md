@@ -39,3 +39,4 @@ TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan com o título "Soja: amanhã começa o vazio sanitário no Oeste".
 - story: "Sem soja no campo, a ferrugem perde força."
+- google: Arte da Ecoplan com o título "Soja: amanhã começa o vazio sanitário no Oeste".

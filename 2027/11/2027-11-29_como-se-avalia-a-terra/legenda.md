@@ -39,3 +39,4 @@ TEXTO ALTERNATIVO
 - slide-3: O que pesa no valor: Aptidão do solo; Água e energia; Acesso; Documento em dia.
 - slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "Preço pedido não é valor de mercado."
+- google: Arte da Ecoplan com o título "Como um laudo chega ao valor da terra".

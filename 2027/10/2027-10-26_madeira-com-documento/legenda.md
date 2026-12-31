@@ -33,9 +33,10 @@ Peça antes de carregar o caminhão. Sem documento, a carga pode ser apreendida.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 12.651/2012, art. 36.
+Fonte: Lei nº 12.651, de 2012, art. 36.
 
 TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan com o título "Lenha e madeira nativa só viajam com documento".
 - story: "Sem o DOF, a carga pode ser apreendida."
+- google: Arte da Ecoplan com o título "Lenha e madeira nativa só viajam com documento".

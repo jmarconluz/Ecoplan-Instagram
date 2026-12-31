@@ -32,9 +32,10 @@ Se o pivô está parado ou o projeto atrasou, organize os registros e fale com o
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 9.433/1997, art. 15, II.
+Fonte: Lei nº 9.433, de 1997, art. 15, II.
 
 TEXTO ALTERNATIVO
 
 - arte: Arte da Ecoplan sobre foto com o título "Três anos sem usar a água? Cuidado com a outorga".
 - story: "Outorga parada pode ser suspensa."
+- google: Arte da Ecoplan com o título "Três anos sem usar a água? Cuidado com a outorga".

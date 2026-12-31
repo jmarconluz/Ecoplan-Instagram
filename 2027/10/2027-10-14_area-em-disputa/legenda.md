@@ -30,7 +30,7 @@ Fale com a Ecoplan pelos contatos deste perfil.
 
 Consultoria imobiliária: CRECI-BA nº 35545 – Juliano Marcon da Luz.
 
-Fonte: Lei nº 6.015/1973, art. 167.
+Fonte: Lei nº 6.015, de 1973, art. 167.
 
 ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
 
@@ -49,3 +49,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan com o título "A área tem disputa? Onde procurar antes de comprar".
 - plano-b_arte: Arte da Ecoplan com o título "A área tem disputa? Onde procurar antes de comprar".
 - story: "Quatro lugares para olhar."
+- google: Arte da Ecoplan com o título "A área tem disputa? Onde procurar antes de comprar".

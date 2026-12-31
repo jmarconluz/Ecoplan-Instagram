@@ -31,7 +31,7 @@ Ele define se a propriedade é pequena, média ou grande e quando começa a conf
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 8.629/1993, art. 4º; Resolução CMN nº 5.303/2026.
+Fonte: Lei nº 8.629, de 1993, art. 4º; Resolução CMN nº 5.303, de 2026.
 
 TEXTO ALTERNATIVO
 
@@ -41,3 +41,4 @@ TEXTO ALTERNATIVO
 - slide-4: A conferência no crédito rural: Acima de 15 módulos: desde 04/01/2027; De 4 a 15 módulos: 01/07/2027; Até 4 módulos: 03/01/2028.
 - slide-5: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "Área da fazenda dividida pelo módulo do município."
+- google: Arte da Ecoplan com o título "Quantos módulos fiscais tem a sua fazenda?".

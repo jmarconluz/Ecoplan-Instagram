@@ -30,7 +30,7 @@ Leia na ordem: descrição da área, último dono, dívidas abertas e averbaçõ
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 6.015/1973, arts. 167 e 176.
+Fonte: Lei nº 6.015, de 1973, arts. 167 e 176.
 
 TEXTO ALTERNATIVO
 
@@ -40,3 +40,4 @@ TEXTO ALTERNATIVO
 - slide-4: Leia nesta ordem: Descrição e área do imóvel; Último dono registrado; Dívidas e bloqueios em aberto; Averbações mais recentes.
 - slide-5: Fechamento da Ecoplan, com o convite para falar pelo direct.
 - story: "R é registro. Av é averbação."
+- google: Arte da Ecoplan com o título "Como ler a matrícula da fazenda em 1 minuto".

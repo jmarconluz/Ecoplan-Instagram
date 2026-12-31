@@ -46,3 +46,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan com o título "Área embargada trava o crédito da fazenda inteira?".
 - plano-b_arte: Arte da Ecoplan com o título "Área embargada trava o crédito da fazenda inteira?".
 - story: "Depende da regra e do caso."
+- google: Arte da Ecoplan com o título "Área embargada trava o crédito da fazenda inteira?".

@@ -26,7 +26,7 @@ Borda de chapada também tem faixa protegida. Pela lei, são pelo menos 100 metr
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 12.651/2012, art. 4º, VIII.
+Fonte: Lei nº 12.651, de 2012, art. 4º, VIII.
 
 ROTEIRO DO VÍDEO (fala de 15 a 25 segundos)
 
@@ -45,3 +45,4 @@ TEXTO ALTERNATIVO
 - capa: Arte da Ecoplan sobre foto com o título "Borda de chapada também tem faixa protegida".
 - plano-b_arte: Arte da Ecoplan sobre foto com o título "Borda de chapada também tem faixa protegida".
 - story: "São 100 metros a partir da quebra do relevo."
+- google: Arte da Ecoplan com o título "Borda de chapada também tem faixa protegida".

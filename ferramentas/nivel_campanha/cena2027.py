@@ -3,8 +3,8 @@ import numpy as np, cv2, sys, json
 from PIL import Image
 Image.MAX_IMAGE_PIXELS=None
 fmt=sys.argv[1]; esc=float(sys.argv[2]) if len(sys.argv)>2 else 1.0   # 1.0 = 2160 px de largura
-W=int(2160*esc); H=int((2700 if fmt=="feed" else 3840)*esc)
-HY=int((1350 if fmt=="feed" else 1830)*esc)           # horizonte
+W=int(2160*esc); H=int({"feed":2700,"story":3840,"google":1620}[fmt]*esc)
+HY=int({"feed":1350,"story":1830,"google":978}[fmt]*esc)           # horizonte
 XZ=0.3765                                                 # x do centro do zero (fração)
 def ler(p): return np.asarray(Image.open(p).convert("RGB")).astype(np.float32)/255
 def rs(a,w,h): 
@@ -16,7 +16,7 @@ def blur(a,s): return cv2.GaussianBlur(a,(0,0),s)
 yy,xx=np.mgrid[0:H,0:W].astype(np.float32)
 # ---------------- lavoura
 g=ler("alta/33786601.jpg"); hy=2114; vx=4406
-alt=g.shape[0]-hy; k=(H-HY)/alt; larg=W/k; x0=vx-XZ*larg
+alt=g.shape[0]-hy; k=max((H-HY)/alt,.40*esc); larg=W/k; x0=vx-XZ*larg
 topo=int(170)                                            # faixa com a linha de árvores
 rec=g[hy-topo:, int(x0):int(x0+larg)]
 hr=int(round((alt+topo)*k)); rec=rs(rec,W,hr); yt=HY-int(round(topo*k))
@@ -35,7 +35,7 @@ verde=np.array([1.04,1.06,.80],np.float32); gl*=verde
 # ---------------- céu
 s=ler("alta/29252410.jpg")[:,::-1].copy(); syh=3478; sx=s.shape[1]-2905; s=cv2.bilateralFilter(s,11,.06,9); s=cv2.GaussianBlur(s,(0,0),2.2)
 hs=HY; W2=min(4470,int(hs and (syh)*W/hs)); 
-larg_s=min(3950 if fmt=='feed' else 4100, syh*W/HY); x0s=sx-XZ*larg_s; x0s=max(0,min(x0s,s.shape[1]-larg_s)); y0s=syh-larg_s*HY/W
+larg_s=min(4100 if fmt=='story' else 3950, syh*W/HY); x0s=sx-XZ*larg_s; x0s=max(0,min(x0s,s.shape[1]-larg_s)); y0s=syh-larg_s*HY/W
 C=rs(s[int(max(0,y0s)):syh,int(x0s):int(x0s+larg_s)],W,HY)
 sl=lin(C)
 # de crepúsculo para manhã clara: levanta a exposição e comprime
@@ -121,9 +121,9 @@ im=im/(1+np.maximum(im-.72,0)*.55)
 o=srgb(im); lum=(o@np.array([.2126,.7152,.0722],np.float32))[...,None]; o=lum+(o-lum)*1.10
 o=np.clip(o,0,1); o=o+ .05*(o-.5)*(1-np.abs(2*o-1))
 # apoio suave atrás do texto
-yt_=(960 if fmt=="feed" else 1225)*2*esc; ap=np.exp(-((yy-yt_)/(150*esc))**2-((xx-W/2)/(W*.44))**4)[...,None]; o=o*(1-.24*ap)
+yt_={"feed":960,"story":1225,"google":640}[fmt]*2*esc; ap=np.exp(-((yy-yt_)/(150*esc))**2-((xx-W/2)/(W*.44))**4)[...,None]; o=o*(1-.24*ap)
 # leve escurecida no pé, para o texto e a logo
-pe=ss(H*(.60 if fmt=="feed" else .56),H,yy)[...,None]; o=o*(1-.26*pe)
+pe=ss(H*{"feed":.60,"story":.56,"google":.70}[fmt],H,yy)[...,None]; o=o*(1-.26*pe)
 gr=rng.normal(size=(H,W,1)).astype(np.float32)*.0045; o=np.clip(o+gr,0,1)
 Image.fromarray((o*255+.5).astype(np.uint8)).save(f"cena_{fmt}.png")
 print("ok",o.shape)

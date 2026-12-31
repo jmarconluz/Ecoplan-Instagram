@@ -11,7 +11,9 @@ OUT=Path(os.environ.get("SAIDA",str(AQUI.parents[1]))); TMP=Path(os.environ.get(
 E=html.escape; NB="\u00a0"
 CRE="CRECI-BA nº 35545 – Juliano Marcon da Luz"; URL="ecoplanambiental.com.br/#enviar-kml"
 #        largura, altura, horizonte, largura das letras, altura máx. das letras, topo livre, queima do pé (início, fim)
-G=dict(feed=(1080,1350,.575,.90,400,58,.50,.755),story=(1080,1920,.500,.88,430,262,.46,.60),capa=(1080,1920,.480,.88,430,282,.44,.585),google=(1200,900,.585,.84,300,30,.46,.70))
+G=dict(feed=(1080,1350,.575,.90,400,58,.50,.755),story=(1080,1920,.500,.88,430,262,.46,.60),capa=(1080,1920,.480,.88,430,282,.44,.585),google=(1200,900,.553,.84,250,128,.42,.62))
+# No celular, o Google corta a imagem em 16:9: tudo o que importa fica entre y=128 e y=772. Os ajustes de altura da pauta (ky e alvo) foram feitos para a peça inteira; seg() os leva para essa faixa.
+def seg(tipo,v): return v if v is None or tipo!="google" else (112+v*660)/900
 _c={}
 def linha(p):
     """Altura do horizonte na foto inteira (fração), calculada uma vez."""
@@ -25,7 +27,7 @@ def base(p,tipo):
     if pad:   # chão escuro prolongado para baixo, para caber o assunto inteiro na vertical
         im=desce(im,pad,esp_pad); o["yh"]=(o.get("yh") or linha(p) or .5)/(1+pad)
     if p["m"] in ("ceu","deita"):
-        yh=o.pop("yh",None) or linha(p) or .45; alvo=o.pop("alvo",alvo); q=quadro(im,w,h,alvo,yh,**o)
+        yh=o.pop("yh",None) or linha(p) or .45; alvo=seg(tipo,o.pop("alvo")) if "alvo" in o else alvo; q=quadro(im,w,h,alvo,yh,**o)
     else: o.pop("alvo",None); o.pop("yh",None); o.pop("estica",None); q=quadro(im,w,h,**o)
     if o.get("esp"): q=q[:,::-1].copy()
     d=None if p["m"]=="chao" and not p.get("obj",.10) else prof(q); lz=dict(pe_ini=pi,pe_fim=pf); lz.update(p.get("luz",{})); lz.update(p.get("luz_"+tipo,{})); x=luz(q,**lz); return q,d,x
@@ -43,7 +45,7 @@ def cena(p,tipo,partes=False):
         hz,_t=horizonte(fr); hz=hz if fr.any() else h*alvo; lo,lg=p.get("oc_"+tipo,p.get("oc",(.0,.03) if script else (.10,.26))); melhor=None; ac=False
         for fator in (1,.93,.86,.80,.74,.68):
             if fator<1: M,inf=let(larg*fator); hk=M.shape[0]
-            y=int(min(hz+inf["cap"]*.30,h*.70)-hk+inf["des"]); ky=p.get("ky_"+tipo,p.get("ky"))
+            y=int(min(hz+inf["cap"]*.30,h*.70)-hk+inf["des"]); ky=seg(tipo,p.get("ky_"+tipo,p.get("ky")))
             if ky is not None: y=max(topo,int(ky*h-hk/2)); ac=True; break
             while y>=topo:
                 a,b=ocupa(M,inf,fr,y)
@@ -60,7 +62,7 @@ def cena(p,tipo,partes=False):
         if cor!="verde": x=escurece(x,T,p.get("fundo",.50))
         x0=x; x=compoe(x,T,fr,cor,neb=p.get("neb",.14),brilho=p.get("brilho",.32),desf=p.get("desf",0))
     elif p["m"]=="dentro":
-        y=int(p.get("ky_"+tipo,p.get("ky",dict(feed=.33,story=.36,capa=.38,google=.32).get(tipo,.36)))*h-hk/2); y=max(topo,y); lim=p.get("corte")
+        y=int(seg(tipo,p.get("ky_"+tipo,p.get("ky",dict(feed=.33,story=.36,capa=.38,google=.32).get(tipo,.36))))*h-hk/2); y=max(topo,y); lim=p.get("corte")
         dx=p.get("dx_"+tipo,p.get("dx"))
         if dx: M=np.roll(M,int(dx*w),1)
         T=poe(M,h,y)
@@ -71,7 +73,7 @@ def cena(p,tipo,partes=False):
         else: fr=camada(q,d,lim)
         x=escurece(x,T,p.get("fundo",.46)); x0=x; x=compoe(x,T,fr,cor or "branco",neb=p.get("neb",.12),brilho=p.get("brilho",.35),desf=p.get("desf",0))
     elif p["m"]=="chao":
-        y=int(p.get("ky_"+tipo,p.get("ky",dict(feed=.32,story=.36,capa=.38,google=.31).get(tipo,.36)))*h-hk/2); y=max(topo,y); T=poe(M,h,y); fr=None
+        y=int(seg(tipo,p.get("ky_"+tipo,p.get("ky",dict(feed=.32,story=.36,capa=.38,google=.31).get(tipo,.36))))*h-hk/2); y=max(topo,y); T=poe(M,h,y); fr=None
         if p.get("obj",.10): r=objetos(d,p.get("obj",.10)); fr=np.clip((guiado(cinza(q),np.clip(r/.04+.5,0,1).astype(np.float32),4,6e-4)-.1)/.8,0,1)
         x=escurece(x,T,p.get("fundo",.42)); x0=x; x=pinta(x,T,fr,cor or "branco",p.get("al",.93))
     elif p["m"]=="deita":
@@ -112,10 +114,10 @@ def h_story(p,vid=False,reel=False):
     if cont: ap=f'<div class="s" style="font-size:36px;margin-top:20px">{nb(p.get("st2") or p["st"])}</div>'
     return f'<div class="a" style="left:70px;right:70px;bottom:{y}px;">{tt(tx,68 if reel else 66,lin=3)}{ap}{ch}{ex(p,31)}<div style="display:flex;justify-content:{"center" if p.get("centro") else "flex-start"};margin-top:34px">{logo(330)}</div></div>'
 def h_google(p):
-    return f'<div class="a" style="left:54px;right:54px;bottom:38px;display:flex;justify-content:space-between;align-items:flex-end;gap:40px"><div style="flex:1;padding-bottom:4px">{tt(p["t"],46,lin=2)}{f"""<div class="s" style="font-size:27px;margin-top:12px">{nb(p["a"])}</div>""" if p["a"] and len(p["a"])<92 else ""}{ex(p,23).replace("margin-top:14px","margin-top:10px")}</div>{logo(248)}</div>'
+    return f'<div class="a" style="left:54px;right:54px;bottom:128px;display:flex;justify-content:space-between;align-items:flex-end;gap:40px"><div style="flex:1;padding-bottom:4px">{tt(p["t"],46,lin=2)}{f"""<div class="s" style="font-size:27px;margin-top:12px">{nb(p["a"])}</div>""" if p["a"] and len(p["a"])<92 else ""}{ex(p,23).replace("margin-top:14px","margin-top:10px")}</div>{logo(248)}</div>'
 def h_festa(p,w,h,tipo):
-    b=dict(feed=52,story=360,google=30,capa=360)[tipo]; fs=dict(feed=50,story=54,google=40,capa=54)[tipo]
-    return f'<div class="a" style="left:60px;right:60px;bottom:{b}px;text-align:center">{tt(p["t"],fs,lin=2)}{f"""<div class="s" style="font-size:{int(fs*.66)}px;margin-top:14px">{nb(p["a"])}</div>""" if p["a"] else ""}<div style="display:flex;justify-content:center;margin-top:{26 if tipo!="google" else 12}px">{logo(dict(feed=350,story=390,google=230,capa=390)[tipo])}</div></div>'
+    b=dict(feed=52,story=360,google=128,capa=360)[tipo]; fs=dict(feed=50,story=54,google=40,capa=54)[tipo]
+    return f'<div class="a" style="left:60px;right:60px;bottom:{b}px;text-align:center">{tt(p["t"],fs,lin=2)}{f"""<div class="s" style="font-size:{int(fs*.66)}px;margin-top:14px">{nb(p["a"])}</div>""" if p["a"] else ""}<div style="display:flex;justify-content:center;margin-top:{26 if tipo!="google" else 12}px">{logo(dict(feed=350,story=390,google=200,capa=390)[tipo])}</div></div>'
 def miolo(p,i,n,s=None):
     """Fundo dos slides internos: a paisagem da capa continua de um slide para o outro, em faixa, e escurece onde fica o texto."""
     im=foto(p["f"]); H,W=im.shape[:2]; k=n-1; r=1080/1350; yh=linha(p); q=p.get("q",{})

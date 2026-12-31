@@ -19,7 +19,7 @@ O que faz a arte ser do padrão:
 5. **Letras:** Montserrat Bold e SemiBold, Open Sans. Letra manuscrita (Meow Script) só em data festiva, em uma palavra.
 6. **Carrossel:** a paisagem da capa continua de um slide para o outro, cada slide com uma ideia; o último traz o convite.
 7. **Story e capa de Reel:** a mesma cena refeita na vertical, com o topo e o pé livres para os botões do aplicativo.
-8. **Google (1200 × 900):** a mesma cena na horizontal, sem telefone.
+8. **Google (1200 × 900):** a mesma cena na horizontal, sem telefone. No celular, o Google corta a imagem em 16:9: palavra, título, apoio e logo ficam entre y = 128 e y = 772. O gerador já respeita essa faixa desde 31/12/2026.
 9. **Fonte** em letra pequena no pé, só para lei, norma ou dado oficial.
 
 Como fazer:

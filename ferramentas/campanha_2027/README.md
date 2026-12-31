@@ -20,7 +20,7 @@ Pedido do dono da conta em 30/12/2026: "Vamos estabelecer um novo padrão de pos
 | arte, slide-N, plano-b_arte | 1080 x 1350 | feed |
 | capa | 1080 x 1920 | Reel; o que importa fica no miolo de 1080 x 1440 |
 | story, plano-b_story | 1080 x 1920 | topo e pé livres para os botões do Instagram |
-| google | 1200 x 900 | sem telefone |
+| google | 1200 x 900 | sem telefone; palavra, título, apoio e logo entre y = 128 e y = 772, porque o celular corta em 16:9 (função `seg`, em `gerar.py`) |
 
 ## Preparar (uma vez por máquina)
 

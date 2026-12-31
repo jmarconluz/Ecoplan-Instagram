@@ -62,6 +62,8 @@ O dono da conta aprovou o nível das amostras e pediu: "Vamos estabelecer um nov
 - **Março a dezembro:** as artes dos 100 posts foram refeitas com os mesmos nomes de arquivo (slide-1.jpg, arte.jpg, capa.jpg, story.jpg, google.jpg e plano-b). A conferência semanal agenda por esses nomes, como antes.
 - **Reel de 07/02 (a fazenda vista do alto):** refeito em 31/12/2026 com fotos aéreas e a palavra dentro da cena (reel-v27.mp4, capa-v27.jpg e google-v27.jpg), por ferramentas/campanha_2027/reel.py, e trocado no Metricool com o par do Google.
 - **Notícia das 18:00 e peça nova:** também saem no padrão 2027, com ferramentas/campanha_2027/avulsa.py.
+- **Imagens do Google (31/12/2026):** as 123 foram refeitas com a palavra, o título e a logo mais para o centro, porque o celular corta a imagem em 16:9 e a logo saía pela metade. As 23 de janeiro e fevereiro foram trocadas no Metricool no mesmo dia; as de março a dezembro têm os mesmos nomes de arquivo.
+- **Texto das duas tarefas agendadas:** o dono da conta disse "Sim" à troca em 31/12/2026; as trocas estão em ferramentas/campanha_2027/TAREFAS.md.
 - Nas anotações mais antigas desta página, o que fala de alternar capa com foto e capa em arte, de ilustração própria e de fundo verde vale só como histórico.
 
 ## Fora da programação (não vão ao ar)

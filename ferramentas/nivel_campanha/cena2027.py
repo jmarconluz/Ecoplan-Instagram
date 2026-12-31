@@ -6,6 +6,7 @@ fmt=sys.argv[1]; esc=float(sys.argv[2]) if len(sys.argv)>2 else 1.0   # 1.0 = 21
 W=int(2160*esc); H=int({"feed":2700,"story":3840,"google":1620}[fmt]*esc)
 HY=int({"feed":1350,"story":1830,"google":978}[fmt]*esc)           # horizonte
 XZ=0.3765                                                 # x do centro do zero (fração)
+if fmt=="google": W,H,HY,XZ,esc=2160,1620,846,.15+.70*.3765,.70   # cena em 70%, centralizada: no celular o Google corta em 16:9 e tudo tem de caber entre y=128 e y=772 (em 900)
 def ler(p): return np.asarray(Image.open(p).convert("RGB")).astype(np.float32)/255
 def rs(a,w,h): 
     return cv2.resize(a,(w,h),interpolation=cv2.INTER_AREA if a.shape[1]>w else cv2.INTER_CUBIC)
@@ -55,10 +56,10 @@ np.save(f"tmp_base_{fmt}.npy",base.astype(np.float16)) if False else None
 # ---------------- números
 N=np.asarray(Image.open("num2027b.png").convert("RGBA")).astype(np.float32)/255
 nh,nw=N.shape[:2]; nhy=880/1200*nh
-N=rs(N,W,int(nh*W/nw)); nhy=880*W/2160
+WN=int(2160*esc); XN=(W-WN)//2; N=rs(N,WN,int(nh*WN/nw)); nhy=880*esc
 oy=int(round(HY-nhy)); 
 A=np.zeros((H,W),np.float32); NC=np.zeros((H,W,3),np.float32)
-A[oy:oy+N.shape[0]]=N[...,3]; NC[oy:oy+N.shape[0]]=N[...,:3]
+A[oy:oy+N.shape[0],XN:XN+WN]=N[...,3]; NC[oy:oy+N.shape[0],XN:XN+WN]=N[...,:3]
 nl=lin(NC)
 # plantas da lavoura na frente da base dos números (borda irregular)
 yb=HY+152*esc
@@ -121,9 +122,9 @@ im=im/(1+np.maximum(im-.72,0)*.55)
 o=srgb(im); lum=(o@np.array([.2126,.7152,.0722],np.float32))[...,None]; o=lum+(o-lum)*1.10
 o=np.clip(o,0,1); o=o+ .05*(o-.5)*(1-np.abs(2*o-1))
 # apoio suave atrás do texto
-yt_={"feed":960,"story":1225,"google":640}[fmt]*2*esc; ap=np.exp(-((yy-yt_)/(150*esc))**2-((xx-W/2)/(W*.44))**4)[...,None]; o=o*(1-.24*ap)
+yt_={"feed":1920,"story":2450,"google":1690}[fmt]*esc; ap=np.exp(-((yy-yt_)/(150*esc))**2-((xx-W/2)/(W*.44))**4)[...,None]; o=o*(1-.24*ap)
 # leve escurecida no pé, para o texto e a logo
-pe=ss(H*{"feed":.60,"story":.56,"google":.70}[fmt],H,yy)[...,None]; o=o*(1-.26*pe)
+pe=ss(H*{"feed":.60,"story":.56,"google":.62}[fmt],H,yy)[...,None]; o=o*(1-.26*pe)
 gr=rng.normal(size=(H,W,1)).astype(np.float32)*.0045; o=np.clip(o+gr,0,1)
 Image.fromarray((o*255+.5).astype(np.uint8)).save(f"cena_{fmt}.png")
 print("ok",o.shape)

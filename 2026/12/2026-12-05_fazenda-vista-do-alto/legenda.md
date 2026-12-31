@@ -47,3 +47,15 @@ TEXTO ALTERNATIVO
 - Publicação: 07/02/2027, 08:30 (Reel). Com o sim do dono da conta ("Trocar os 20", em 25/12/2026), o post agendado no Metricool ficou sem pedido de comentário. Regra dele de 10/12/2026: pedido de comentário no máximo em um post por mês (em janeiro fica o de 01/01; em fevereiro, o de 02/02).
 - Legenda no Metricool: a chamada "Comente DRONE ou fale com a Ecoplan pelo direct." virou "Fale com a Ecoplan pelo direct."; o resto da legenda agendada não mudou.
 - Vídeo: reel-v2512.mp4 no lugar do reel-v1012.mp4. Só o cartão final muda ("Fale com a Ecoplan pelo DIRECT"); mesma duração, mesmo número de quadros e mesma capa.
+
+## ARTES NO PADRÃO 2027 (30/12/2026)
+
+Pedido do dono da conta em 30/12/2026: "Vamos estabelecer um novo padrão de posts no Instagram [...] um novo padrão para 2027. Refaça as artes que tinha feito". Estas imagens substituem as anteriores no Metricool; as anteriores ficam na pasta como reserva. Fatos, fontes e legenda não mudaram. Gerador: ferramentas/campanha_2027. Foto: Pexels 34031019 (licença livre, sem crédito obrigatório).
+
+Texto alternativo:
+
+- reel-v27: Vídeo com fotos aéreas de lavouras e, em letras grandes dentro da cena, DO ALTO, PLANEJAR, ACOMPANHAR e MOSTRAR. A fazenda vista do alto conta muita coisa: planejar talhões, estradas e drenagem; acompanhar plantio, colheita e obras; mostrar o imóvel para quem vai comprar ou arrendar. Imagens ilustrativas. Fotos e vídeos aéreos com drone. Ecoplan.
+- capa-v27: Vista aérea de lavoura irrigada na beira de um rio, sob céu azul com nuvens. Na cena, em letras grandes: DO ALTO. A fazenda vista do alto conta muita coisa. Fotos e vídeos aéreos com drone. Ecoplan.
+- google-v27: Vista aérea de lavoura irrigada na beira de um rio, sob céu azul com nuvens. Na cena, em letras grandes: DO ALTO. A fazenda vista do alto conta muita coisa. Fotos e vídeos aéreos com drone. Ecoplan.
+
+Vídeo: 15 s, sem som (faixa muda), feito com fotos aéreas de banco (Pexels 34031019, 12340770, 34031012, 12340761 e 12340756, licença livre) por ferramentas/campanha_2027/reel.py, roteiro reel_do_alto.json. O cartão final avisa que as imagens são ilustrativas. O reel-v2512.mp4 fica como reserva.

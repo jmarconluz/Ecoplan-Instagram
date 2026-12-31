@@ -29,7 +29,8 @@ def base(p,tipo):
     else: o.pop("alvo",None); o.pop("yh",None); o.pop("estica",None); q=quadro(im,w,h,**o)
     if o.get("esp"): q=q[:,::-1].copy()
     d=None if p["m"]=="chao" and not p.get("obj",.10) else prof(q); lz=dict(pe_ini=pi,pe_fim=pf); lz.update(p.get("luz",{})); lz.update(p.get("luz_"+tipo,{})); x=luz(q,**lz); return q,d,x
-def cena(p,tipo):
+def cena(p,tipo,partes=False):
+    """Imagem da cena. Com partes=True devolve (foto sem letras, foto com letras, máscara das letras), para animar."""
     w,h,alvo,larg,cap,topo,*_=G[tipo]; q,d,x=base(p,tipo); K=p.get("k_"+tipo) or p["k"]; K=[K] if isinstance(K,str) else K; n=max(map(len,K))
     capm=(cap*1.55 if n==1 else cap*1.18 if n<=2 else cap) if len(K)==1 else cap*(.62 if len(K)==2 else .42)
     capm*=p.get("tam_"+tipo,p.get("tam",1)); larg*=p.get("larg_"+tipo,p.get("larg",1)); script=p.get("script")
@@ -57,9 +58,9 @@ def cena(p,tipo):
         T=poe(M,h,y); lum=float((x.mean(2)*T*(1-fr)).sum()/((T*(1-fr)).sum()+1e-6))
         cor=cor or ("verde" if lum>.80 else "branco")
         if cor!="verde": x=escurece(x,T,p.get("fundo",.50))
-        x=compoe(x,T,fr,cor,neb=p.get("neb",.14),brilho=p.get("brilho",.32),desf=p.get("desf",0))
+        x0=x; x=compoe(x,T,fr,cor,neb=p.get("neb",.14),brilho=p.get("brilho",.32),desf=p.get("desf",0))
     elif p["m"]=="dentro":
-        y=int(p.get("ky_"+tipo,p.get("ky",dict(feed=.33,story=.36,capa=.38,google=.32)[tipo]))*h-hk/2); y=max(topo,y); lim=p.get("corte")
+        y=int(p.get("ky_"+tipo,p.get("ky",dict(feed=.33,story=.36,capa=.38,google=.32).get(tipo,.36)))*h-hk/2); y=max(topo,y); lim=p.get("corte")
         dx=p.get("dx_"+tipo,p.get("dx"))
         if dx: M=np.roll(M,int(dx*w),1)
         T=poe(M,h,y)
@@ -68,13 +69,14 @@ def cena(p,tipo):
                 fr=camada(q,d,lim); a,b=ocupa(M,inf,fr,y)
                 if a>=p.get("cobre",.09) or b>.5: break
         else: fr=camada(q,d,lim)
-        x=escurece(x,T,p.get("fundo",.46)); x=compoe(x,T,fr,cor or "branco",neb=p.get("neb",.12),brilho=p.get("brilho",.35),desf=p.get("desf",0))
+        x=escurece(x,T,p.get("fundo",.46)); x0=x; x=compoe(x,T,fr,cor or "branco",neb=p.get("neb",.12),brilho=p.get("brilho",.35),desf=p.get("desf",0))
     elif p["m"]=="chao":
-        y=int(p.get("ky_"+tipo,p.get("ky",dict(feed=.32,story=.36,capa=.38,google=.31)[tipo]))*h-hk/2); y=max(topo,y); T=poe(M,h,y); fr=None
+        y=int(p.get("ky_"+tipo,p.get("ky",dict(feed=.32,story=.36,capa=.38,google=.31).get(tipo,.36)))*h-hk/2); y=max(topo,y); T=poe(M,h,y); fr=None
         if p.get("obj",.10): r=objetos(d,p.get("obj",.10)); fr=np.clip((guiado(cinza(q),np.clip(r/.04+.5,0,1).astype(np.float32),4,6e-4)-.1)/.8,0,1)
-        x=escurece(x,T,p.get("fundo",.42)); x=pinta(x,T,fr,cor or "branco",p.get("al",.93))
+        x=escurece(x,T,p.get("fundo",.42)); x0=x; x=pinta(x,T,fr,cor or "branco",p.get("al",.93))
     elif p["m"]=="deita":
         y0,y1,l0,l1=p.get("quad",(.60,.74,.62,.96)); T=deita(M,w,h,y0,y1,l0,l1); fr=ceu(q,d); x=pinta(x,T,None,cor or "branco",p.get("al",.93))
+    if partes: return x0,x,T
     g=np.random.default_rng(1).normal(0,.0028,(h,w,1)).astype(np.float32); return (np.clip(x+g,0,1)*255).astype(np.uint8)
 # ---------- páginas
 CSS=f"""@font-face{{font-family:Mont;font-weight:700;src:url(file://{MARCA}/Montserrat-Bold.ttf)}}@font-face{{font-family:Mont;font-weight:600;src:url(file://{MARCA}/Montserrat-SemiBold.ttf)}}

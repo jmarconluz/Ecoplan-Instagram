@@ -43,6 +43,10 @@ As fotos baixam sozinhas do Pexels e do Unsplash para `fotos/`. O modelo e as fo
 3. `python3 avulsa.py peca.json saida arte,google` grava `saida/arte.jpg`, `saida/google.jpg` (e `story.jpg`, se `st` tiver texto e a peça for pedida) e `saida/texto_alternativo.json`.
 4. Abrir as imagens e conferir. Palavra coberta demais: mudar `ky`, `oc` ou a foto.
 
+## Reel feito com fotos
+
+`python3 reel.py roteiro.json prova.jpg prova` desenha um quadro de cada cena; depois de olhar, `python3 reel.py roteiro.json saida.mp4` gera o vídeo (15 s levam uns 3 minutos). Cada cena é uma foto real com a palavra dentro dela, em aproximação lenta; a palavra e o título já aparecem no primeiro quadro. Sai sem som, com faixa muda. Exemplo: `reel_do_alto.json`, o Reel de 07/02. No cartão final, avisar que as imagens são ilustrativas.
+
 ## Refazer ou mudar uma arte da pauta
 
 1. Mudar a palavra, a foto ou o encaixe em `pauta.py` (os textos de março a dezembro estão em `../essencial_2027/c1.py`, `c2.py` e `c3.py`).

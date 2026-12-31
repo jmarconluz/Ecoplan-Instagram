@@ -58,9 +58,9 @@ Com o sim do dono da conta, em 30/12/2026, quatro posts de serviço de janeiro m
 
 O dono da conta aprovou o nível das amostras e pediu: "Vamos estabelecer um novo padrão de posts no Instagram. Com isso podemos estabelecer um novo padrão para 2027. Refaça as artes que tinha feito". O padrão está em marca/ESTILO.md e o gerador em ferramentas/campanha_2027.
 
-- **Janeiro e fevereiro:** artes refeitas e trocadas no Metricool em 30/12/2026 (feed, Story e Google; 68 publicações). As imagens novas têm -v27 no nome (as aprovadas primeiro, -v3012). Datas, horários, legendas, fatos e fontes não mudaram. As imagens anteriores ficam nas pastas como reserva: não voltar a elas.
+- **Janeiro e fevereiro:** artes refeitas e trocadas no Metricool em 30/12/2026 (feed, Story e Google; 70 publicações com o Reel de 07/02). As imagens novas têm -v27 no nome (as aprovadas primeiro, -v3012). Datas, horários, legendas, fatos e fontes não mudaram. As imagens anteriores ficam nas pastas como reserva: não voltar a elas.
 - **Março a dezembro:** as artes dos 100 posts foram refeitas com os mesmos nomes de arquivo (slide-1.jpg, arte.jpg, capa.jpg, story.jpg, google.jpg e plano-b). A conferência semanal agenda por esses nomes, como antes.
-- **Não foi trocado:** o Reel de 07/02 (a fazenda vista do alto) e a imagem do Google dele, porque o vídeo pronto já traz a arte anterior dentro.
+- **Reel de 07/02 (a fazenda vista do alto):** refeito em 31/12/2026 com fotos aéreas e a palavra dentro da cena (reel-v27.mp4, capa-v27.jpg e google-v27.jpg), por ferramentas/campanha_2027/reel.py, e trocado no Metricool com o par do Google.
 - **Notícia das 18:00 e peça nova:** também saem no padrão 2027, com ferramentas/campanha_2027/avulsa.py.
 - Nas anotações mais antigas desta página, o que fala de alternar capa com foto e capa em arte, de ilustração própria e de fundo verde vale só como histórico.
 

@@ -1,0 +1,7 @@
+[
+{"s": 3.3, "k": "DO ALTO", "f": "34031019", "m": "ceu", "t": "A fazenda vista do alto conta muita coisa"},
+{"s": 2.9, "k": "PLANEJAR", "f": "12340770", "m": "chao", "q": {"fx": 0.33}, "ky": 0.36, "t": "talhões, estradas e drenagem"},
+{"s": 2.9, "k": "ACOMPANHAR", "f": "34031012", "m": "chao", "q": {"fx": 0.27, "fy": 1.0, "z": 1.6}, "ky": 0.345, "obj": null, "t": "plantio, colheita e obras"},
+{"s": 2.9, "k": "MOSTRAR", "f": "12340761", "m": "ceu", "q": {"fx": 0.62}, "t": "o imóvel para quem vai comprar ou arrendar"},
+{"s": 3.0, "fecho": 1, "f": "12340756", "q": {"fx": 0.6}, "t": "Fotos e vídeos aéreos com drone", "a": "Fale com a Ecoplan pelo direct.", "nota": "Imagens ilustrativas."}
+]

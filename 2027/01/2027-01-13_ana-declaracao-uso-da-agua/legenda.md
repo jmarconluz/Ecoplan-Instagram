@@ -79,3 +79,12 @@ Pedido do dono da conta em 30/12/2026 para elevar o nível das artes. Situação
 - Feed: arte-v3012.jpg. A legenda não muda.
 - Texto alternativo: Pivô central em uma lavoura ao pôr do sol, com o número 31 atrás da estrutura. 31 de janeiro: último dia para declarar a água usada em 2026. Para quem capta em rio federal, como o São Francisco, nos casos previstos pela ANA. Fonte: ANA, Resolução nº 188/2024. Ecoplan.
 - Se for aprovada, falta fazer o Story e a imagem do Google no mesmo estilo. Conferir o prazo na véspera, como já estava previsto.
+
+## ARTES NO PADRÃO 2027 (30/12/2026)
+
+Pedido do dono da conta em 30/12/2026: "Vamos estabelecer um novo padrão de posts no Instagram [...] um novo padrão para 2027. Refaça as artes que tinha feito". Estas imagens substituem as anteriores no Metricool; as anteriores ficam na pasta como reserva. Fatos, fontes e legenda não mudaram. Gerador: ferramentas/campanha_2027. Foto: ver ferramentas/nivel_campanha/fotos.json (licença livre, sem crédito obrigatório).
+
+Texto alternativo:
+
+- story-v27: Pivô central ao pôr do sol. Na cena, em letras grandes: 31 de janeiro: último dia para declarar à ANA a água usada em 2026. Ecoplan.
+- google-v27: Pivô central ao pôr do sol. Na cena, em letras grandes: 31 de janeiro: último dia para declarar a água usada em 2026. Para quem capta em rio federal, como o São Francisco. Ecoplan.

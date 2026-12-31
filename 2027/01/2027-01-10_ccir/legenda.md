@@ -65,3 +65,17 @@ FONTES (conferidas em 25/11/2026)
 - Publicação: 11/01/2027, 10:00. Com o sim do dono da conta ("Trocar os 20", em 25/12/2026), o post agendado no Metricool ficou sem pedido de comentário. Regra dele de 10/12/2026: pedido de comentário no máximo em um post por mês (em janeiro fica o de 01/01; em fevereiro, o de 02/02).
 - Legenda no Metricool: a chamada "Comente CCIR ou fale com a Ecoplan pelo direct." virou "Fale com a Ecoplan pelo direct."; o resto da legenda agendada não mudou.
 - Arte: slide-5-v2512.jpg no lugar do slide-5-v1012.jpg, com o fecho "Fale com a Ecoplan pelo DIRECT". As outras quatro imagens não mudaram.
+
+## ARTES NO PADRÃO 2027 (30/12/2026)
+
+Pedido do dono da conta em 30/12/2026: "Vamos estabelecer um novo padrão de posts no Instagram [...] um novo padrão para 2027. Refaça as artes que tinha feito". Estas imagens substituem as anteriores no Metricool; as anteriores ficam na pasta como reserva. Fatos, fontes e legenda não mudaram. Gerador: ferramentas/campanha_2027. Foto: Pexels 4783406 (licença livre, sem crédito obrigatório).
+
+Texto alternativo:
+
+- slide-1-v27: Pasto aberto no fim da tarde, com horizonte limpo. Na cena, em letras grandes: CCIR. Vender, arrendar ou dividir a fazenda? O CCIR vem antes. É a identidade do imóvel no Incra. Ecoplan.
+- slide-2-v27: O que é o CCIR. Comprova o cadastro da fazenda no Incra; É emitido a cada exercício; Só vale com a taxa quitada.
+- slide-3-v27: Sem CCIR, o negócio não sai. Venda e promessa de venda; Arrendamento e hipoteca; Desmembramento e partilha. Fonte: Lei nº 4.947/1966, art. 22, §§ 1º e 2º.
+- slide-4-v27: O que conferir no seu. Exercício: em janeiro, vale o de 2026; Taxa quitada; Dados que vão para a escritura.
+- slide-5-v27: A gente atualiza o cadastro e emite o CCIR. Fale com a Ecoplan pelo direct ou pelo link do perfil.
+- story-v27: Pasto aberto no fim da tarde, com horizonte limpo. Na cena, em letras grandes: CCIR. Vai vender, arrendar ou dividir a fazenda? O CCIR vem antes. Ecoplan.
+- google-v27: Pasto aberto no fim da tarde, com horizonte limpo. Na cena, em letras grandes: CCIR. Vender, arrendar ou dividir a fazenda? O CCIR vem antes. É a identidade do imóvel no Incra. Ecoplan.

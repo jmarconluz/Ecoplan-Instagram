@@ -64,3 +64,17 @@ FONTES (conferidas em 25/11/2026)
 - Publicação: 23/01/2027, 10:00. Com o sim do dono da conta ("Trocar os 20", em 25/12/2026), o post agendado no Metricool ficou sem pedido de comentário. Regra dele de 10/12/2026: pedido de comentário no máximo em um post por mês (em janeiro fica o de 01/01; em fevereiro, o de 02/02).
 - Legenda no Metricool: a chamada "Comente DIVISA ou fale com a Ecoplan pelo direct." virou "Fale com a Ecoplan pelo direct."; o resto da legenda agendada não mudou.
 - Arte: slide-5-v2512.jpg no lugar do slide-5-v1012.jpg (que dizia "Comente TOPOGRAFIA"), com o fecho "Fale com a Ecoplan pelo DIRECT". As outras quatro imagens não mudaram.
+
+## ARTES NO PADRÃO 2027 (30/12/2026)
+
+Pedido do dono da conta em 30/12/2026: "Vamos estabelecer um novo padrão de posts no Instagram [...] um novo padrão para 2027. Refaça as artes que tinha feito". Estas imagens substituem as anteriores no Metricool; as anteriores ficam na pasta como reserva. Fatos, fontes e legenda não mudaram. Gerador: ferramentas/campanha_2027. Foto: Pexels 105221 (licença livre, sem crédito obrigatório).
+
+Texto alternativo:
+
+- slide-1-v27: Árvore ao lado da cerca, com o pasto verde até o horizonte. Na cena, em letras grandes: DIVISA. A cerca nova está mesmo no lugar certo? Três coisas tiram a cerca da divisa. Ecoplan.
+- slide-2-v27: Por que a cerca sai do lugar. Marco antigo ou perdido; Linha traçada a olho; Descrição antiga na matrícula.
+- slide-3-v27: Como a topografia acha a linha. 1, mede cada vértice com GNSS; 2, confere com a matrícula; 3, implanta os marcos no terreno.
+- slide-4-v27: O que fica no fim do serviço. Planta e memorial descritivo; Marcos para construir a cerca; Arquivos digitais para o GPS.
+- slide-5-v27: A gente marca a divisa antes da cerca. Fale com a Ecoplan pelo direct ou pelo link do perfil.
+- story-v27: Árvore ao lado da cerca, com o pasto verde até o horizonte. Na cena, em letras grandes: DIVISA. A cerca nova está mesmo na divisa? Ecoplan.
+- google-v27: Árvore ao lado da cerca, com o pasto verde até o horizonte. Na cena, em letras grandes: DIVISA. A cerca nova está mesmo no lugar certo? Três coisas tiram a cerca da divisa. Ecoplan.

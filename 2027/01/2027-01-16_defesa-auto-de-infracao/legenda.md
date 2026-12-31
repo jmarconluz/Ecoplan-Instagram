@@ -71,3 +71,17 @@ FONTES (conferidas em 25/11/2026)
 - Publicação: 17/01/2027, 10:00. Com o sim do dono da conta ("Trocar os 20", em 25/12/2026), o post agendado no Metricool ficou sem pedido de comentário. Regra dele de 10/12/2026: pedido de comentário no máximo em um post por mês (em janeiro fica o de 01/01; em fevereiro, o de 02/02).
 - Legenda no Metricool: a chamada "Comente DEFESA ou fale com a Ecoplan pelo direct." virou "Fale com a Ecoplan pelo direct."; o resto da legenda agendada não mudou.
 - Arte: slide-5-v2512.jpg no lugar do slide-5-v1012.jpg, com o fecho "Fale com a Ecoplan pelo DIRECT". As outras quatro imagens não mudaram.
+
+## ARTES NO PADRÃO 2027 (30/12/2026)
+
+Pedido do dono da conta em 30/12/2026: "Vamos estabelecer um novo padrão de posts no Instagram [...] um novo padrão para 2027. Refaça as artes que tinha feito". Estas imagens substituem as anteriores no Metricool; as anteriores ficam na pasta como reserva. Fatos, fontes e legenda não mudaram. Gerador: ferramentas/campanha_2027. Foto: Pexels 4783407 (licença livre, sem crédito obrigatório).
+
+Texto alternativo:
+
+- slide-1-v27: Estrada de terra com árvores e cerca, sob céu azul-esverdeado. Na cena, em letras grandes: DEFESA. Recebeu um auto de infração? O prazo já está contando. O que fazer no mesmo dia. Ecoplan.
+- slide-2-v27: No mesmo dia. 1, anote a data do recebimento; 2, guarde tudo o que foi entregue; 3, leia a infração, a área e o valor.
+- slide-3-v27: 20 dias é o prazo da defesa no processo do Ibama. No Inema e nos municípios, confira na notificação. Fonte: Lei nº 9.605/1998, art. 71, I.
+- slide-4-v27: Uma boa defesa se apoia em provas. Licenças, outorgas, CAR e autorizações; Imagens de satélite de várias datas; Laudo técnico com ART.
+- slide-5-v27: A gente prepara a defesa dentro do prazo. Fale com a Ecoplan pelo direct ou pelo link do perfil.
+- story-v27: Estrada de terra com árvores e cerca, sob céu azul-esverdeado. Na cena, em letras grandes: DEFESA. Recebeu um auto de infração? O prazo da defesa já está contando. Ecoplan.
+- google-v27: Estrada de terra com árvores e cerca, sob céu azul-esverdeado. Na cena, em letras grandes: DEFESA. Recebeu um auto de infração? O prazo já está contando. O que fazer no mesmo dia. Ecoplan.

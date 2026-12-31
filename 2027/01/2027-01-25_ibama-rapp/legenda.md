@@ -40,3 +40,12 @@ Pedido do dono da conta em 30/12/2026 para elevar o nível das artes. Situação
 - Feed: arte-v3012.jpg. A legenda não muda.
 - Texto alternativo: Silos de grãos com luz de fim de tarde, atrás de uma lavoura de soja, com o número 1º atrás dos silos. 1º de fevereiro: abre o relatório anual do Ibama. O RAPP informa as atividades de 2026. O prazo vai até 31 de março. Fonte: Ibama; Lei nº 6.938/1981, art. 17-C. Ecoplan.
 - Se for aprovada, falta fazer o Story e a imagem do Google no mesmo estilo. Conferir o prazo na véspera, como já estava previsto.
+
+## ARTES NO PADRÃO 2027 (30/12/2026)
+
+Pedido do dono da conta em 30/12/2026: "Vamos estabelecer um novo padrão de posts no Instagram [...] um novo padrão para 2027. Refaça as artes que tinha feito". Estas imagens substituem as anteriores no Metricool; as anteriores ficam na pasta como reserva. Fatos, fontes e legenda não mudaram. Gerador: ferramentas/campanha_2027. Foto: ver ferramentas/nivel_campanha/fotos.json (licença livre, sem crédito obrigatório).
+
+Texto alternativo:
+
+- story-v27: Silos no fim da tarde, com folhas de soja na frente. Na cena, em letras grandes: 1º de fevereiro: abre o RAPP, o relatório anual do Ibama. Ecoplan.
+- google-v27: Silos no fim da tarde, com folhas de soja na frente. Na cena, em letras grandes: 1º de fevereiro: abre o relatório anual do Ibama. O RAPP informa as atividades de 2026. O prazo vai até 31 de março. Ecoplan.

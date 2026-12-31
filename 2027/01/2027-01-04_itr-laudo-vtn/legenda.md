@@ -67,3 +67,17 @@ FONTES (conferidas em 25/11/2026)
 - Legenda no Metricool: "Comente ITR ou fale com a Ecoplan:" virou "Fale com a Ecoplan:", com os mesmos telefones (fixo primeiro); o resto não mudou.
 - Arte: slide-5-v2512.jpg no lugar do slide-5-v0212.jpg, com "Fale com a Ecoplan" e os dois telefones. As outras quatro imagens não mudaram.
 - Texto alternativo da imagem 5: o fim passou a ser "Fale com a Ecoplan: telefone (77) 3611-2464; WhatsApp (77) 99971-4185."
+
+## ARTES NO PADRÃO 2027 (30/12/2026)
+
+Pedido do dono da conta em 30/12/2026: "Vamos estabelecer um novo padrão de posts no Instagram [...] um novo padrão para 2027. Refaça as artes que tinha feito". Estas imagens substituem as anteriores no Metricool; as anteriores ficam na pasta como reserva. Fatos, fontes e legenda não mudaram. Gerador: ferramentas/campanha_2027. Foto: Pexels 13912529 (licença livre, sem crédito obrigatório).
+
+Texto alternativo:
+
+- slide-1-v27: Lavoura madura até o horizonte, sob céu azul com nuvens finas. Na cena, em letras grandes: ITR. A Receita questionou o valor da terra da sua fazenda? O laudo sustenta o valor declarado. Ecoplan.
+- slide-2-v27: O que a Receita compara. O valor da terra que você declarou; Os preços de terras do sistema dela; As áreas informadas na declaração. Fonte: Lei nº 9.393/1996, arts. 8º, 10 e 14.
+- slide-3-v27: O laudo sustenta o valor. Segue a norma ABNT NBR 14.653-3; Só a terra nua entra no valor; Leva responsável técnico e ART.
+- slide-4-v27: 1º/01 é a data que vale: o ITR de 2027 usa o preço da terra em 1º de janeiro. Fonte: Lei nº 9.393/1996, arts. 1º e 8º.
+- slide-5-v27: A gente prepara o laudo do valor da terra. Fale com a Ecoplan pelo direct ou pelo link do perfil.
+- story-v27: Lavoura madura até o horizonte, sob céu azul com nuvens finas. Na cena, em letras grandes: ITR. A Receita questionou o valor da terra no ITR? O laudo sustenta o valor declarado. Ecoplan.
+- google-v27: Lavoura madura até o horizonte, sob céu azul com nuvens finas. Na cena, em letras grandes: ITR. A Receita questionou o valor da terra da sua fazenda? O laudo sustenta o valor declarado. Ecoplan.

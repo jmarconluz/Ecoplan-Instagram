@@ -70,3 +70,12 @@ Pedido do dono da conta em 30/12/2026 para elevar o nível das artes. Situação
 - Feed: arte-v3012.jpg. A legenda não muda.
 - Texto alternativo: Capulho de algodão aberto, em primeiro plano, contra o céu azul, com o número 10 atrás dele. Algodão no Oeste: semeadura até 10 de fevereiro. Calendário da Adab para a safra 2026/27, no controle do bicudo. Fonte: Adab, Portaria nº 77/2025; Abapa. Ecoplan.
 - Se for aprovada, falta fazer o Story e a imagem do Google no mesmo estilo. Conferir a portaria na véspera, como já estava previsto.
+
+## ARTES NO PADRÃO 2027 (30/12/2026)
+
+Pedido do dono da conta em 30/12/2026: "Vamos estabelecer um novo padrão de posts no Instagram [...] um novo padrão para 2027. Refaça as artes que tinha feito". Estas imagens substituem as anteriores no Metricool; as anteriores ficam na pasta como reserva. Fatos, fontes e legenda não mudaram. Gerador: ferramentas/campanha_2027. Foto: ver ferramentas/nivel_campanha/fotos.json (licença livre, sem crédito obrigatório).
+
+Texto alternativo:
+
+- story-v27: Capulho de algodão contra o céu azul. Na cena, em letras grandes: 10 de fevereiro: fim da semeadura do algodão no Oeste. Ecoplan.
+- google-v27: Capulho de algodão contra o céu azul. Na cena, em letras grandes: 10 de fevereiro: fim da semeadura do algodão no Oeste. Calendário da Adab para a safra 2026/27, no controle do bicudo. Ecoplan.

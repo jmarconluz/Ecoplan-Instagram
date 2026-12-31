@@ -48,3 +48,13 @@ FONTES (conferidas em 25/11/2026)
 - Publicação: 31/01/2027, 08:30. Com o sim do dono da conta ("Trocar os 20", em 25/12/2026), o post agendado no Metricool ficou sem pedido de comentário. Regra dele de 10/12/2026: pedido de comentário no máximo em um post por mês (em janeiro fica o de 01/01; em fevereiro, o de 02/02).
 - Legenda no Metricool: saiu a linha "Qual cuidado ambiental faz mais diferença na sua fazenda? Conte nos comentários."; a legenda termina em "...no campo."
 - Arte: não mudou.
+
+## ARTES NO PADRÃO 2027 (30/12/2026)
+
+Pedido do dono da conta em 30/12/2026: "Vamos estabelecer um novo padrão de posts no Instagram [...] um novo padrão para 2027. Refaça as artes que tinha feito". Estas imagens substituem as anteriores no Metricool; as anteriores ficam na pasta como reserva. Fatos, fontes e legenda não mudaram. Gerador: ferramentas/campanha_2027. Foto: Pexels 26821809 (licença livre, sem crédito obrigatório).
+
+Texto alternativo:
+
+- arte-v27: Campo florido com a mata ao fundo, sob céu azul. Na cena, em letras grandes: PRODUZIR E CONSERVAR andam juntos no campo. 31 de janeiro, Dia do Engenheiro Ambiental. Ecoplan.
+- story-v27: Campo florido com a mata ao fundo, sob céu azul. Na cena, em letras grandes: PRODUZIR E CONSERVAR. 31 de janeiro, Dia do Engenheiro Ambiental. Nosso reconhecimento a quem cuida da água, do solo e da vegetação. Ecoplan.
+- google-v27: Campo florido com a mata ao fundo, sob céu azul. Na cena, em letras grandes: PRODUZIR E CONSERVAR andam juntos no campo. 31 de janeiro, Dia do Engenheiro Ambiental. Ecoplan.

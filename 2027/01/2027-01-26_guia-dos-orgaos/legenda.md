@@ -53,3 +53,21 @@ CONFERÊNCIA DAS FONTES (10/12/2026)
 - Só pelo título: Lei estadual nº 10.431/2006 e Lei estadual nº 11.612/2009. Conferir os artigos antes de publicar, se for citar algum.
 - Fora da peça de propósito: certidão municipal de uso do solo (regra mudou com a Lei nº 15.190/2025; não conferida).
 - Conferir na véspera: se o prazo do RAPP de 2027 segue em 31/03 (em 2026 houve prorrogação).
+
+## ARTES NO PADRÃO 2027 (30/12/2026)
+
+Pedido do dono da conta em 30/12/2026: "Vamos estabelecer um novo padrão de posts no Instagram [...] um novo padrão para 2027. Refaça as artes que tinha feito". Estas imagens substituem as anteriores no Metricool; as anteriores ficam na pasta como reserva. Fatos, fontes e legenda não mudaram. Gerador: ferramentas/campanha_2027. Foto: Pexels 19923057 (licença livre, sem crédito obrigatório).
+
+Texto alternativo:
+
+- slide-1-v27: Caminho de terra no meio do campo dourado, sob céu azul com nuvens. Na cena, em letras grandes: QUAL ÓRGÃO? Quem resolve o quê na sua fazenda. Guia rápido para salvar. Ecoplan.
+- slide-2-v27: Incra. Cadastro e divisas do imóvel. CCIR; Cadastro no SNCR; Certificação no SIGEF. Fonte: Lei nº 4.947/1966, art. 22; Lei nº 10.267/2001.
+- slide-3-v27: Receita. Imposto e cadastro fiscal. ITR, declarado todo ano; Cafir, o cadastro na Receita; Quitação dos 5 últimos exercícios. Fonte: Lei nº 9.393/1996, arts. 20 e 21; IN RFB nº 2.203/2024.
+- slide-4-v27: Cartório. A propriedade no papel. Matrícula; Desmembramento e unificação; Retificação de área. Fonte: Lei nº 6.015/1973, arts. 176, 213 e 234.
+- slide-5-v27: Inema. Meio ambiente e água na Bahia. Licença ambiental; Outorga de rios estaduais e poços; CAR e supressão de vegetação. Fonte: Lei estadual nº 10.431/2006; Lei estadual nº 11.612/2009.
+- slide-6-v27: Ibama. Cadastros e fiscalização federal. CTF, o cadastro da atividade; RAPP, o relatório anual; Autos de infração e embargos. Fonte: Lei nº 6.938/1981, arts. 17 e 17-C, § 1º.
+- slide-7-v27: ANA. Água dos rios da União. Outorga federal; Rios que banham mais de um estado; Rio Grande e Rio Corrente: Inema. Fonte: Constituição Federal, art. 20, III; Lei nº 9.984/2000, art. 4º, IV.
+- slide-8-v27: Prefeitura. Impacto ambiental local. Licença municipal; A lista vem do Conselho Estadual; Confirme o órgão certo antes. Fonte: Lei Complementar nº 140/2011, art. 9º, XIV, a.
+- slide-9-v27: Não sabe por qual porta começar? A gente mostra. Fale com a Ecoplan pelo direct ou pelo link do perfil.
+- story-v27: Caminho de terra no meio do campo dourado, sob céu azul com nuvens. Na cena, em letras grandes: QUAL ÓRGÃO? Incra, Receita, cartório, Inema, Ibama, ANA ou prefeitura: quem resolve o quê? Ecoplan.
+- google-v27: Caminho de terra no meio do campo dourado, sob céu azul com nuvens. Na cena, em letras grandes: QUAL ÓRGÃO? Quem resolve o quê na sua fazenda. Guia rápido para salvar. Ecoplan.

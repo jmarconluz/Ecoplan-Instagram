@@ -6,7 +6,7 @@ Referência para a programação automática e para qualquer conversa que faça 
 
 O Essencial (Modelo 1, de 21/12/2026) continua sendo o padrão dos laudos, documentos, apresentações e site, e dele vêm as letras e as cores desta página. No Instagram, o desenho dos posts passa a ser o de 2027.
 
-Situação em 31/12/2026: o texto das duas tarefas agendadas do Instagram (a diária das 07:12, que faz a notícia das 18:00, e a semanal de quinta, 22h05) foi escrito antes desta decisão e ainda descreve o desenho antigo (Poppins, fundo #0D3E2B ou #0C3D2A, verde-limão #B7DE47 ou #B7DE4F, curvas de nível, cartão ao lado, faixa atrás do título, ilustração por código, alternância de foto e arte). A troca desse texto depende do ok do dono da conta.
+Situação em 31/12/2026: o dono da conta disse "Sim" à troca do texto das duas tarefas agendadas do Instagram (a diária das 07:12, que faz a notícia das 18:00, e a semanal de quinta, 22h05), que foi escrito antes desta decisão e ainda descreve o desenho antigo (Poppins, fundo #0D3E2B ou #0C3D2A, verde-limão #B7DE47 ou #B7DE4F, curvas de nível, cartão ao lado, faixa atrás do título, ilustração por código, alternância de foto e arte). O texto de cada tarefa só pode ser mudado na conversa dela ou pelo dono da conta, na página da tarefa. As trocas estão prontas em `ferramentas/campanha_2027/TAREFAS.md`.
 
 ## Padrão 2027: nível de campanha
 

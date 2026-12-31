@@ -27,7 +27,7 @@ As pastas abaixo estão neste ramo (`publicacoes`). Os links "raw" do GitHub sã
 | 25/12 (sex) | Imagem + Story | Data especial: Feliz Natal | 2026/12/2026-12-25_feliz-natal |
 | 27/12 (dom) | Carrossel (4) + Story | Agenda da virada: novo SEIA e crédito rural em 04/01, soja até 15/01 (prazo prorrogado; conferido e trocado em 26/12) | 2026/12/2026-12-26_agenda-da-virada |
 | 30/12 (qua) | Reel + Story | Regularização completa do imóvel e boas festas | 2026/12/2026-12-29_institucional |
-| 01/01 (sex) | Imagem + Story | Data especial: Feliz 2027, plantar é acreditar no amanhã | 2027/01/2027-01-01_plantar-e-acreditar |
+| 01/01 (sex) | Imagem + Story | Data especial: Feliz 2027, fé, paz, saúde, união e fartura (arte e mensagem refeitas em 31/12) | 2027/01/2027-01-01_plantar-e-acreditar |
 | 04/01 (seg) | Carrossel (5) + Story | Acontece no campo: a Receita questionou o valor da terra no ITR (veio de 05/01) | 2027/01/2027-01-04_itr-laudo-vtn |
 | 06/01 (qua) | Carrossel (3) + Story | Lei antidesmatamento da União Europeia em aplicação (veio de 02/01; conferir em 05/01) | 2027/01/2027-01-07_lei-antidesmatamento-ue |
 | 08/01 (sex) | Imagem + Story | ANA: declaração de uso da água até 31/01 (conferir em 07/01) | 2027/01/2027-01-13_ana-declaracao-uso-da-agua |

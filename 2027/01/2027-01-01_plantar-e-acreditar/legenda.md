@@ -18,6 +18,7 @@ O que você vai plantar em 2027? Conte nos comentários.
 
 STORY (12:00, sem texto de legenda)
 Imagem: story-v3112b.jpg
+Versão em vídeo, 9 segundos, sem som: story-v3112c.mp4 (só entra no lugar da imagem se o dono da conta disser sim)
 
 GOOGLE (PERFIL DA EMPRESA)
 No Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 08:30: providers gmb, gmbData {"type":"publication"}, imagem google-v3112b.jpg (1200x900) e o texto abaixo (sem telefone, que o Google recusa no texto do post, e sem convite para comentar):
@@ -40,3 +41,4 @@ HISTÓRICO
 - 31/12/2026, 09:14: o dono da conta reprovou a de 30/12: "Não gostei da mensagem. Do ano passado era uma arte mais bem trabalhada e a mensagem excelente". A do ano passado falava com "você e sua família", trazia valores em letra grande e a ideia de semear e colher.
 - 31/12/2026: arte-v3112.jpg, story-v3112.jpg e google-v3112.jpg, com produtor de costas, 2027 no horizonte, cinco valores e desejo à família. 
 - 31/12/2026, 10:23: ele pediu para melhorar mais ("vc ainda pode melhorar essa arte de ano novo"). Versão final: arte-v3112b.jpg, story-v3112b.jpg e google-v3112b.jpg, com soja em linhas até o sol, luz dourada, produtor de camisa branca e chapéu de palha e "Feliz" acima do 2027, que ficou inteiro. Gerador: ferramentas/nivel_campanha/ano_novo_2027.
+- 31/12/2026, 11:20: ele pediu para ver o que as grandes contas do agro postaram no dia, para melhorar as artes. Como quase todas usam vídeo curto, a arte do Story ganhou versão em movimento: story-v3112c.mp4. Gerador: ferramentas/nivel_campanha/ano_novo_2027/video.

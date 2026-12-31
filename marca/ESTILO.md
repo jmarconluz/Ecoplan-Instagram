@@ -32,6 +32,26 @@ Como fazer:
 
 Antes de publicar, abra cada peça e confira: a palavra se lê de longe e nada muda o sentido dela (um E coberto no pé vira F); o assunto da foto não está cortado; não há marca, placa ou rosto; o título não encosta na palavra; ortografia, datas e números iguais aos da fonte.
 
+## Grandes contas do agro: o que trazer para cá (pesquisa de 31/12/2026)
+
+Pedido do dono da conta em 31/12/2026: "Procure ver as artes de outras grandes contas do agro negócio do mundo e do Brasil para ver o que elas postaram hoje. Assim podemos aprimorar a arte do nosso Instagram também". O Instagram só abre com login; as peças foram vistas no YouTube das mesmas marcas, pela capa e pelo texto (os vídeos não tocaram no navegador usado).
+
+- [John Deere Índia](https://www.youtube.com/watch?v=IBpret1vIeA): 2027 gigante no pôr do sol, com fotos de família dentro dos números.
+- [Mahindra](https://www.youtube.com/shorts/K7NmTe1f6yE): pessoa com o uniforme da marca, desejando feliz ano.
+- [Crumpler, EUA](https://www.youtube.com/shorts/6aZMd4T1hEc): 2027 montado no campo com os próprios tubos.
+- [Lovol, China](https://www.youtube.com/shorts/z1KniAOuS1E): pneu do trator na neve e uma frase curta.
+- [Coopercam](https://www.youtube.com/watch?v=6ywm4USmXHg): produtor sorrindo no cafezal.
+- [Fazendas CB4](https://www.youtube.com/shorts/C0YlhT_HJsE): gado de verdade e uma frase de efeito curta; a mais vista das brasileiras achadas (2,9 mil).
+
+O que vale para a Ecoplan:
+
+1. **Movimento.** Todas as peças acima são vídeo curto. Em data especial, além da imagem do feed, faça a mesma arte em movimento, de 8 a 10 segundos, para o Story: título e logo no primeiro segundo, sem som. Modelo em `ferramentas/nivel_campanha/ano_novo_2027/video/`. Situação: a do Ano Novo está pronta e aguarda o sim do dono da conta; até ele responder, o Story das datas continua em imagem.
+2. **Gente do campo na cena,** também nos posts de serviço, quando o assunto permitir: de costas, de lado, mãos ou silhueta, sem rosto identificável em foto de banco. Rosto, só o do dono da conta ou da equipe, em foto ou vídeo que ele mandar.
+3. **O próprio serviço vira a cena:** palavra ou número feito de marcos, estacas, linhas de plantio ou trilha no talhão, sobre foto real.
+4. **Frase curta,** uma ideia por peça.
+
+Serve de referência de nível, não de modelo para copiar: não repetir arte, cena, frase nem personagem dessas contas.
+
 ## Formatos
 
 - Feed: 1080 × 1350 px, em JPEG. Pode ser imagem única ou carrossel de até 5 slides, com capa, 3 slides de conteúdo e fechamento com a chamada.

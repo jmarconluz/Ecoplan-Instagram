@@ -64,6 +64,7 @@ O dono da conta aprovou o nível das amostras e pediu: "Vamos estabelecer um nov
 - **Notícia das 18:00 e peça nova:** também saem no padrão 2027, com ferramentas/campanha_2027/avulsa.py.
 - **Imagens do Google (31/12/2026):** as 123 foram refeitas com a palavra, o título e a logo mais para o centro, porque o celular corta a imagem em 16:9 e a logo saía pela metade. As 23 de janeiro e fevereiro foram trocadas no Metricool no mesmo dia; as de março a dezembro têm os mesmos nomes de arquivo.
 - **Datas especiais (31/12/2026):** Ano Novo (01/01) e Dia do Engenheiro Ambiental (31/01) trocados no Metricool, no feed, no Story e no Google, com arte e mensagem novas; Barreiras (26/05), Agricultor (28/07), Agrônomo (12/10) e Natal (24/12) refeitos na pasta, com os mesmos nomes de arquivo.
+- **Ano Novo em vídeo (31/12/2026):** a arte do Story de 01/01 também está pronta em movimento, com 9 segundos e sem som (2027/01/2027-01-01_plantar-e-acreditar/story-v3112c.mp4). Ela não está agendada: só entra no lugar da imagem do Story das 12:00 se o dono da conta disser sim. O feed das 08:30 continua com a imagem.
 - **Texto das duas tarefas agendadas:** o dono da conta disse "Sim" à troca em 31/12/2026; as trocas estão em ferramentas/campanha_2027/TAREFAS.md.
 - Nas anotações mais antigas desta página, o que fala de alternar capa com foto e capa em arte, de ilustração própria e de fundo verde vale só como histórico.
 

@@ -213,4 +213,8 @@ def roda(lista,so=()):
 if __name__=="__main__":
     sel=[a for a in sys.argv[1:]]; so=[s for s in os.environ.get("SO","").split(",") if s]; pt=os.environ.get("PARTE"); lista=[p for p in POSTS if not sel or any(p["data"][5:].startswith(s) for s in sel)]
     if pt: a,b=map(int,pt.split("/")); lista=lista[a::b]
+    A_MAO={"2027-01-31","2027-05-26","2027-07-28","2027-10-12","2027-12-24"}   # datas especiais refeitas em ferramentas/nivel_campanha/datas_2027 (31/12/2026): não sobrescrever
+    if not os.environ.get("FORCAR"):
+        fora=[p["data"] for p in lista if p["data"] in A_MAO]; lista=[p for p in lista if p["data"] not in A_MAO]
+        if fora: print("Não refeitas aqui (ver ferramentas/nivel_campanha/datas_2027):",", ".join(fora))
     roda(lista,so)

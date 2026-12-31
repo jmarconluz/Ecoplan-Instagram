@@ -63,6 +63,7 @@ O dono da conta aprovou o nível das amostras e pediu: "Vamos estabelecer um nov
 - **Reel de 07/02 (a fazenda vista do alto):** refeito em 31/12/2026 com fotos aéreas e a palavra dentro da cena (reel-v27.mp4, capa-v27.jpg e google-v27.jpg), por ferramentas/campanha_2027/reel.py, e trocado no Metricool com o par do Google.
 - **Notícia das 18:00 e peça nova:** também saem no padrão 2027, com ferramentas/campanha_2027/avulsa.py.
 - **Imagens do Google (31/12/2026):** as 123 foram refeitas com a palavra, o título e a logo mais para o centro, porque o celular corta a imagem em 16:9 e a logo saía pela metade. As 23 de janeiro e fevereiro foram trocadas no Metricool no mesmo dia; as de março a dezembro têm os mesmos nomes de arquivo.
+- **Datas especiais (31/12/2026):** Ano Novo (01/01) e Dia do Engenheiro Ambiental (31/01) trocados no Metricool, no feed, no Story e no Google, com arte e mensagem novas; Barreiras (26/05), Agricultor (28/07), Agrônomo (12/10) e Natal (24/12) refeitos na pasta, com os mesmos nomes de arquivo.
 - **Texto das duas tarefas agendadas:** o dono da conta disse "Sim" à troca em 31/12/2026; as trocas estão em ferramentas/campanha_2027/TAREFAS.md.
 - Nas anotações mais antigas desta página, o que fala de alternar capa com foto e capa em arte, de ilustração própria e de fundo verde vale só como histórico.
 
@@ -215,7 +216,9 @@ Regras desta parte do ano:
 - Todas as capas são foto com a palavra na cena (padrão 2027). A conferência semanal não troca capa: se faltar alguma peça, gera de novo com ferramentas/campanha_2027/gerar.py.
 - Pedido de comentário, um por mês: 22/03, 14/04, 26/05, 10/06, 28/07, 27/08, 10/09, 08/10, 04/11 e 28/12. Telefone na arte ou na legenda: 22/03, 12/04, 24/05, 07/06, 13/07, 24/08, 27/09, 18/10, 10/11, 01/12 e 16/12.
 - Os posts "Mais de ..." usam os números do site da Ecoplan (até novembro de 2026). Atualizar com o escritório antes de agendar.
-- 12/10, Dia do Engenheiro Agrônomo: a foto é de lavoura. Se o dono da conta mandar uma foto dele em campo, ela entra no lugar.
+- Datas especiais de 2027 (31/01, 26/05, 28/07, 12/10 e 24/12): artes e mensagens refeitas em 31/12/2026, com o "Sim" do dono da conta, no nível da arte de Ano Novo dele. Gerador: ferramentas/nivel_campanha/datas_2027. Não refazer com ferramentas/campanha_2027/gerar.py, que ainda tem a versão anterior delas.
+- 12/10, Dia do Engenheiro Agrônomo: o homem da arte é de foto de banco, de costas. Se o dono da conta mandar uma foto dele em campo, ela entra no lugar.
+- 26/05, aniversário de Barreiras: a arte não mostra a cidade, porque não há foto livre com licença conferida. Se o dono da conta mandar uma foto boa de Barreiras, ela entra no lugar do campo.
 
 ### Março
 
@@ -258,7 +261,7 @@ Regras desta parte do ano:
 | 17/05 (seg) | Imagem + Story + Google | CAR e CEFIR: Vendeu parte da fazenda? O CAR também muda | 2027/05/2027-05-17_car-depois-da-venda | Pronta |
 | 20/05 (qui) | Reel + Story + Google | Consultoria imobiliária: Vai vender a fazenda? Monte esta pasta antes do anúncio | 2027/05/2027-05-20_pasta-para-vender | Falta gravar |
 | 24/05 (seg) | Carrossel (4) + Story + Google | Cadastros do Incra: CCIR 2027: emita e pague a taxa no prazo | 2027/05/2027-05-24_ccir-2027 | Falta confirmar |
-| 26/05 (qua) 8:30 | Reel + Story + Google | Institucional: Barreiras, 136 anos: a gente faz parte dessa história | 2027/05/2027-05-26_barreiras-136-anos | Falta gravar |
+| 26/05 (qua) 8:30 | Reel + Story + Google | Institucional: Parabéns, Barreiras (136 anos) | 2027/05/2027-05-26_barreiras-136-anos | Falta gravar |
 | 28/05 (sex) | Imagem + Story + Google | Silvicultura: Plantou eucalipto? Informe o plantio em até 1 ano | 2027/05/2027-05-28_informe-o-plantio | Pronta |
 
 ### Junho
@@ -289,7 +292,7 @@ Regras desta parte do ano:
 | 19/07 (seg) | Carrossel (5) + Story + Google | Cartório e matrícula: Como ler a matrícula da fazenda em 1 minuto | 2027/07/2027-07-19_como-ler-a-matricula | Pronta |
 | 22/07 (qui) | Reel + Story + Google | Topografia: Sua fazenda tem o tamanho que está na matrícula? | 2027/07/2027-07-22_area-na-matricula | Falta gravar |
 | 26/07 (seg) | Carrossel (4) + Story + Google | Supressão de vegetação: Limpar o pasto ou suprimir vegetação: onde está a linha? | 2027/07/2027-07-26_limpeza-ou-supressao | Pronta |
-| 28/07 (qua) 8:30 | Imagem + Story + Google | Institucional: Dia do Agricultor: o Oeste começa na sua mão | 2027/07/2027-07-28_dia-do-agricultor | Pronta |
+| 28/07 (qua) 8:30 | Imagem + Story + Google | Institucional: Obrigado, agricultor (Dia do Agricultor) | 2027/07/2027-07-28_dia-do-agricultor | Pronta |
 | 30/07 (sex) | Reel + Story + Google | Reserva Legal e APP: Nascente que seca na estiagem também é protegida? | 2027/07/2027-07-30_nascente-que-seca | Falta gravar |
 
 ### Agosto
@@ -329,7 +332,7 @@ Regras desta parte do ano:
 | 01/10 (sex) | Reel + Story + Google | Multas e embargos: A fiscalização chegou: quais papéis deixar à mão? | 2027/10/2027-10-01_papeis-para-a-fiscalizacao | Falta gravar |
 | 05/10 (ter) | Imagem + Story + Google | Supressão de vegetação: Árvore sozinha no meio do talhão: pode tirar? | 2027/10/2027-10-05_arvore-isolada | Pronta |
 | 08/10 (sex) | Reel + Story + Google | Calendário do campo: Soja: plantio liberado no Oeste | 2027/10/2027-10-08_plantio-da-soja | Falta gravar e confirmar |
-| 12/10 (ter) 8:30 | Imagem + Story + Google | Institucional: Por trás de cada laudo, um engenheiro agrônomo | 2027/10/2027-10-12_dia-do-engenheiro-agronomo | Pronta |
+| 12/10 (ter) 8:30 | Imagem + Story + Google | Institucional: Dia do Engenheiro Agrônomo | 2027/10/2027-10-12_dia-do-engenheiro-agronomo | Pronta |
 | 14/10 (qui) | Reel + Story + Google | Consultoria imobiliária: A área tem disputa? Onde procurar antes de comprar | 2027/10/2027-10-14_area-em-disputa | Falta gravar |
 | 18/10 (seg) | Carrossel (4) + Story + Google | Licenciamento: Mais de 500 licenciamentos: veja o caminho de um deles | 2027/10/2027-10-18_500-licenciamentos | Pronta |
 | 20/10 (qua) | Carrossel (4) + Story + Google | Georreferenciamento: Georreferenciamento: faltam 2 anos para o prazo | 2027/10/2027-10-20_prazo-do-georreferenciamento | Falta confirmar |
@@ -363,6 +366,6 @@ Regras desta parte do ano:
 | 13/12 (seg) | Reel + Story + Google | Consultoria imobiliária: Três perguntas para o dono antes de visitar a fazenda | 2027/12/2027-12-13_tres-perguntas-ao-dono | Falta gravar |
 | 16/12 (qui) | Imagem + Story + Google | Institucional: Recesso de fim de ano | 2027/12/2027-12-16_recesso-2027 | Falta confirmar |
 | 20/12 (seg) | Carrossel (4) + Story + Google | Crédito rural: Em 03/01, a regra do crédito chega ao imóvel pequeno | 2027/12/2027-12-20_credito-ate-4-modulos | Falta confirmar |
-| 24/12 (sex) 8:30 | Imagem + Story + Google | Institucional: Boas festas a quem faz o Oeste produzir | 2027/12/2027-12-24_boas-festas-2027 | Pronta |
+| 24/12 (sex) 8:30 | Imagem + Story + Google | Institucional: Feliz Natal | 2027/12/2027-12-24_boas-festas-2027 | Pronta |
 | 28/12 (ter) | Carrossel (capa pronta; páginas em dezembro) + Story + Google | Institucional: 2027 em números: obrigado pela confiança | 2027/12/2027-12-28_2027-em-numeros | Falta confirmar |
 | 30/12 (qui) | Imagem + Story + Google | Institucional: Janeiro de 2028: os primeiros prazos do ano | 2027/12/2027-12-30_prazos-de-janeiro-de-2028 | Pronta |

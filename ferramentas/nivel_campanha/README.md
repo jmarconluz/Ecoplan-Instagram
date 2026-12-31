@@ -16,7 +16,8 @@ As letras e as cores continuam as do Essencial (Montserrat Bold e Open Sans). S�
 
 | Data | Peça | Arquivo |
 |---|---|---|
-| 01/01 | Feliz 2027, feed, Story e Google (versão final de 31/12; a de 30/12, com o número de folhas, foi reprovada) | 2027/01/2027-01-01_plantar-e-acreditar/arte-v3112.jpg, story-v3112.jpg e google-v3112.jpg; gerador em `ano_novo_2027/` |
+| 01/01 | Feliz 2027, feed, Story e Google (terceira versão, de 31/12; as duas primeiras não foram publicadas) | 2027/01/2027-01-01_plantar-e-acreditar/arte-v3112b.jpg, story-v3112b.jpg e google-v3112b.jpg; gerador em `ano_novo_2027/` |
+| 31/01, 26/05, 28/07, 12/10 e 24/12 | Datas especiais do ano: Engenheiro Ambiental, Barreiras, Agricultor, Engenheiro Agrônomo e Natal | na pasta de cada data; gerador em `datas_2027/` |
 | 08/01 | ANA, uso da água até 31/01 | 2027/01/2027-01-13_ana-declaracao-uso-da-agua/arte-v3012.jpg |
 | 14/01 | Ibama, RAPP abre em 1º/02 | 2027/01/2027-01-25_ibama-rapp/arte-v3012.jpg |
 | 20/01 | Algodão, semeadura até 10/02 | 2027/01/2027-01-19_algodao-semeadura/arte-v3012.jpg |

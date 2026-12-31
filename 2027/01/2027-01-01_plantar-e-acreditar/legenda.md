@@ -17,10 +17,10 @@ Obrigado pela confiança em 2026. Em 2027, seguimos ao seu lado.
 O que você vai plantar em 2027? Conte nos comentários.
 
 STORY (12:00, sem texto de legenda)
-Imagem: story-v3112.jpg
+Imagem: story-v3112b.jpg
 
 GOOGLE (PERFIL DA EMPRESA)
-No Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 08:30: providers gmb, gmbData {"type":"publication"}, imagem google-v3112.jpg (1200x900) e o texto abaixo (sem telefone, que o Google recusa no texto do post, e sem convite para comentar):
+No Metricool, marca "Ecoplan" (blogId 8268106), no mesmo dia às 08:30: providers gmb, gmbData {"type":"publication"}, imagem google-v3112b.jpg (1200x900) e o texto abaixo (sem telefone, que o Google recusa no texto do post, e sem convite para comentar):
 
 Feliz 2027!
 
@@ -28,8 +28,8 @@ Fé, paz, saúde, união e fartura. A Ecoplan deseja a você e à sua família q
 
 Obrigado pela confiança em 2026. Em 2027, seguimos ao seu lado.
 
-TEXTO ALTERNATIVO (arte-v3112.jpg, story-v3112.jpg e google-v3112.jpg)
-Produtor rural de costas, de chapéu e mãos na cintura, olha a lavoura de milho ao nascer do sol. No céu, atrás dele, o número 2027 em verde. Feliz 2027. Fé, paz, saúde, união, fartura. A Ecoplan deseja a você e à sua família que tudo isso seja semeado no primeiro dia do ano e colhido em todos os outros.
+TEXTO ALTERNATIVO (arte-v3112b.jpg, story-v3112b.jpg e google-v3112b.jpg)
+Produtor rural de costas, de chapéu de palha e camisa branca, mãos na cintura, olha a lavoura de soja em linhas que vão até o sol nascendo. No céu, atrás dele, o número 2027 em verde. Feliz 2027. Fé, paz, saúde, união, fartura. A Ecoplan deseja a você e à sua família que tudo isso seja semeado no primeiro dia do ano e colhido em todos os outros.
 
 FONTES
 - Sem dado factual que peça fonte.
@@ -38,4 +38,5 @@ HISTÓRICO
 - 25 e 27/11/2026: arte.jpg e story.jpg, com o 2027 de folhas (a do feed refinada no Gemini).
 - 30/12/2026: arte-v3012.jpg, story-v3012.jpg e, em 31/12, google-v3012.jpg, no nível de campanha, com "Plantar é acreditar no amanhã".
 - 31/12/2026, 09:14: o dono da conta reprovou a de 30/12: "Não gostei da mensagem. Do ano passado era uma arte mais bem trabalhada e a mensagem excelente". A do ano passado falava com "você e sua família", trazia valores em letra grande e a ideia de semear e colher.
-- 31/12/2026: arte-v3112.jpg, story-v3112.jpg e google-v3112.jpg, com produtor de costas, 2027 no horizonte, cinco valores e desejo à família. Gerador: ferramentas/nivel_campanha/ano_novo_2027.
+- 31/12/2026: arte-v3112.jpg, story-v3112.jpg e google-v3112.jpg, com produtor de costas, 2027 no horizonte, cinco valores e desejo à família. 
+- 31/12/2026, 10:23: ele pediu para melhorar mais ("vc ainda pode melhorar essa arte de ano novo"). Versão final: arte-v3112b.jpg, story-v3112b.jpg e google-v3112b.jpg, com soja em linhas até o sol, luz dourada, produtor de camisa branca e chapéu de palha e "Feliz" acima do 2027, que ficou inteiro. Gerador: ferramentas/nivel_campanha/ano_novo_2027.

@@ -3,7 +3,7 @@
 # Uso: python3 procura_foto.py perto 31226932 34031020      miniaturas em volta de cada número (24 para cada lado), sem rosto e com cara de campo
 #      python3 procura_foto.py faixa 31226900-31226980      miniaturas de uma faixa
 #      python3 procura_foto.py grade 31226915 31226934      as escolhidas em tamanho maior, para olhar melhor
-# As folhas saem em ./busca. Número em vermelho = foto já usada (não usar). Depois de escolher, conferir com ../capas_foto/conferir_repeticao.py.
+# As folhas saem em ./busca. O número está no canto de cada foto; em fundo vermelho = foto já usada (não usar). Depois de escolher, conferir com ../capas_foto/conferir_repeticao.py.
 import sys,os,re,subprocess
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
@@ -28,8 +28,8 @@ def folha(ids,h,cols,w,hh,nome):
     U=usadas(); f=ImageFont.truetype(F,14); S=Image.new("RGB",(cols*w,((len(ids)+cols-1)//cols)*hh),"#111"); d=ImageDraw.Draw(S)
     for j,i in enumerate(ids):
         p=pega(i,h); x=(j%cols)*w+2; y=(j//cols)*hh+1
-        if p: m=Image.open(p).convert("RGB"); m.thumbnail((w-4,hh-20)); S.paste(m,(x,y))
-        d.text((x,y+hh-19),str(i),font=f,fill="#ff6b6b" if str(i) in U else "#fff")
+        if p: m=Image.open(p).convert("RGB"); m.thumbnail((w-4,hh-4)); S.paste(m,(x,y))
+        r=str(i) in U; d.rectangle((x,y,x+f.getlength(str(i))+8,y+19),fill="#c62828" if r else "#111"); d.text((x+4,y),str(i),font=f,fill="#fff")   # número no canto da própria foto
     S.save(B/nome,quality=84); print(B/nome,len(ids),"fotos")
 if __name__=="__main__":
     if len(sys.argv)<3: sys.exit("Uso: python3 procura_foto.py perto|faixa|grade números...")

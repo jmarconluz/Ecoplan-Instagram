@@ -26,7 +26,7 @@ Como fazer:
 
 - Peça da pauta de 2027: `ferramentas/campanha_2027/gerar.py`. Os textos ficam em `ferramentas/essencial_2027/` (c1, c2 e c3) e a palavra, a foto e o encaixe em `ferramentas/campanha_2027/pauta.py`.
 - Peça avulsa (notícia das 18:00, data especial, aviso): `ferramentas/campanha_2027/avulsa.py`, a partir de um arquivo JSON com a palavra, o título, o apoio, a foto e a fonte.
-- Foto nova: `ferramentas/campanha_2027/procura_foto.py` mostra folhas de miniaturas por número e marca em vermelho as já usadas.
+- Foto nova: `ferramentas/campanha_2027/procura_foto.py` mostra folhas de miniaturas, com o número em cada foto e fundo vermelho nas já usadas.
 - O passo a passo, com o que instalar, está no `README.md` da pasta.
 
 Antes de publicar, abra cada peça e confira: a palavra se lê de longe e nada muda o sentido dela (um E coberto no pé vira F); o assunto da foto não está cortado; não há marca, placa ou rosto; o título não encosta na palavra; ortografia, datas e números iguais aos da fonte.

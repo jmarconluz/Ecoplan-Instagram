@@ -199,6 +199,7 @@ Como usar cada situação:
 
 Regras desta parte do ano:
 
+- Planilha do dono da conta: "Programação do Instagram 2027 (prévia)", no Claude Docs (projeto 6KYak52feSczF8Svyhf1Mz, nó e57ea8dc-e913, engine workbook, aba Programação, colunas A a I). Antes de agendar, ler a coluna Situação na linha do dia: com "Trocar", não agendar e avisar o dono da conta. Depois de agendar, mudar a Situação para "Agendado". Se a planilha não abrir, seguir este calendário e dizer isso no aviso.
 - Os dias de post de serviço são só os das tabelas abaixo. A contagem fixa de 3 em 3 dias do roteiro da tarefa não vale neste período: não criar post de serviço em outro dia. A média continua de um post a cada 3 dias (de 2 a 5 dias entre um e outro), sem sábado nem domingo. Feed e Google às 10:00 (datas com 08:30 na tabela, às 08:30), Story às 12:00 e notícia às 18:00 em aberto.
 - O mesmo serviço pode voltar com outro assunto: são 23 serviços para 100 posts, e o dono da conta foi avisado disso em 30/12/2026. O intervalo pode ser menor que 30 dias quando o prazo do ano pede (ITR em agosto e calendário do campo entre setembro e outubro). Continua proibido repetir arte, foto ou informação.
 - Capa com foto e capa com arte se alternam, com no máximo três seguidas do mesmo tipo. A capa em arte, nestas tabelas, é de propósito: a conferência semanal não precisa trocá-la por foto. Quem trocar uma capa mantém a alternância.

@@ -32,3 +32,11 @@ Texto alternativo: Foto de silos metálicos de grãos, com caminhões graneleiro
 - Publicação: 14/01/2027, 10:00. Com o sim do dono da conta ("Trocar os 20", em 25/12/2026), o post agendado no Metricool ficou sem pedido de comentário. Regra dele de 10/12/2026: pedido de comentário no máximo em um post por mês (em janeiro fica o de 01/01; em fevereiro, o de 02/02).
 - Legenda no Metricool: a chamada "Comente IBAMA ou fale com a Ecoplan pelo direct." virou "Fale com a Ecoplan pelo direct."; o resto da legenda agendada não mudou.
 - Arte: não mudou.
+
+## PROPOSTA DE ARTE DE 30/12/2026 (NÍVEL DE CAMPANHA)
+
+Pedido do dono da conta em 30/12/2026 para elevar o nível das artes. Situação: aguardando o sim dele; a arte agendada no Metricool não mudou. Gerador e camadas: ferramentas/nivel_campanha.
+
+- Feed: arte-v3012.jpg. A legenda não muda.
+- Texto alternativo: Silos de grãos com luz de fim de tarde, atrás de uma lavoura de soja, com o número 1º atrás dos silos. 1º de fevereiro: abre o relatório anual do Ibama. O RAPP informa as atividades de 2026. O prazo vai até 31 de março. Fonte: Ibama; Lei nº 6.938/1981, art. 17-C. Ecoplan.
+- Se for aprovada, falta fazer o Story e a imagem do Google no mesmo estilo. Conferir o prazo na véspera, como já estava previsto.

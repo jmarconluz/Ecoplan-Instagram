@@ -42,3 +42,11 @@ TEXTO ALTERNATIVO
 
 FONTES
 - Sem dado factual que peça fonte.
+
+## PROPOSTA DE ARTE DE 30/12/2026 (NÍVEL DE CAMPANHA)
+
+Pedido do dono da conta em 30/12/2026 para elevar o nível das artes. Situação: aguardando o sim dele; a arte agendada no Metricool não mudou. Gerador e camadas: ferramentas/nivel_campanha.
+
+- Feed: arte-v3012.jpg. Story: story-v3012.jpg, agora com a mesma cena do feed.
+- Texto alternativo: Lavoura em fileiras ao nascer do sol, com o número 2027 formado por folhas verdes, de pé sobre o campo; o sol nasce dentro do zero. Feliz 2027. Plantar é acreditar no amanhã. Que o novo ano renove a esperança de quem prepara o solo, planta e colhe. Ecoplan.
+- Se for aprovada, falta fazer a imagem do Google (1200 x 900).

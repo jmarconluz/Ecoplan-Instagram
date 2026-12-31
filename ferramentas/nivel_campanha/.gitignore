@@ -1,0 +1,4 @@
+alta/
+*.png
+!arte/*.png
+*.npy

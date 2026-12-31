@@ -62,3 +62,11 @@ Texto alternativo: Foto de uma lavoura de algodão com os capulhos abertos, sob 
 
 - Publicação em 20/01 às 10:00 (antes, 08:30), no Instagram e no Google; Story às 12:00.
 - Legenda: a linha "Envie este post para quem precisa." entra antes da chamada "Comente <PALAVRA>", no lugar da pergunta para os comentários (teste aprovado pelo dono da conta).
+
+## PROPOSTA DE ARTE DE 30/12/2026 (NÍVEL DE CAMPANHA)
+
+Pedido do dono da conta em 30/12/2026 para elevar o nível das artes. Situação: aguardando o sim dele; a arte agendada no Metricool não mudou. Gerador e camadas: ferramentas/nivel_campanha.
+
+- Feed: arte-v3012.jpg. A legenda não muda.
+- Texto alternativo: Capulho de algodão aberto, em primeiro plano, contra o céu azul, com o número 10 atrás dele. Algodão no Oeste: semeadura até 10 de fevereiro. Calendário da Adab para a safra 2026/27, no controle do bicudo. Fonte: Adab, Portaria nº 77/2025; Abapa. Ecoplan.
+- Se for aprovada, falta fazer o Story e a imagem do Google no mesmo estilo. Conferir a portaria na véspera, como já estava previsto.

@@ -71,3 +71,11 @@ Texto alternativo: Foto aérea de um rio de águas azuis, em curva, entre margen
 - Publicação: 08/01/2027, 10:00. Com o sim do dono da conta ("Trocar os 20", em 25/12/2026), o post agendado no Metricool ficou sem pedido de comentário. Regra dele de 10/12/2026: pedido de comentário no máximo em um post por mês (em janeiro fica o de 01/01; em fevereiro, o de 02/02).
 - Legenda no Metricool: a chamada "Comente OUTORGA ou fale com a Ecoplan pelo direct." virou "Fale com a Ecoplan pelo direct."; o resto da legenda agendada não mudou.
 - Arte: não mudou.
+
+## PROPOSTA DE ARTE DE 30/12/2026 (NÍVEL DE CAMPANHA)
+
+Pedido do dono da conta em 30/12/2026 para elevar o nível das artes. Situação: aguardando o sim dele; a arte agendada no Metricool não mudou. Gerador e camadas: ferramentas/nivel_campanha.
+
+- Feed: arte-v3012.jpg. A legenda não muda.
+- Texto alternativo: Pivô central em uma lavoura ao pôr do sol, com o número 31 atrás da estrutura. 31 de janeiro: último dia para declarar a água usada em 2026. Para quem capta em rio federal, como o São Francisco, nos casos previstos pela ANA. Fonte: ANA, Resolução nº 188/2024. Ecoplan.
+- Se for aprovada, falta fazer o Story e a imagem do Google no mesmo estilo. Conferir o prazo na véspera, como já estava previsto.

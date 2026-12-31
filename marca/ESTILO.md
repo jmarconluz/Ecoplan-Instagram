@@ -8,6 +8,10 @@ Situação em 25/12/2026: o texto das tarefas agendadas do Instagram foi escrito
 
 Desde 30/12/2026: as peças de março a dezembro de 2027 já estão no Essencial. Arte nova sai do gerador `ferramentas/essencial_2027/` (leia o README da pasta), que tem as letras, as cores, os desenhos e os modelos de carrossel, imagem única, capa de Reel, Story e Google.
 
+## Nível de campanha (em teste desde 30/12/2026)
+
+O dono da conta mandou duas artes de felicitação como referência de qualidade e pediu: "Tente elevar nosso nível de artes também no Instagram". Há cinco amostras prontas, à espera do sim dele: Ano Novo (feed e Story), ANA, RAPP e algodão. Receita, camadas e gerador em `ferramentas/nivel_campanha/README.md`. Enquanto ele não responder, vale o Essencial e nada agendado é trocado.
+
 ## Formatos
 
 - Feed: 1080 × 1350 px, em JPEG. Pode ser imagem única ou carrossel de até 5 slides, com capa, 3 slides de conteúdo e fechamento com a chamada.

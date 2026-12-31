@@ -54,6 +54,10 @@ Com o sim do dono da conta, em 30/12/2026, quatro posts de serviço de janeiro m
 - As anotações mais antigas desta página que citam 02, 05, 17 e 23/01 falam das datas anteriores à troca.
 - Conferido no Metricool depois da troca: 12 itens (4 posts, 4 Stories e 4 publicações do Google), todos agendados no horário certo.
 
+## Artes propostas em 30/12/2026 (aguardando o sim do dono da conta)
+
+Amostras no nível das artes que ele mandou como referência, para 01/01 (feed e Story), 08/01, 14/01 e 20/01: arquivos arte-v3012.jpg e story-v3012.jpg na pasta de cada post. No Metricool continuam as artes anteriores. Depois do sim, trocar a imagem e o texto alternativo de cada post (estão no legenda.md) e fazer o Story e a imagem do Google que faltam. Detalhes em ferramentas/nivel_campanha/README.md.
+
 ## Fora da programação (não vão ao ar)
 
 - Rascunhos antigos de 27/11 (foto do peão já usada em 15/11), 28/11 (CAR e CEFIR, foto do pivô já usada em 12/11), 29/11 (onça), 30/11 (Estatuto da Terra) e 01/12 (plantio): ficam como rascunho no Metricool.

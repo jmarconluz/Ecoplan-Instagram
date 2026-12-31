@@ -4,7 +4,7 @@ Serviço: Ecoplan
 Formato: Imagem única + Story + Google
 Publicação prevista: 24/12/2027 (sexta-feira), feed às 08:30, Story às 12:00, Google às 08:30; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 33786600 (licença livre, sem crédito obrigatório)
 
 LEGENDA
@@ -28,6 +28,6 @@ Equipe Ecoplan
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan sobre foto com o título "Boas festas a quem faz o Oeste produzir".
-- story: "Boas festas!"
-- google: Arte da Ecoplan com o título "Boas festas a quem faz o Oeste produzir".
+- arte: Sol nascendo sobre a lavoura verde em linhas. Na cena, em letras grandes: Boas festas a quem faz o Oeste produzir. Saúde, união e chuva na hora certa. Ecoplan.
+- story: Sol nascendo sobre a lavoura verde em linhas. Na cena, em letras grandes: Boas festas. Boas festas! Ecoplan.
+- google: Sol nascendo sobre a lavoura verde em linhas. Na cena, em letras grandes: Boas festas a quem faz o Oeste produzir. Saúde, união e chuva na hora certa. Ecoplan.

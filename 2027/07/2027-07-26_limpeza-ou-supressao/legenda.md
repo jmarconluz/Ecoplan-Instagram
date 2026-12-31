@@ -4,7 +4,7 @@ Serviço: Supressão de vegetação
 Formato: Carrossel de 4 imagens + Story + Google
 Publicação prevista: 26/07/2027 (segunda-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 4919741 (licença livre, sem crédito obrigatório)
 Conferir antes: Conceito de limpeza de área no Inema.
 
@@ -37,9 +37,9 @@ Fonte: Lei nº 12.651, de 2012, art. 26; Decreto BA nº 15.180, de 2014.
 
 TEXTO ALTERNATIVO
 
-- slide-1: Arte da Ecoplan sobre foto com o título "Limpar o pasto ou suprimir vegetação: onde está a linha?".
-- slide-2: Qual é o seu caso?: Limpeza: Tirar rebrota e plantas invasoras de pasto já formado; Supressão: Derrubar vegetação nativa em pé, só com autorização.
-- slide-3: Pare e confira se houver: Árvores com tronco formado; Área parada há muitos anos; Mata ligada a rio ou nascente; Espécie protegida no pasto.
-- slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
-- story: "Pasto sujo é uma coisa. Cerrado em pé é outra."
-- google: Arte da Ecoplan com o título "Limpar o pasto ou suprimir vegetação: onde está a linha?".
+- slide-1: Vacas no pasto, com a mata logo atrás. Na cena, em letras grandes: PASTO. Limpar o pasto ou suprimir vegetação: onde está a linha? A diferença muda o que você precisa pedir. Ecoplan.
+- slide-2: Qual é o seu caso? Limpeza: tirar rebrota e plantas invasoras de pasto já formado; Supressão: derrubar vegetação nativa em pé, só com autorização.
+- slide-3: Pare e confira se houver. Árvores com tronco formado; Área parada há muitos anos; Mata ligada a rio ou nascente; Espécie protegida no pasto.
+- slide-4: Na dúvida, pergunte antes de ligar a máquina. Fale com a Ecoplan pelo direct ou pelo link do perfil.
+- story: Vacas no pasto, com a mata logo atrás. Na cena, em letras grandes: PASTO. Pasto sujo é uma coisa. Cerrado em pé é outra. Ecoplan.
+- google: Vacas no pasto, com a mata logo atrás. Na cena, em letras grandes: PASTO. Limpar o pasto ou suprimir vegetação: onde está a linha? A diferença muda o que você precisa pedir. Ecoplan.

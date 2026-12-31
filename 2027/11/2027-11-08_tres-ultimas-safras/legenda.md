@@ -4,7 +4,7 @@ Serviço: ECOKMZ
 Formato: Carrossel de 4 imagens + Story + Google
 Publicação prevista: 08/11/2027 (segunda-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 1595104 (licença livre, sem crédito obrigatório)
 Conferir antes: Fazenda fictícia; conferir o que o relatório traz na data.
 
@@ -37,9 +37,9 @@ Fale com a Ecoplan pelos contatos deste perfil.
 
 TEXTO ALTERNATIVO
 
-- slide-1: Arte da Ecoplan sobre foto com o título "O que esta área plantou nas três últimas safras?".
-- slide-2: Desenho. Safra a safra: Exemplo fictício de uma mesma área em três anos.
-- slide-3: Para quem serve: Quem vai comprar a terra; Quem vai arrendar; Quem financia a safra.
-- slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
-- story: "A área que o anúncio mostra é a que produz?"
-- google: Arte da Ecoplan com o título "O que esta área plantou nas três últimas safras?".
+- slide-1: Colheitadeira vista de cima, entre faixas de lavoura. Na cena, em letras grandes: 3 SAFRAS. O que esta área plantou nas três últimas safras? O satélite guarda a resposta. Ecoplan.
+- slide-2: Safra a safra. 1: Soja; 2: Milho; 3: Algodão. Exemplo fictício de uma mesma área em três anos.
+- slide-3: Para quem serve. Quem vai comprar a terra; Quem vai arrendar; Quem financia a safra.
+- slide-4: Envie o KML e receba a análise. Envie o KML em ecoplanambiental.com.br/#enviar-kml.
+- story: Colheitadeira vista de cima, entre faixas de lavoura. Na cena, em letras grandes: 3 SAFRAS. A área que o anúncio mostra é a que produz? Ecoplan.
+- google: Colheitadeira vista de cima, entre faixas de lavoura. Na cena, em letras grandes: 3 SAFRAS. O que esta área plantou nas três últimas safras? O satélite guarda a resposta. Ecoplan.

@@ -4,8 +4,8 @@ Serviço: Multas e embargos
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 08/04/2027 (quinta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 9388190 (licença livre, sem crédito obrigatório)
 Conferir antes: O prazo é o que está escrito na notificação.
 
 LEGENDA
@@ -45,7 +45,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan com o título "Notificação não é multa, mas tem prazo".
-- plano-b_arte: Arte da Ecoplan com o título "Notificação não é multa, mas tem prazo".
-- story: "Recebeu uma notificação? Olhe a data."
-- google: Arte da Ecoplan com o título "Notificação não é multa, mas tem prazo".
+- capa: Pôr do sol sobre uma lavoura em linhas. Na cena, em letras grandes: PRAZO. Notificação não é multa, mas tem prazo. Ecoplan.
+- plano-b_arte: Pôr do sol sobre uma lavoura em linhas. Na cena, em letras grandes: PRAZO. Notificação não é multa, mas tem prazo. Recebeu uma notificação? Olhe a data. Ecoplan.
+- story: Pôr do sol sobre uma lavoura em linhas. Na cena, em letras grandes: PRAZO. Recebeu uma notificação? Olhe a data. Ecoplan.
+- google: Pôr do sol sobre uma lavoura em linhas. Na cena, em letras grandes: PRAZO. Notificação não é multa, mas tem prazo. Ecoplan.

@@ -2,26 +2,46 @@
 
 Referência para a programação automática e para qualquer conversa que faça arte da Ecoplan.
 
-**Padrão em vigor desde 21/12/2026: Modelo 1, Essencial** (decisão do dono da conta: "Em tudo", o que inclui o Instagram e o Google). Toda arte nova segue as peças de referência de `marca/essencial/` (abra as quatro antes de desenhar) e a seção "Cores e letras" abaixo. O que já estava agendado em 21/12/2026 fica como está e não se refaz.
+**Padrão em vigor desde 30/12/2026, para todo o ano de 2027: nível de campanha.** Decisão do dono da conta em 30/12/2026: "Vamos estabelecer um novo padrão de posts no Instagram. Com isso podemos estabelecer um novo padrão para 2027. Refaça as artes que tinha feito". Vale para tudo o que sai no Instagram e no Google: feed, carrossel, Story, capa de Reel, data especial e notícia das 18:00.
 
-Situação em 25/12/2026: o texto das tarefas agendadas do Instagram foi escrito antes de 21/12/2026 e ainda resume o estilo anterior (Poppins, fundo #0D3E2B e verde-limão #B7DE47); só o dono da conta troca esse texto. As peças de dezembro de 2026 a fevereiro de 2027 deste ramo e os programas de `ferramentas/` também são do estilo anterior: servem de referência de composição e de conteúdo, não de cores nem de letras.
+O Essencial (Modelo 1, de 21/12/2026) continua sendo o padrão dos laudos, documentos, apresentações e site, e dele vêm as letras e as cores desta página. No Instagram, o desenho dos posts passa a ser o de 2027.
 
-Desde 30/12/2026: as peças de março a dezembro de 2027 já estão no Essencial. Arte nova sai do gerador `ferramentas/essencial_2027/` (leia o README da pasta), que tem as letras, as cores, os desenhos e os modelos de carrossel, imagem única, capa de Reel, Story e Google.
+Situação em 31/12/2026: o texto das duas tarefas agendadas do Instagram (a diária das 07:12, que faz a notícia das 18:00, e a semanal de quinta, 22h05) foi escrito antes desta decisão e ainda descreve o desenho antigo (Poppins, fundo #0D3E2B ou #0C3D2A, verde-limão #B7DE47 ou #B7DE4F, curvas de nível, cartão ao lado, faixa atrás do título, ilustração por código, alternância de foto e arte). A troca desse texto depende do ok do dono da conta.
 
-## Nível de campanha (em teste desde 30/12/2026)
+## Padrão 2027: nível de campanha
 
-O dono da conta mandou duas artes de felicitação como referência de qualidade e pediu: "Tente elevar nosso nível de artes também no Instagram". Há cinco amostras prontas, à espera do sim dele: Ano Novo (feed e Story), ANA, RAPP e algodão. Receita, camadas e gerador em `ferramentas/nivel_campanha/README.md`. Enquanto ele não responder, vale o Essencial e nada agendado é trocado.
+O que faz a arte ser do padrão:
+
+1. **Uma foto real de alto padrão na tela inteira.** Sem bloco verde chapado, cartão, ícone, desenho, moldura ou faixa atrás do título.
+2. **Uma palavra ou um número gigante faz parte da cena:** atrás do horizonte, da árvore ou da máquina (`ceu`), no meio da lavoura ou da mata (`dentro`) ou pintado no talhão visto de cima (`chao`). É o assunto em uma palavra: ITR, DIVISA, ÁGUA, PRAZO, 100 m, +900. Até 10 letras por linha, em uma ou duas linhas.
+3. **Uma mensagem por arte:** a palavra da cena, um título de até 2 linhas e um apoio de até 2 linhas. O detalhe vai para a legenda.
+4. **Logo grande, inteira e nítida, embaixo:** `marca/logo_ecoplan_hd.png`. Nada de logo pequena no canto nem repetida no alto.
+5. **Letras:** Montserrat Bold e SemiBold, Open Sans. Letra manuscrita (Meow Script) só em data festiva, em uma palavra.
+6. **Carrossel:** a paisagem da capa continua de um slide para o outro, cada slide com uma ideia; o último traz o convite.
+7. **Story e capa de Reel:** a mesma cena refeita na vertical, com o topo e o pé livres para os botões do aplicativo.
+8. **Google (1200 × 900):** a mesma cena na horizontal, sem telefone.
+9. **Fonte** em letra pequena no pé, só para lei, norma ou dado oficial.
+
+Como fazer:
+
+- Peça da pauta de 2027: `ferramentas/campanha_2027/gerar.py`. Os textos ficam em `ferramentas/essencial_2027/` (c1, c2 e c3) e a palavra, a foto e o encaixe em `ferramentas/campanha_2027/pauta.py`.
+- Peça avulsa (notícia das 18:00, data especial, aviso): `ferramentas/campanha_2027/avulsa.py`, a partir de um arquivo JSON com a palavra, o título, o apoio, a foto e a fonte.
+- Foto nova: `ferramentas/campanha_2027/procura_foto.py` mostra folhas de miniaturas por número e marca em vermelho as já usadas.
+- O passo a passo, com o que instalar, está no `README.md` da pasta.
+
+Antes de publicar, abra cada peça e confira: a palavra se lê de longe e nada muda o sentido dela (um E coberto no pé vira F); o assunto da foto não está cortado; não há marca, placa ou rosto; o título não encosta na palavra; ortografia, datas e números iguais aos da fonte.
 
 ## Formatos
 
 - Feed: 1080 × 1350 px, em JPEG. Pode ser imagem única ou carrossel de até 5 slides, com capa, 3 slides de conteúdo e fechamento com a chamada.
-- Story: 1080 × 1920 px. Reforça o post do dia com outra composição, sem repetir a arte do feed.
+- Google: 1200 × 900 px, em JPEG.
+- Story: 1080 × 1920 px. Reforça o post do dia, com a cena refeita na vertical e a frase própria do Story.
 - Reel: só quando houver vídeo de verdade; a capa vai em JPEG.
 - Reel, abertura: a pergunta ou a frase principal aparece desde o primeiro quadro, sem tela vazia nem abertura só com a logo. Nos Reels de novembro, de 73% a 90% do público saiu nos 3 primeiros segundos e o tempo médio assistido ficou entre 2 e 4 segundos (dados do Metricool, conferidos em 02/12/2026).
 
 ## Cores e letras
 
-Padrão Essencial (o mesmo dos laudos, dos documentos, das apresentações e do site):
+As mesmas dos laudos, dos documentos, das apresentações e do site:
 
 - Letras: títulos em Montserrat Bold; texto, legendas da arte e rodapé em Open Sans. Sem Poppins, sem Montserrat ExtraBold e sem letra pesada. Os arquivos das fontes (licença SIL Open Font License) estão em `marca/fontes/`.
 - Verdes da logo:
@@ -32,25 +52,26 @@ Padrão Essencial (o mesmo dos laudos, dos documentos, das apresentações e do 
   - verde claro #EAF5EC: fundo claro de post e de caixa.
 - Texto corrido sobre fundo claro em #222222; nota e fonte dos dados em cinza #5C6660; linhas finas em cinza #D7E0DA.
 - Sem verde-limão (#B7DE47 e parecidos) e sem faixa colorida atrás de linha de título. O destaque do título é o filete verde folha acima dele ou a etiqueta em letras espaçadas.
-- Quatro tipos de arte, para alternar sem repetir o desenho (`marca/essencial/`):
+- Até 30/12/2026, o Instagram usava os quatro tipos de arte do Essencial, abaixo (`marca/essencial/`). Em 2027 eles não são mais usados no Instagram nem no Google:
   1. Serviço: fundo verde profundo, logo no alto, filete verde folha, título branco e uma linha de apoio (`post_1_servico_1080x1350.png`).
   2. Dado: fundo verde claro, etiqueta, um número grande em verde escuro, a frase que o explica e a fonte no rodapé (`post_2_dado_1080x1350.png`).
   3. Foto: foto real limpa, com a transição para o verde profundo embaixo, etiqueta e título branco (`post_3_foto_1080x1350.png`; no exemplo, um desenho no lugar da foto).
   4. Lista: faixa verde escura com o título e, no branco, os itens com marcador verde folha (`post_4_lista_1080x1350.png`).
-- A logo vai sem fundo, integrada à arte (`marca/logo_ecoplan.png`), com largura mínima de 120 px e área livre em volta.
+- Nas letras da cena: branco levemente quente ou, em céu muito claro, o verde profundo. No número da lista dos carrosséis, verde claro #9BE08A sobre o fundo escurecido.
+- A logo vai sem fundo, integrada à arte (`marca/logo_ecoplan_hd.png`), com área livre em volta.
 
 ## Imagem
 
-- Alternância foto e arte no feed (pedido do dono da conta em 02/12/2026, para sempre): o post de serviço (às 10:00 desde 03/12/2026) sai com capa em foto real e a notícia das 18:00 sai em arte, para o feed alternar foto e arte como sempre foi. As peças refeitas pelo Gemini ficam como estão. Datas especiais seguem a peça aprovada.
-- Capa com foto: a foto ocupa a parte de cima, limpa, só com o selo; o título entra na faixa de transição para o verde profundo (#003D1C), com o texto de apoio e a logo embaixo, como no tipo 3 do Essencial. O gerador ferramentas/capas_foto/capas.py é do estilo anterior (Poppins e verde-limão): quem o usar troca as letras e as cores pelas desta página (foto com no máximo 1,2× de ampliação, para não perder nitidez). Nos Reels, a mesma capa em 1080 × 1920.
+- Em 2027 todas as capas são foto com a palavra na cena, no serviço e na notícia. A alternância de capa com foto e capa em arte, pedida pelo dono da conta em 02/12/2026, valia para o desenho anterior e não se aplica ao padrão 2027, que junta as duas coisas na mesma peça (mudança avisada a ele na entrega do padrão). Se ele pedir a alternância de volta, vale o pedido.
+- Os geradores `ferramentas/capas_foto/capas.py` e `ferramentas/essencial_2027/render.py` são de desenhos anteriores: não usar para arte nova.
 - Foto real só de alto padrão, no nível das fotos do site da Ecoplan, com licença que dispensa crédito (Unsplash, Pexels ou Wikimedia em domínio público/CC0). Não se cita a fonte da foto. Nunca dizer nem sugerir que a foto é de cliente, da Bahia ou da notícia. Pessoas identificáveis não entram.
-- Os slides internos, os Stories e as notícias seguem em ilustração própria, desenhada para a peça: lavoura, pivô, sede, silos, cerca, vereda, cerrado e outros elementos do Oeste.
+- Os slides internos, os Stories e as notícias também saem em foto, no padrão 2027. Desenho só quando ele explica algo que a foto não mostra (por exemplo, duas áreas sobrepostas), em traço fino por cima da própria foto.
 - Não entra figura pública, marca de outra empresa nem personagem.
 - Nunca repita arte, cena ou imagem já usada. Compare cada arte nova com todas as imagens deste ramo, por hash perceptivo (dHash) e também a olho. Para foto, use ferramentas/capas_foto/conferir_repeticao.py <pasta das fotos candidatas> (SIFT: acima de ~100 pontos em comum é foto já usada, mesmo recortada).
 
 ## Logo
 
-- Use marca/logo_ecoplan.png, que tem fundo transparente. A logo vai no canto inferior direito, sem fundo branco.
+- Use marca/logo_ecoplan_hd.png, em alta e com fundo transparente, embaixo e sem fundo branco. A marca/logo_ecoplan.png é a versão pequena.
 
 ## Texto
 
@@ -62,7 +83,7 @@ Padrão Essencial (o mesmo dos laudos, dos documentos, das apresentações e do 
   - Horário: o post de serviço sai às 10:00, com o par no Google no mesmo horário (os seguidores estão mais ativos das 10h às 12h e às 18h); Story às 12:00 e notícia às 18:00; datas especiais continuam às 08:30.
   - Chamada do post de serviço (teste): a linha "Envie este post para quem precisa." (em Reel, "Envie este vídeo para quem precisa."), no lugar da pergunta para os comentários. Data especial e comunicado não levam essa linha. O "Comente <PALAVRA>" e a pergunta seguem a regra de 10/12/2026, acima.
   - Música nos Reels: o dono da conta pediu música, mas reprovou no mesmo dia a trilha gerada por código (ferramentas/trilha/trilha.py: não usar). Até a música ser definida, os Reels saem sem som; não embuta trilha nenhuma. O catálogo de áudio do Instagram pelo Metricool está fora: ele exige o Instagram conectado pelo Facebook, e o dono da conta decidiu em 03/12/2026 que a Ecoplan não terá Facebook (não sugerir de novo; não enviar audioConfiguration). Música só entra se ele mandar o arquivo de uma faixa escolhida por ele, com licença para uso comercial. Nunca usar música de Spotify ou de outro serviço de uso pessoal, nem música comercial sem licença.
-  - Arte, nas peças que levarem contato (fechamento do carrossel, Story e fim do Reel): rótulo "Telefone" com (77) 3611-2464 e, embaixo, rótulo "WhatsApp" com (77) 99971-4185; números em Montserrat Bold branco e rótulos em Open Sans, na cor #DDEBE1 sobre o verde profundo.
+  - Arte, nas peças que levarem contato (fechamento do carrossel, Story e fim do Reel): rótulo "Telefone" com (77) 3611-2464 e, depois dele, rótulo "WhatsApp" com (77) 99971-4185; números em Montserrat Bold branco e rótulos em Open Sans, em verde bem claro.
   - No Google (Perfil da Empresa) continua sem telefone.
 - Em consultoria imobiliária, inclua "CRECI-BA nº 35545 – Juliano Marcon da Luz". Nunca use a palavra "corretagem".
 - Nunca marque o rótulo "Conteúdo de IA": isAiGenerated sempre false em todo post, Reel e Story, no Instagram e no Google, inclusive nos que já estão programados (pedido do dono da conta em 30/11/2026, para sempre).

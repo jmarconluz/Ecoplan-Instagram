@@ -4,8 +4,8 @@ Serviço: Crédito rural
 Formato: Carrossel de 4 imagens + Story + Google
 Publicação prevista: 20/12/2027 (segunda-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 9388188 (licença livre, sem crédito obrigatório)
 Conferir antes: CONFIRMAR A DATA: Resolução CMN 5.303 (03/01/2028).
 
 LEGENDA
@@ -37,9 +37,9 @@ Fonte: Resolução CMN nº 5.303, de 2026.
 
 TEXTO ALTERNATIVO
 
-- slide-1: Arte da Ecoplan com o título "Em 03/01, a regra do crédito chega ao imóvel pequeno".
-- slide-2: até 4: módulos fiscais: é a faixa que entra na conferência. Resolução CMN nº 5.303/2026
-- slide-3: Confira no recesso: CAR em dia; Alertas de desmatamento no imóvel; Autorização das áreas abertas; Laudo técnico, se houver dúvida.
-- slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
-- story: "Use o recesso para conferir o seu imóvel."
-- google: Arte da Ecoplan com o título "Em 03/01, a regra do crédito chega ao imóvel pequeno".
+- slide-1: Árvore no alto de um morro verde, sob nuvens. Na cena, em letras grandes: 03/01. Em 03/01, a regra do crédito chega ao imóvel pequeno. Vale para fazendas de até 4 módulos fiscais. Ecoplan.
+- slide-2: até 4 módulos fiscais: é a faixa que entra na conferência. Fonte: Resolução CMN nº 5.303/2026
+- slide-3: Confira no recesso. CAR em dia; Alertas de desmatamento no imóvel; Autorização das áreas abertas; Laudo técnico, se houver dúvida.
+- slide-4: A gente confere o seu imóvel no começo do ano. Fale com a Ecoplan pelo direct ou pelo link do perfil.
+- story: Árvore no alto de um morro verde, sob nuvens. Na cena, em letras grandes: 03/01. Use o recesso para conferir o seu imóvel. Ecoplan.
+- google: Árvore no alto de um morro verde, sob nuvens. Na cena, em letras grandes: 03/01. Em 03/01, a regra do crédito chega ao imóvel pequeno. Vale para fazendas de até 4 módulos fiscais. Ecoplan.

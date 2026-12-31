@@ -4,7 +4,7 @@ Serviço: Crédito rural
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 01/07/2027 (quinta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 38555859 (licença livre, sem crédito obrigatório)
 Conferir antes: CONFIRMAR A DATA: Resolução CMN 5.303 (houve pedido de adiamento).
 
@@ -45,7 +45,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "Começa hoje: banco confere desmate em fazenda de 4 a 15 módulos".
-- plano-b_arte: Arte da Ecoplan sobre foto com o título "Começa hoje: banco confere desmate em fazenda de 4 a 15 módulos".
-- story: "O que o banco passa a olhar."
-- google: Arte da Ecoplan com o título "Começa hoje: banco confere desmate em fazenda de 4 a 15 módulos".
+- capa: Colheitadeira em campo dourado, com morros ao fundo. Na cena, em letras grandes: 4 A 15. Começa hoje: banco confere desmate em fazenda de 4 a 15 módulos. Ecoplan.
+- plano-b_arte: Colheitadeira em campo dourado, com morros ao fundo. Na cena, em letras grandes: 4 A 15. Começa hoje: banco confere desmate em fazenda de 4 a 15 módulos. O que o banco passa a olhar. Ecoplan.
+- story: Colheitadeira em campo dourado, com morros ao fundo. Na cena, em letras grandes: 4 A 15. O que o banco passa a olhar. Ecoplan.
+- google: Colheitadeira em campo dourado, com morros ao fundo. Na cena, em letras grandes: 4 A 15. Começa hoje: banco confere desmate em fazenda de 4 a 15 módulos. Ecoplan.

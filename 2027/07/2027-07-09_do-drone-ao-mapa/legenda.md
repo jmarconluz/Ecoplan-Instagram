@@ -4,8 +4,8 @@ Serviço: Drone
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 09/07/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: foto Pexels 15060612 (licença livre, sem crédito obrigatório)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 17685263 (licença livre, sem crédito obrigatório)
 
 LEGENDA
 
@@ -42,7 +42,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "Do drone ao mapa: a imagem vira medida".
-- plano-b_arte: Arte da Ecoplan sobre foto com o título "Do drone ao mapa: a imagem vira medida".
-- story: "Foto de cima também mede."
-- google: Arte da Ecoplan com o título "Do drone ao mapa: a imagem vira medida".
+- capa: Vista aérea de uma sede de fazenda, com terra vermelha e pivôs. Na cena, em letras grandes: MAPA. Do drone ao mapa: a imagem vira medida. Ecoplan.
+- plano-b_arte: Vista aérea de uma sede de fazenda, com terra vermelha e pivôs. Na cena, em letras grandes: MAPA. Do drone ao mapa: a imagem vira medida. Foto de cima também mede. Ecoplan.
+- story: Vista aérea de uma sede de fazenda, com terra vermelha e pivôs. Na cena, em letras grandes: MAPA. Foto de cima também mede. Ecoplan.
+- google: Vista aérea de uma sede de fazenda, com terra vermelha e pivôs. Na cena, em letras grandes: MAPA. Do drone ao mapa: a imagem vira medida. Ecoplan.

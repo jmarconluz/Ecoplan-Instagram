@@ -4,8 +4,8 @@ Serviço: Cadastros do Incra
 Formato: Carrossel de 4 imagens + Story + Google
 Publicação prevista: 24/05/2027 (segunda-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 4766352 (licença livre, sem crédito obrigatório)
 Conferir antes: CONFIRMAR A DATA: edital do Incra (em 2026, abriu em 19/05). Atualizar o número com o escritório.
 
 LEGENDA
@@ -39,9 +39,9 @@ Fonte: Lei nº 4.947, de 1966, art. 22; Incra.
 
 TEXTO ALTERNATIVO
 
-- slide-1: Arte da Ecoplan com o título "CCIR 2027: emita e pague a taxa no prazo".
-- slide-2: Passo a passo: Entre no SNCR, no site do Incra; Informe o código do imóvel e o CPF do dono; Emita o certificado e pague a taxa; Confira se ele aparece como quitado.
-- slide-3: +500: projetos de CCIR desde 2009. Números da Ecoplan até novembro de 2026.
-- slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
-- story: "O CCIR vale depois da taxa paga."
-- google: Arte da Ecoplan com o título "CCIR 2027: emita e pague a taxa no prazo".
+- slide-1: Estrada de terra na beira do pasto, com o sol baixo. Na cena, em letras grandes: CCIR. CCIR 2027: emita e pague a taxa no prazo. Sem ele, a fazenda não pode ser vendida nem arrendada. Ecoplan.
+- slide-2: Passo a passo. 1, entre no SNCR, no site do Incra; 2, informe o código do imóvel e o CPF do dono; 3, emita o certificado e pague a taxa; 4, confira se ele aparece como quitado.
+- slide-3: +500 projetos de CCIR desde 2009. Números da Ecoplan até novembro de 2026.
+- slide-4: A gente emite e confere o seu CCIR. Telefone (77) 3611-2464. WhatsApp (77) 99971-4185.
+- story: Estrada de terra na beira do pasto, com o sol baixo. Na cena, em letras grandes: CCIR. O CCIR vale depois da taxa paga. Ecoplan.
+- google: Estrada de terra na beira do pasto, com o sol baixo. Na cena, em letras grandes: CCIR. CCIR 2027: emita e pague a taxa no prazo. Sem ele, a fazenda não pode ser vendida nem arrendada. Ecoplan.

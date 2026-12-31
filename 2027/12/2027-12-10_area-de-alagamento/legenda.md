@@ -4,8 +4,8 @@ Serviço: Topografia
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 10/12/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 26903710 (licença livre, sem crédito obrigatório)
 
 LEGENDA
 
@@ -42,7 +42,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan com o título "Represa nova: quanto de área vai alagar?".
-- plano-b_arte: Arte da Ecoplan com o título "Represa nova: quanto de área vai alagar?".
-- story: "A topografia responde antes da obra."
-- google: Arte da Ecoplan com o título "Represa nova: quanto de área vai alagar?".
+- capa: Represa tranquila refletindo as nuvens. Na cena, em letras grandes: QUANTO? Represa nova: quanto de área vai alagar? Ecoplan.
+- plano-b_arte: Represa tranquila refletindo as nuvens. Na cena, em letras grandes: QUANTO? Represa nova: quanto de área vai alagar? A topografia responde antes da obra. Ecoplan.
+- story: Represa tranquila refletindo as nuvens. Na cena, em letras grandes: QUANTO? A topografia responde antes da obra. Ecoplan.
+- google: Represa tranquila refletindo as nuvens. Na cena, em letras grandes: QUANTO? Represa nova: quanto de área vai alagar? Ecoplan.

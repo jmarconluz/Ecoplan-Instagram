@@ -4,8 +4,8 @@ Serviço: Multas e embargos
 Formato: Imagem única + Story + Google
 Publicação prevista: 01/12/2027 (quarta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: foto Pexels 5439434 (licença livre, sem crédito obrigatório)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 4783436 (licença livre, sem crédito obrigatório)
 Conferir antes: Atualizar o número; sem promessa de resultado.
 
 LEGENDA
@@ -39,6 +39,6 @@ Fonte: Decreto nº 6.514, de 2008.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan sobre foto com o título "+500 casos de multas e embargos".
-- story: "Prazo perdido é defesa perdida."
-- google: Arte da Ecoplan com o título "Mais de 500 casos de multas e embargos".
+- arte: Gado no pasto sob nuvens escuras, no fim da tarde. Na cena, em letras grandes: +500 casos de multas e embargos. A primeira atitude é a mesma em todos: olhar o prazo. Ecoplan.
+- story: Gado no pasto sob nuvens escuras, no fim da tarde. Na cena, em letras grandes: +500 casos de multas e embargos. Prazo perdido é defesa perdida. Ecoplan.
+- google: Gado no pasto sob nuvens escuras, no fim da tarde. Na cena, em letras grandes: +500 casos de multas e embargos. A primeira atitude é a mesma em todos: olhar o prazo. Ecoplan.

@@ -4,7 +4,7 @@ Serviço: Topografia
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 05/03/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 26821806 (licença livre, sem crédito obrigatório)
 Conferir antes: Precisão exigida na norma do Incra em vigor.
 
@@ -43,7 +43,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "Mediu a fazenda no celular? Veja para que serve".
-- plano-b_arte: Arte da Ecoplan sobre foto com o título "Mediu a fazenda no celular? Veja para que serve".
-- story: "A medida do celular serve para se orientar, não para o cartório."
-- google: Arte da Ecoplan com o título "Mediu a fazenda no celular? Veja para que serve".
+- capa: Caminho de terra entre plantas douradas, com horizonte limpo. Na cena, em letras grandes: CELULAR. Mediu a fazenda no celular? Veja para que serve. Ecoplan.
+- plano-b_arte: Caminho de terra entre plantas douradas, com horizonte limpo. Na cena, em letras grandes: CELULAR. Mediu a fazenda no celular? Veja para que serve. A medida do celular serve para se orientar, não para o cartório. Ecoplan.
+- story: Caminho de terra entre plantas douradas, com horizonte limpo. Na cena, em letras grandes: CELULAR. A medida do celular serve para se orientar, não para o cartório. Ecoplan.
+- google: Caminho de terra entre plantas douradas, com horizonte limpo. Na cena, em letras grandes: CELULAR. Mediu a fazenda no celular? Veja para que serve. Ecoplan.

@@ -4,8 +4,8 @@ Serviço: Crédito rural
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 16/11/2027 (terça-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 12340777 (licença livre, sem crédito obrigatório)
 Conferir antes: Regra de embargo em vigor no Manual de Crédito Rural.
 
 LEGENDA
@@ -43,7 +43,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan com o título "Área embargada trava o crédito da fazenda inteira?".
-- plano-b_arte: Arte da Ecoplan com o título "Área embargada trava o crédito da fazenda inteira?".
-- story: "Depende da regra e do caso."
-- google: Arte da Ecoplan com o título "Área embargada trava o crédito da fazenda inteira?".
+- capa: Vista aérea de campos verdes sob nuvens. Na cena, em letras grandes: INTEIRA? Área embargada trava o crédito da fazenda inteira? Ecoplan.
+- plano-b_arte: Vista aérea de campos verdes sob nuvens. Na cena, em letras grandes: INTEIRA? Área embargada trava o crédito da fazenda inteira? Depende da regra e do caso. Ecoplan.
+- story: Vista aérea de campos verdes sob nuvens. Na cena, em letras grandes: INTEIRA? Depende da regra e do caso. Ecoplan.
+- google: Vista aérea de campos verdes sob nuvens. Na cena, em letras grandes: INTEIRA? Área embargada trava o crédito da fazenda inteira? Ecoplan.

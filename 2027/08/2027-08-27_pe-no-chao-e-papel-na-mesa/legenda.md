@@ -4,8 +4,8 @@ Serviço: Consultoria imobiliária
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 27/08/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 4783423 (licença livre, sem crédito obrigatório)
 
 LEGENDA
 
@@ -43,7 +43,7 @@ Publicar como imagem única: plano-b_arte.jpg no feed e plano-b_story.jpg no Sto
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan com o título "Comprar fazenda: pé no chão e papel na mesa".
-- plano-b_arte: Arte da Ecoplan com o título "Comprar fazenda: pé no chão e papel na mesa".
-- story: "Hoje é o Dia do Corretor de Imóveis."
-- google: Arte da Ecoplan com o título "Comprar fazenda: pé no chão e papel na mesa".
+- capa: Pasto aberto com árvores ao longe, no fim da tarde. Na cena, em letras grandes: COMPRAR. Comprar fazenda: pé no chão e papel na mesa. Ecoplan.
+- plano-b_arte: Pasto aberto com árvores ao longe, no fim da tarde. Na cena, em letras grandes: COMPRAR. Comprar fazenda: pé no chão e papel na mesa. Hoje é o Dia do Corretor de Imóveis. Ecoplan.
+- story: Pasto aberto com árvores ao longe, no fim da tarde. Na cena, em letras grandes: COMPRAR. Hoje é o Dia do Corretor de Imóveis. Ecoplan.
+- google: Pasto aberto com árvores ao longe, no fim da tarde. Na cena, em letras grandes: COMPRAR. Comprar fazenda: pé no chão e papel na mesa. Ecoplan.

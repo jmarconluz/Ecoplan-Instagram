@@ -4,8 +4,8 @@ Serviço: Ibama
 Formato: Imagem única + Story + Google
 Publicação prevista: 25/03/2027 (quinta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 9719121 (licença livre, sem crédito obrigatório)
 Conferir antes: Prazo do RAPP entregue em 2027 (Ibama).
 
 LEGENDA
@@ -37,6 +37,6 @@ Fonte: Lei nº 6.938, de 1981, art. 17-C; Ibama.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan com o título "RAPP: o envio ao Ibama termina em 31 de março".
-- story: "Falta menos de uma semana para o RAPP."
-- google: Arte da Ecoplan com o título "RAPP: o envio ao Ibama termina em 31 de março".
+- arte: Silo metálico ao lado de uma linha de trem, em região agrícola. Na cena, em letras grandes: RAPP. RAPP: o envio ao Ibama termina em 31 de março. Falta menos de uma semana para o RAPP. Ecoplan.
+- story: Silo metálico ao lado de uma linha de trem, em região agrícola. Na cena, em letras grandes: RAPP. Falta menos de uma semana para o RAPP. Ecoplan.
+- google: Silo metálico ao lado de uma linha de trem, em região agrícola. Na cena, em letras grandes: RAPP. RAPP: o envio ao Ibama termina em 31 de março. Falta menos de uma semana para o RAPP. Ecoplan.

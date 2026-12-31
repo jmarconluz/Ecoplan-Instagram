@@ -4,7 +4,7 @@ Serviço: CAR e CEFIR
 Formato: Imagem única + Story + Google
 Publicação prevista: 27/09/2027 (segunda-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 8754407 (licença livre, sem crédito obrigatório)
 Conferir antes: Atualizar o número com o escritório.
 
@@ -39,6 +39,6 @@ Fonte: Lei nº 12.651, de 2012, art. 29.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan sobre foto com o título "+900 projetos de CAR e Cefir".
-- story: "CAR certo é a base de tudo: crédito, licença e venda."
-- google: Arte da Ecoplan com o título "Mais de 900 projetos de CAR e Cefir".
+- arte: Vista aérea de lavouras cercadas por mata. Na cena, em letras grandes: +900 projetos de CAR e Cefir. Do primeiro cadastro à correção no SICAR. Ecoplan.
+- story: Vista aérea de lavouras cercadas por mata. Na cena, em letras grandes: +900 projetos de CAR e Cefir. CAR certo é a base de tudo: crédito, licença e venda. Ecoplan.
+- google: Vista aérea de lavouras cercadas por mata. Na cena, em letras grandes: +900 projetos de CAR e Cefir. Do primeiro cadastro à correção no SICAR. Ecoplan.

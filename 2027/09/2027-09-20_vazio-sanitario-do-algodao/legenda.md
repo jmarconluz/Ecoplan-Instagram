@@ -4,8 +4,8 @@ Serviço: Calendário do campo
 Formato: Imagem única + Story + Google
 Publicação prevista: 20/09/2027 (segunda-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 13924878 (licença livre, sem crédito obrigatório)
 Conferir antes: CONFIRMAR A DATA: portaria da Adab (em 2026: 20/09 a 20/11).
 
 LEGENDA
@@ -37,6 +37,6 @@ Fonte: Adab.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan com o título "Algodão: começa hoje o vazio sanitário no Oeste".
-- story: "Sem algodão no campo, o bicudo perde abrigo."
-- google: Arte da Ecoplan com o título "Algodão: começa hoje o vazio sanitário no Oeste".
+- arte: Fardos redondos de algodão no campo já colhido. Na cena, em letras grandes: ALGODÃO. Algodão: começa hoje o vazio sanitário no Oeste. Sem algodão no campo, o bicudo perde abrigo. Ecoplan.
+- story: Fardos redondos de algodão no campo já colhido. Na cena, em letras grandes: ALGODÃO. Sem algodão no campo, o bicudo perde abrigo. Ecoplan.
+- google: Fardos redondos de algodão no campo já colhido. Na cena, em letras grandes: ALGODÃO. Algodão: começa hoje o vazio sanitário no Oeste. Sem algodão no campo, o bicudo perde abrigo. Ecoplan.

@@ -4,8 +4,8 @@ Serviço: ITR e Receita
 Formato: Imagem única + Story + Google
 Publicação prevista: 29/09/2027 (quarta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 9388187 (licença livre, sem crédito obrigatório)
 Conferir antes: CONFIRMAR A DATA: norma da Receita para 2027 (em 2026: até 30/09).
 
 LEGENDA
@@ -37,6 +37,6 @@ Fonte: Lei nº 9.393, de 1996.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan com o título "Amanhã é o último dia para declarar o ITR".
-- story: "Declarou? Guarde o recibo."
-- google: Arte da Ecoplan com o título "ITR: amanhã é o último dia para declarar".
+- arte: Fim de tarde no pasto, com gado em silhueta. Na cena, em letras grandes: AMANHÃ é o último dia para declarar o ITR. Declarou? Guarde o recibo. Ecoplan.
+- story: Fim de tarde no pasto, com gado em silhueta. Na cena, em letras grandes: AMANHÃ é o último dia para declarar o ITR. Declarou? Guarde o recibo. Ecoplan.
+- google: Fim de tarde no pasto, com gado em silhueta. Na cena, em letras grandes: AMANHÃ é o último dia para declarar o ITR. Declarou? Guarde o recibo. Ecoplan.

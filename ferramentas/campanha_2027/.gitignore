@@ -1,3 +1,4 @@
 fotos/
 *.onnx
 __pycache__/
+busca/

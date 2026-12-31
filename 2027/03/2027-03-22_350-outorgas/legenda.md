@@ -4,7 +4,7 @@ Serviço: Outorga e poços
 Formato: Imagem única + Story + Google
 Publicação prevista: 22/03/2027 (segunda-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 17685268 (licença livre, sem crédito obrigatório)
 Conferir antes: Atualizar o número com o escritório.
 
@@ -31,6 +31,6 @@ Fale com a Ecoplan pelos contatos deste perfil.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan sobre foto com o título "+350 outorgas de água".
-- story: "Outorga é a autorização para usar a água do rio ou do poço."
-- google: Arte da Ecoplan com o título "Mais de 350 outorgas de água desde 2009".
+- arte: Vista de cima de um pivô com lavoura verde e sede de terra vermelha no centro. Na cena, em letras grandes: +350 outorgas de água desde 2009. Água usada com documento e medida. Ecoplan.
+- story: Vista de cima de um pivô com lavoura verde e sede de terra vermelha no centro. Na cena, em letras grandes: +350 outorgas de água desde 2009. Outorga é a autorização para usar a água do rio ou do poço. Ecoplan.
+- google: Vista de cima de um pivô com lavoura verde e sede de terra vermelha no centro. Na cena, em letras grandes: +350 outorgas de água desde 2009. Água usada com documento e medida. Ecoplan.

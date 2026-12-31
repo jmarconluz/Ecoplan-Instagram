@@ -14,25 +14,37 @@ FOT=Path(os.environ.get("FOTOS",A/"fotos")); MOD=os.environ.get("MODELO_PROF",st
 CORES=dict(branco=(1.0,.995,.97),ouro=(1.0,.88,.56),verde=(.0,.20,.095),claro=(.94,1.0,.86))
 def _ra(x0,y0,x1,y1): return (.2+.8*x0/1000,.25+.65*y0/541,.2+.8*x1/1000,.25+.65*y1/541)
 def _rb(x0,y0,x1,y1,*c): return (x0/1000,.4+.55*(y0-541)/366,x1/1000,.4+.55*(y1-541)/366,*[v/1000 for v in c])
-LIMPA={"40650621":[_ra(252,140,354,194),_ra(402,133,488,164),_ra(434,162,478,184),_ra(386,188,430,214),_ra(870,160,900,184)],
+def _pol(x0,y0,lx,ly,w,h): return lambda *p: tuple((x0+lx*x/w,y0+ly*y/h) for x,y in p)   # recorte da foto em que os pontos foram marcados
+_rc=_pol(.34,.36,.30,.20,1200,533); _rd=_pol(.79,.47,.20,.17,1200,680); _re=_pol(.54,.50,.16,.23,1000,807)
+LIMPA={"40650621":[_rc((258,292),(272,222),(425,184),(500,168),(560,160),(568,193),(640,180),(650,224),(560,250),(440,277),(294,328)),_rc((740,178),(940,141),(980,136),(988,194),(900,206),(756,219)),_rc((838,248),(950,240),(952,276),(840,284)),_rc((688,328),(808,320),(812,354),(796,400),(704,398)),_ra(870,160,900,184)],
+"9719121":[(.7985,.380,.8645,.4245,-.074)],
+"31226932":[_rd((664,126),(768,90),(774,74),(802,72),(810,80),(893,66),(899,79),(808,112),(796,128),(770,124),(690,136)),_rd((568,175),(660,177),(660,205),(570,203)),_rd((966,187),(1003,187),(1003,213),(966,211)),_rd((758,543),(856,545),(856,574),(757,574)),_rd((163,173),(234,177),(234,206),(163,199)),((.866,.417),(.882,.417),(.882,.433),(.866,.433))],
+"19327950":[_re((412,106),(526,104),(528,154),(412,156)),_re((472,474),(630,472),(630,512),(472,514)),_re((386,532),(612,528),(614,574),(388,580)),_re((434,580),(584,578),(586,616),(434,618)),_re((184,670),(836,650),(838,730),(188,750)),(.386,.440,.424,.457),(.375,.472,.385,.487)],
 "2889440":[_rb(284,640,368,672),_rb(614,603,668,613,52),_rb(720,602,752,613,-34)]}
 def limpa(im,ref):
     H,W=im.shape[:2]
     for r in LIMPA.get(ref,[]):
+        if isinstance(r[0],tuple):   # contorno justo da marca
+            P=np.array([(x*W,y*H) for x,y in r]); (x0,y0),(x1,y1)=P.min(0).astype(int),P.max(0).astype(int); m=max(10,(x1-x0)//6); X0,Y0=max(0,x0-m),max(0,y0-m); a=im[Y0:y1+m,X0:x1+m]; k=min(1,420/a.shape[1]); q=cv2.resize(a,None,fx=k,fy=k,interpolation=cv2.INTER_AREA)
+            M=np.zeros(q.shape[:2],np.uint8); cv2.fillPoly(M,[((P-[X0,Y0])*k).round().astype(np.int32)],255); q=cv2.inpaint(q,M,4,cv2.INPAINT_TELEA); b=cv2.GaussianBlur(q,(0,0),3); w=cv2.erode(M,np.ones((7,7),np.uint8)).astype(np.float32)/255; w=cv2.GaussianBlur(w,(0,0),2)[...,None]; q=(q*(1-w)+b*w).astype(np.uint8)
+            q=cv2.resize(q,(a.shape[1],a.shape[0]),interpolation=cv2.INTER_CUBIC); w=cv2.GaussianBlur(cv2.resize(M,(a.shape[1],a.shape[0]),interpolation=cv2.INTER_LINEAR).astype(np.float32)/255,(0,0),2)[...,None]; g=np.random.default_rng(2).normal(0,1.6,a.shape[:2]).astype(np.float32)[...,None]; a[:]=np.clip(a*(1-w)+(q+g)*w,0,255).astype(np.uint8); continue
         x0,y0,x1,y1=[int(v*t) for v,t in zip(r[:4],(W,H,W,H))]; m=max(8,(x1-x0)//4)
-        if len(r)>4: dx=int(r[4]*W); im[y0:y1,x0:x1]=im[y0:y1,x0+dx:x1+dx]; continue
+        if len(r)>4:   # copia a textura ao lado, com a luz do lugar e borda suave
+            dx=int(r[4]*W); a=im[y0:y1,x0:x1].astype(np.float32); c=im[y0:y1,x0+dx:x1+dx].astype(np.float32); f=max(3,(y1-y0)//10); w=np.zeros(a.shape[:2],np.float32); w[f:-f,f:-f]=1; w=cv2.GaussianBlur(w,(0,0),f*.5)[...,None]
+            b=np.concatenate([a[:f],a[-f:]]).mean((0,1))/np.maximum(1,np.concatenate([c[:f],c[-f:]]).mean((0,1))); im[y0:y1,x0:x1]=np.clip(a*(1-w)+c*b*w,0,255).astype(np.uint8); continue
         a=im[max(0,y0-m):y1+m,max(0,x0-m):x1+m]; k=min(1,260/a.shape[1]); q=cv2.resize(a,None,fx=k,fy=k,interpolation=cv2.INTER_AREA); M=np.zeros(q.shape[:2],np.uint8); M[int(min(y0,m)*k):int((min(y0,m)+y1-y0)*k),int(min(x0,m)*k):int((min(x0,m)+x1-x0)*k)]=255
         q=cv2.inpaint(q,M,5,cv2.INPAINT_TELEA); q=cv2.resize(q,(a.shape[1],a.shape[0]),interpolation=cv2.INTER_CUBIC); w=cv2.GaussianBlur(cv2.resize(M,(a.shape[1],a.shape[0])).astype(np.float32)/255,(0,0),max(2,m/14))[...,None]; w=np.clip(w*1.6,0,1)
         g=np.random.default_rng(2).normal(0,2.2,a.shape[:2]).astype(np.float32)[...,None]; a[:]=np.clip(a*(1-w)+(q+g)*w,0,255).astype(np.uint8)
     return im
 _s=None
+ANTIGAS={"3385":"wood-stack-stacked-timber.jpg"}   # fotos antigas do Pexels têm outro nome de arquivo
 def foto(ref):
     """ref: número do Pexels ou 'u:<código>' do Unsplash. Baixa uma vez em alta e guarda."""
     ref=str(ref)
     if ref.startswith("local:"): return _ler(str((A/ref[6:]).resolve()))
     FOT.mkdir(parents=True,exist_ok=True); p=FOT/(ref.replace("u:","u_")+".jpg")
     if not p.exists() or p.stat().st_size<20000:
-        u=(f"https://images.unsplash.com/photo-{ref[2:]}?q=88&fm=jpg&w=4600&fit=max" if ref.startswith("u:") else f"https://images.pexels.com/photos/{ref}/pexels-photo-{ref}.jpeg?cs=srgb&fm=jpg")
+        u=(f"https://images.unsplash.com/photo-{ref[2:]}?q=88&fm=jpg&w=4600&fit=max" if ref.startswith("u:") else f"https://images.pexels.com/photos/{ref}/{ANTIGAS.get(ref,f'pexels-photo-{ref}.jpeg')}?cs=srgb&fm=jpg")
         subprocess.run(["curl","-s","-f","-m","180","--retry","3","-o",str(p),u],check=True)
     return _ler(str(p),ref)
 @functools.lru_cache(maxsize=2)
@@ -105,6 +117,17 @@ def quadro(im,w,h,alvo=None,yh=None,fx=.5,fy=.5,z=1.0,estica=1.5):
     o=np.vstack([cima,baixo]); f=10
     o[hc-f:hc+f]=cv2.addWeighted(o[hc-f:hc+f],.5,cv2.GaussianBlur(o[hc-3*f:hc+3*f],(0,0),1.2)[2*f:4*f],.5,0)
     return o
+def desce(im,k,espelho=False):
+    """Prolonga o chão para baixo: a última faixa da foto vai se desfazendo em terra lisa, sem riscos. Com espelho, repete a textura (capim, palhada)."""
+    H,W=im.shape[:2]; n=int(k*H)
+    if espelho:
+        f=im[-int(.26*H):]; o=[im]; t=0
+        while t<n: f=f[::-1]; o.append(f); t+=f.shape[0]
+        return np.vstack(o)[:H+n]
+    l=im[-max(6,H//90):].astype(np.float32).mean(0,keepdims=True); S=[W/160,W/60,W/24,W/10,W/6]; L=[cv2.GaussianBlur(np.repeat(l,3,0),(0,0),s,borderType=cv2.BORDER_REPLICATE)[1] for s in S]
+    t=np.clip(np.arange(n)/(n*.22),0,1)*(len(S)-1.001); i=t.astype(int); f=(t-i)[:,None,None]; L=np.stack(L); q=(L[i]*(1-f)+L[np.minimum(i+1,len(S)-1)]*f).astype(np.float32)
+    r=np.random.default_rng(5); z=cv2.resize(r.normal(0,1,(max(8,n//14),max(8,W//34))).astype(np.float32),(W,n),interpolation=cv2.INTER_CUBIC)+.8*cv2.resize(r.normal(0,1,(max(8,n//5),max(8,W//9))).astype(np.float32),(W,n),interpolation=cv2.INTER_CUBIC)
+    j=np.clip(np.arange(n)/(n*.10),0,1)[:,None,None].astype(np.float32); return np.vstack([im,np.clip(q*(1+.075*z[...,None]*j),0,255).astype(np.uint8)])
 def _corta(im,x,y,cw,ch,w,h):
     H,W=im.shape[:2]; c=im[max(0,int(round(y))):min(H,max(int(round(y+ch)),int(round(y))+2)),max(0,int(round(x))):min(W,int(round(x+cw)))]
     return cv2.resize(c,(w,h),interpolation=cv2.INTER_AREA if c.shape[1]>w else cv2.INTER_LANCZOS4)
@@ -139,14 +162,14 @@ def letreiro(linhas,w,larg,capmax,ls=-.03,arq="Montserrat-Bold.ttf",ent=.24,trac
         im=Image.new("L",(w*S,cap+asc+des),0); d=ImageDraw.Draw(im); x0=(w*S-x)/2-(f.getbbox(t[0])[0])/2
         for q,c in p: d.text((x0+q,asc-b[1]),c,font=f,fill=255,stroke_width=int(traco*px),stroke_fill=255)
         out.append((im,asc,cap,des)); fx.append([((x0+q)/S,(x0+q+f.getlength(c))/S) for q,c in p if c!=" "])
-    H=0; ys=[]; ant=0
+    lt=[c for c in linhas[-1] if c!=" "]; H=0; ys=[]; ant=0
     for i,(im,asc,cap,des) in enumerate(out):
         if i: H+=int(ent*min(cap,ant))-int(cap*.06)-out[i-1][3]
         ys.append(H); H+=im.height; ant=cap
     T=np.zeros((H,w*S),np.uint8)
     for y,(im,*_) in zip(ys,out): a=np.array(im); T[y:y+a.shape[0]]=np.maximum(T[y:y+a.shape[0]],a)
     m=cv2.resize(T,(w,H//S),interpolation=cv2.INTER_AREA).astype(np.float32)/255
-    return m,dict(cap=out[-1][2]/S,asc=out[0][1]/S,des=out[-1][3]/S,faixas=fx[-1],topo=ys[-1]/S+out[-1][1]/S)
+    return m,dict(cap=out[-1][2]/S,asc=out[0][1]/S,des=out[-1][3]/S,faixas=fx[-1],letras=lt,topo=ys[-1]/S+out[-1][1]/S)
 def poe(m,H,y):
     T=np.zeros((H,m.shape[1]),np.float32); a=max(0,y); b=min(H,y+m.shape[0]); T[a:b]=m[a-y:b-y]; return T
 def ocupa(m,inf,fr,y):
@@ -157,6 +180,18 @@ def ocupa(m,inf,fr,y):
     for x0,x1 in inf["faixas"]:
         c=lin[:,int(max(0,x0)):int(x1)+1]; s=c.sum()
         if s>0: g=max(g,float((c*lf[:,int(max(0,x0)):int(x1)+1]).sum()/s))
+    ch=int(inf["cap"]*.20); y1=int(inf["topo"]+inf["cap"]); pe=mm[max(0,y1-ch):y1]; pf=ff[max(0,y1-ch):y1]
+    if pe.shape[0]>ch//2:
+        for (x0,x1),l in zip(inf["faixas"],inf["letras"]):
+            if l in "ELZQJRÉÊ":   # o pé dessas letras precisa aparecer, senão viram outra
+                c=pe[:,int(max(0,x0)):int(x1)+1]; s=c.sum()
+                if s>0 and float((c*pf[:,int(max(0,x0)):int(x1)+1]).sum()/s)>.55: g=max(g,.60)
+    cd=mm[y1+int(inf["cap"]*.03):]; cf=ff[y1+int(inf["cap"]*.03):]
+    if cd.shape[0]>4:
+        for (x0,x1),l in zip(inf["faixas"],inf["letras"]):
+            if l=="Ç":   # sem a cedilha, POÇO vira POCO
+                c=cd[:,int(max(0,x0)):int(x1)+1]; s=c.sum()
+                if s>0 and float((c*cf[:,int(max(0,x0)):int(x1)+1]).sum()/s)>.30: g=max(g,.60)
     return float((mm*ff).sum()/tot),g
 def compoe(x,M,fr,cor="branco",neb=.16,brilho=.5,desf=0,al=1.0):
     """Letras de pé na cena: cor puxada pela luz do lugar, brilho do sol por cima e a frente recortada."""
@@ -173,9 +208,9 @@ def compoe(x,M,fr,cor="branco",neb=.16,brilho=.5,desf=0,al=1.0):
     return np.clip(o,0,1)
 def pinta(x,M,fr=None,cor="branco",al=.93):
     """Letras pintadas no chão: a textura da lavoura aparece por dentro da tinta."""
-    H,W=M.shape; g=x.mean(2); b=cv2.GaussianBlur(g,(0,0),W/42)+.03; tx=np.clip(g/b,.35,1.7); sd=float(tx[M>.5].std()) if (M>.5).any() else 0; tx=1+(tx-1)*min(1,.17/max(sd,1e-3))
+    H,W=M.shape; g=x.mean(2); b=cv2.GaussianBlur(g,(0,0),W/42)+.03; tx=np.clip(g/b,.35,1.7); sd=float(tx[M>.5].std()) if (M>.5).any() else 0; tx=1+(tx-1)*min(1,.12/max(sd,1e-3))
     c=np.array(CORES.get(cor,cor),np.float32)[::-1]; k=c*np.clip(.62+.38*tx**1.1,0,1.06)[...,None]
-    a=M*al*np.clip(.52+.62*(tx-.35),.45,1); sm=np.roll(np.roll(M,3,0),3,1); bor=np.clip(M-sm,0,1)*.30; som=np.clip(sm-M,0,1)*.38
+    a=M*al*np.clip(.66+.52*(tx-.35),.60,1); sm=np.roll(np.roll(M,3,0),3,1); bor=np.clip(M-sm,0,1)*.30; som=np.clip(sm-M,0,1)*.38
     if fr is not None: a=a*(1-fr); bor=bor*(1-fr); som=som*(1-fr)
     o=x*(1-som[...,None]); o=o*(1-a[...,None])+k*a[...,None]; return np.clip(o*(1-bor[...,None]*.5),0,1)
 def deita(m,W,H,y0,y1,l0,l1,cx=.5):

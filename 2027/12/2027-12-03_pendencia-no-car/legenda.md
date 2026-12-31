@@ -4,7 +4,7 @@ Serviço: CAR e CEFIR
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 03/12/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 12340771 (licença livre, sem crédito obrigatório)
 Conferir antes: Tela atual do SICAR; sem dado de cliente.
 
@@ -43,7 +43,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "Chegou pendência no CAR? Veja onde responder".
-- plano-b_arte: Arte da Ecoplan sobre foto com o título "Chegou pendência no CAR? Veja onde responder".
-- story: "O aviso fica dentro do sistema."
-- google: Arte da Ecoplan com o título "Chegou pendência no CAR? Veja onde responder".
+- capa: Vista aérea de lavouras com faixa de mata. Na cena, em letras grandes: PENDÊNCIA. Chegou pendência no CAR? Veja onde responder. Ecoplan.
+- plano-b_arte: Vista aérea de lavouras com faixa de mata. Na cena, em letras grandes: PENDÊNCIA. Chegou pendência no CAR? Veja onde responder. O aviso fica dentro do sistema. Ecoplan.
+- story: Vista aérea de lavouras com faixa de mata. Na cena, em letras grandes: PENDÊNCIA. O aviso fica dentro do sistema. Ecoplan.
+- google: Vista aérea de lavouras com faixa de mata. Na cena, em letras grandes: PENDÊNCIA. Chegou pendência no CAR? Veja onde responder. Ecoplan.

@@ -4,7 +4,7 @@ Serviço: Supressão de vegetação
 Formato: Imagem única + Story + Google
 Publicação prevista: 05/10/2027 (terça-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 10082010 (licença livre, sem crédito obrigatório)
 Conferir antes: Corte de árvore isolada e espécies protegidas (Inema).
 
@@ -37,6 +37,6 @@ Fonte: Lei nº 12.651, de 2012; Inema.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan sobre foto com o título "Árvore sozinha no meio do talhão: pode tirar?".
-- story: "Uma árvore só também tem regra."
-- google: Arte da Ecoplan com o título "Árvore sozinha no meio do talhão: pode tirar?".
+- arte: Árvore sozinha no meio da lavoura madura. Na cena, em letras grandes: SOZINHA. Árvore sozinha no meio do talhão: pode tirar? Só com autorização. E algumas espécies são protegidas. Ecoplan.
+- story: Árvore sozinha no meio da lavoura madura. Na cena, em letras grandes: SOZINHA. Uma árvore só também tem regra. Ecoplan.
+- google: Árvore sozinha no meio da lavoura madura. Na cena, em letras grandes: SOZINHA. Árvore sozinha no meio do talhão: pode tirar? Só com autorização. E algumas espécies são protegidas. Ecoplan.

@@ -4,7 +4,7 @@ Serviço: Reserva Legal e APP
 Formato: Imagem única + Story + Google
 Publicação prevista: 05/05/2027 (quarta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Unsplash 1784727529182-03fc8d3f709d (licença livre, sem crédito obrigatório)
 
 LEGENDA
@@ -34,6 +34,6 @@ Fonte: Lei nº 12.651, de 2012, arts. 17 e 20 a 24.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan sobre foto com o título "Reserva Legal não é área perdida: veja o que pode".
-- story: "A Reserva Legal pode ser usada, com regra."
-- google: Arte da Ecoplan com o título "Reserva Legal não é área perdida: veja o que pode".
+- arte: Mata fechada sobre morros, vista do alto. Na cena, em letras grandes: RESERVA LEGAL. Reserva Legal não é área perdida: veja o que pode. Colher frutos e sementes e fazer manejo sustentável, com regra. Ecoplan.
+- story: Mata fechada sobre morros, vista do alto. Na cena, em letras grandes: RESERVA LEGAL. A Reserva Legal pode ser usada, com regra. Ecoplan.
+- google: Mata fechada sobre morros, vista do alto. Na cena, em letras grandes: RESERVA LEGAL. Reserva Legal não é área perdida: veja o que pode. Colher frutos e sementes e fazer manejo sustentável, com regra. Ecoplan.

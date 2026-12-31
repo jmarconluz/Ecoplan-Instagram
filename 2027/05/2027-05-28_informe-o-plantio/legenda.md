@@ -4,7 +4,7 @@ Serviço: Silvicultura
 Formato: Imagem única + Story + Google
 Publicação prevista: 28/05/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 5029774 (licença livre, sem crédito obrigatório)
 
 LEGENDA
@@ -32,6 +32,6 @@ Fonte: Lei nº 12.651, de 2012, art. 35, § 1º.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan sobre foto com o título "Plantou eucalipto? Informe o plantio em até 1 ano".
-- story: "Plantar é livre. Informar é obrigação."
-- google: Arte da Ecoplan com o título "Plantou eucalipto? Informe o plantio em até 1 ano".
+- arte: Mãos segurando uma muda sobre a terra escura. Na cena, em letras grandes: 1 ANO. Plantou eucalipto? Informe o plantio em até 1 ano. A lei pede o aviso para comprovar a origem da madeira. Ecoplan.
+- story: Mãos segurando uma muda sobre a terra escura. Na cena, em letras grandes: 1 ANO. Plantar é livre. Informar é obrigação. Ecoplan.
+- google: Mãos segurando uma muda sobre a terra escura. Na cena, em letras grandes: 1 ANO. Plantou eucalipto? Informe o plantio em até 1 ano. A lei pede o aviso para comprovar a origem da madeira. Ecoplan.

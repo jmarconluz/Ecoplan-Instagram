@@ -4,7 +4,7 @@ Serviço: Ecoplan
 Formato: Imagem única + Story + Google
 Publicação prevista: 28/07/2027 (quarta-feira), feed às 08:30, Story às 12:00, Google às 08:30; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 15678267 (licença livre, sem crédito obrigatório)
 
 LEGENDA
@@ -28,6 +28,6 @@ Nosso respeito e nossa gratidão a cada agricultor e agricultora da região.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan sobre foto com o título "Dia do Agricultor: o Oeste começa na sua mão".
-- story: "Hoje o dia é de quem planta."
-- google: Arte da Ecoplan com o título "Dia do Agricultor: o Oeste começa na sua mão".
+- arte: Mãos segurando terra com uma muda, contra o céu claro. Na cena, em letras grandes: AGRICULTOR. Dia do Agricultor: o Oeste começa na sua mão. Obrigado por plantar todos os dias. Ecoplan.
+- story: Mãos segurando terra com uma muda, contra o céu claro. Na cena, em letras grandes: AGRICULTOR. Hoje o dia é de quem planta. Ecoplan.
+- google: Mãos segurando terra com uma muda, contra o céu claro. Na cena, em letras grandes: AGRICULTOR. Dia do Agricultor: o Oeste começa na sua mão. Obrigado por plantar todos os dias. Ecoplan.

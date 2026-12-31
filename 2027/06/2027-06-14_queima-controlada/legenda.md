@@ -4,8 +4,8 @@ Serviço: Fogo e aceiros
 Formato: Imagem única + Story + Google
 Publicação prevista: 14/06/2027 (segunda-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 33622180 (licença livre, sem crédito obrigatório)
 Conferir antes: CONFIRMAR A DATA: portaria do Inema que suspende a queima em 2027.
 
 LEGENDA
@@ -37,6 +37,6 @@ Fonte: Lei nº 14.944, de 2024; Inema.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan com o título "Queima controlada: só com autorização e fora do período proibido".
-- story: "Fogo sem autorização vira problema."
-- google: Arte da Ecoplan com o título "Queima controlada: só com autorização e fora do período proibido".
+- arte: Linha de fogo avançando sobre a palhada, vista do alto. Na cena, em letras grandes: QUEIMA. Queima controlada: só com autorização e fora do período proibido. Fogo sem autorização vira problema. Ecoplan.
+- story: Linha de fogo avançando sobre a palhada, vista do alto. Na cena, em letras grandes: QUEIMA. Fogo sem autorização vira problema. Ecoplan.
+- google: Linha de fogo avançando sobre a palhada, vista do alto. Na cena, em letras grandes: QUEIMA. Queima controlada: só com autorização e fora do período proibido. Fogo sem autorização vira problema. Ecoplan.

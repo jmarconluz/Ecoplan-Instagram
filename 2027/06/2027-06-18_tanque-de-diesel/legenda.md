@@ -4,8 +4,8 @@ Serviço: Licenciamento
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 18/06/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 40650621 (licença livre, sem crédito obrigatório)
 Conferir antes: Regra do Inema e do município para tanque aéreo.
 
 LEGENDA
@@ -45,7 +45,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan com o título "Tanque de diesel na fazenda: quando precisa de licença?".
-- plano-b_arte: Arte da Ecoplan com o título "Tanque de diesel na fazenda: quando precisa de licença?".
-- story: "O tamanho do tanque faz diferença."
-- google: Arte da Ecoplan com o título "Tanque de diesel na fazenda: quando precisa de licença?".
+- capa: Trator parado na beira da lavoura. Na cena, em letras grandes: DIESEL. Tanque de diesel na fazenda: quando precisa de licença? Ecoplan.
+- plano-b_arte: Trator parado na beira da lavoura. Na cena, em letras grandes: DIESEL. Tanque de diesel na fazenda: quando precisa de licença? O tamanho do tanque faz diferença. Ecoplan.
+- story: Trator parado na beira da lavoura. Na cena, em letras grandes: DIESEL. O tamanho do tanque faz diferença. Ecoplan.
+- google: Trator parado na beira da lavoura. Na cena, em letras grandes: DIESEL. Tanque de diesel na fazenda: quando precisa de licença? Ecoplan.

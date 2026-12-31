@@ -4,7 +4,7 @@ Serviço: Outorga e poços
 Formato: Imagem única + Story + Google
 Publicação prevista: 07/07/2027 (quarta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 30509170 (licença livre, sem crédito obrigatório)
 
 LEGENDA
@@ -36,6 +36,6 @@ Fonte: Lei nº 9.433, de 1997, art. 15, II.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan sobre foto com o título "Três anos sem usar a água? Cuidado com a outorga".
-- story: "Outorga parada pode ser suspensa."
-- google: Arte da Ecoplan com o título "Três anos sem usar a água? Cuidado com a outorga".
+- arte: Campos secos e dourados, com árvores ao longe. Na cena, em letras grandes: 3 ANOS. Três anos sem usar a água? Cuidado com a outorga. A lei permite suspender a outorga de quem não usa. Ecoplan.
+- story: Campos secos e dourados, com árvores ao longe. Na cena, em letras grandes: 3 ANOS. Outorga parada pode ser suspensa. Ecoplan.
+- google: Campos secos e dourados, com árvores ao longe. Na cena, em letras grandes: 3 ANOS. Três anos sem usar a água? Cuidado com a outorga. A lei permite suspender a outorga de quem não usa. Ecoplan.

@@ -4,8 +4,8 @@ Serviço: Outorga e poços
 Formato: Imagem única + Story + Google
 Publicação prevista: 11/05/2027 (terça-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 17765487 (licença livre, sem crédito obrigatório)
 Conferir antes: Limite do uso que não depende de outorga (Inema).
 
 LEGENDA
@@ -37,6 +37,6 @@ Fonte: Lei nº 9.433, de 1997, art. 12, § 1º.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan com o título "Usa pouca água? Veja se basta o cadastro".
-- story: "Pouca água também precisa ser informada."
-- google: Arte da Ecoplan com o título "Usa pouca água? Veja se basta o cadastro".
+- arte: Aspersor de irrigação lançando água sobre a lavoura. Na cena, em letras grandes: ÁGUA. Usa pouca água? Veja se basta o cadastro. A lei dispensa a outorga do uso insignificante, mas o limite é definido pelo órgão. Ecoplan.
+- story: Aspersor de irrigação lançando água sobre a lavoura. Na cena, em letras grandes: ÁGUA. Pouca água também precisa ser informada. Ecoplan.
+- google: Aspersor de irrigação lançando água sobre a lavoura. Na cena, em letras grandes: ÁGUA. Usa pouca água? Veja se basta o cadastro. A lei dispensa a outorga do uso insignificante, mas o limite é definido pelo órgão. Ecoplan.

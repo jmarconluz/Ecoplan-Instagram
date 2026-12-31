@@ -4,7 +4,7 @@ Serviço: Cartório e matrícula
 Formato: Carrossel de 4 imagens + Story + Google
 Publicação prevista: 30/08/2027 (segunda-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 19335767 (licença livre, sem crédito obrigatório)
 
 LEGENDA
@@ -34,9 +34,9 @@ Fonte: Código Civil, art. 1.784; Lei nº 6.015, de 1973.
 
 TEXTO ALTERNATIVO
 
-- slide-1: Arte da Ecoplan sobre foto com o título "A terra ainda está no nome do avô?".
-- slide-2: Cinco passos: Inventário no cartório ou na Justiça; Partilha entre os herdeiros; Medição e divisão da área; Registro na matrícula; CCIR, CAR e Receita atualizados.
+- slide-1: Árvore antiga sozinha no campo, ao entardecer. Na cena, em letras grandes: HERANÇA. A terra ainda está no nome do avô? Veja os passos para acertar. Ecoplan.
+- slide-2: Cinco passos. 1, inventário no cartório ou na Justiça; 2, partilha entre os herdeiros; 3, medição e divisão da área; 4, registro na matrícula; 5, cCIR, CAR e Receita atualizados.
 - slide-3: Quanto mais gerações passam, mais assinaturas são necessárias.
-- slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
-- story: "Herança sem registro trava a venda e o crédito."
-- google: Arte da Ecoplan com o título "A terra ainda está no nome do avô?".
+- slide-4: A gente acerta a terra da família no papel. Fale com a Ecoplan pelo direct ou pelo link do perfil.
+- story: Árvore antiga sozinha no campo, ao entardecer. Na cena, em letras grandes: HERANÇA. Herança sem registro trava a venda e o crédito. Ecoplan.
+- google: Árvore antiga sozinha no campo, ao entardecer. Na cena, em letras grandes: HERANÇA. A terra ainda está no nome do avô? Veja os passos para acertar. Ecoplan.

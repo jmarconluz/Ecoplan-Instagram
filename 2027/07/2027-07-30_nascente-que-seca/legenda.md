@@ -4,8 +4,8 @@ Serviço: Reserva Legal e APP
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 30/07/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 34748279 (licença livre, sem crédito obrigatório)
 
 LEGENDA
 
@@ -42,7 +42,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan com o título "Nascente que seca na estiagem também é protegida?".
-- plano-b_arte: Arte da Ecoplan com o título "Nascente que seca na estiagem também é protegida?".
-- story: "O Supremo já respondeu."
-- google: Arte da Ecoplan com o título "Nascente que seca na estiagem também é protegida?".
+- capa: Queda d'água entre paredões de pedra, com um poço de água clara. Na cena, em letras grandes: NASCENTE. Nascente que seca na estiagem também é protegida? Ecoplan.
+- plano-b_arte: Queda d'água entre paredões de pedra, com um poço de água clara. Na cena, em letras grandes: NASCENTE. Nascente que seca na estiagem também é protegida? O Supremo já respondeu. Ecoplan.
+- story: Queda d'água entre paredões de pedra, com um poço de água clara. Na cena, em letras grandes: NASCENTE. O Supremo já respondeu. Ecoplan.
+- google: Queda d'água entre paredões de pedra, com um poço de água clara. Na cena, em letras grandes: NASCENTE. Nascente que seca na estiagem também é protegida? Ecoplan.

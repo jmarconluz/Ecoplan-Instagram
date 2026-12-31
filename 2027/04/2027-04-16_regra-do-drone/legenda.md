@@ -4,8 +4,8 @@ Serviço: Drone
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 16/04/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: foto Pexels 20207947 (licença livre, sem crédito obrigatório)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 442587 (licença livre, sem crédito obrigatório)
 Conferir antes: Texto do RBAC 100 e regra do DECEA em vigor.
 
 LEGENDA
@@ -43,7 +43,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "Tem drone na fazenda? A regra do voo mudou".
-- plano-b_arte: Arte da Ecoplan sobre foto com o título "Tem drone na fazenda? A regra do voo mudou".
-- story: "Drone na fazenda também tem regra."
-- google: Arte da Ecoplan com o título "Tem drone na fazenda? A regra do voo mudou".
+- capa: Silhueta de um drone em voo diante do sol, no fim da tarde. Na cena, em letras grandes: DRONE. Tem drone na fazenda? A regra do voo mudou. Ecoplan.
+- plano-b_arte: Silhueta de um drone em voo diante do sol, no fim da tarde. Na cena, em letras grandes: DRONE. Tem drone na fazenda? A regra do voo mudou. Drone na fazenda também tem regra. Ecoplan.
+- story: Silhueta de um drone em voo diante do sol, no fim da tarde. Na cena, em letras grandes: DRONE. Drone na fazenda também tem regra. Ecoplan.
+- google: Silhueta de um drone em voo diante do sol, no fim da tarde. Na cena, em letras grandes: DRONE. Tem drone na fazenda? A regra do voo mudou. Ecoplan.

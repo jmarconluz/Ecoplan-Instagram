@@ -4,7 +4,7 @@ Serviço: Georreferenciamento
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 23/04/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Unsplash 1773505152933-abce5bf2b6a0 (licença livre, sem crédito obrigatório)
 
 LEGENDA
@@ -42,7 +42,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "Precisa da assinatura do vizinho para georreferenciar?".
-- plano-b_arte: Arte da Ecoplan sobre foto com o título "Precisa da assinatura do vizinho para georreferenciar?".
-- story: "A lei dispensa a assinatura, não o respeito à divisa."
-- google: Arte da Ecoplan com o título "Precisa da assinatura do vizinho para georreferenciar?".
+- capa: Cerca escura entre dois pastos, sob céu azul com nuvens. Na cena, em letras grandes: VIZINHO. Precisa da assinatura do vizinho para georreferenciar? Ecoplan.
+- plano-b_arte: Cerca escura entre dois pastos, sob céu azul com nuvens. Na cena, em letras grandes: VIZINHO. Precisa da assinatura do vizinho para georreferenciar? A lei dispensa a assinatura, não o respeito à divisa. Ecoplan.
+- story: Cerca escura entre dois pastos, sob céu azul com nuvens. Na cena, em letras grandes: VIZINHO. A lei dispensa a assinatura, não o respeito à divisa. Ecoplan.
+- google: Cerca escura entre dois pastos, sob céu azul com nuvens. Na cena, em letras grandes: VIZINHO. Precisa da assinatura do vizinho para georreferenciar? Ecoplan.

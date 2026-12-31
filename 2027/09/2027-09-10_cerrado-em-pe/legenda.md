@@ -4,8 +4,8 @@ Serviço: Reserva Legal e APP
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 10/09/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: foto Pexels 5852344 (licença livre, sem crédito obrigatório)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 4731106 (licença livre, sem crédito obrigatório)
 Conferir antes: Dado da Embrapa sobre água e polinização.
 
 LEGENDA
@@ -42,7 +42,7 @@ Publicar como imagem única: plano-b_arte.jpg no feed e plano-b_story.jpg no Sto
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "Cerrado em pé também trabalha pela lavoura".
-- plano-b_arte: Arte da Ecoplan sobre foto com o título "Cerrado em pé também trabalha pela lavoura".
-- story: "Amanhã é o Dia do Cerrado."
-- google: Arte da Ecoplan com o título "Cerrado em pé também trabalha pela lavoura".
+- capa: Paisagem de Cerrado com campos e árvores até o horizonte. Na cena, em letras grandes: CERRADO. Cerrado em pé também trabalha pela lavoura. Ecoplan.
+- plano-b_arte: Paisagem de Cerrado com campos e árvores até o horizonte. Na cena, em letras grandes: CERRADO. Cerrado em pé também trabalha pela lavoura. Amanhã é o Dia do Cerrado. Ecoplan.
+- story: Paisagem de Cerrado com campos e árvores até o horizonte. Na cena, em letras grandes: CERRADO. Amanhã é o Dia do Cerrado. Ecoplan.
+- google: Paisagem de Cerrado com campos e árvores até o horizonte. Na cena, em letras grandes: CERRADO. Cerrado em pé também trabalha pela lavoura. Ecoplan.

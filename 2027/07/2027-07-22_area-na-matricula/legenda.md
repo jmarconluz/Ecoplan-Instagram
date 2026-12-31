@@ -4,7 +4,7 @@ Serviço: Topografia
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 22/07/2027 (quinta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 96715 (licença livre, sem crédito obrigatório)
 
 LEGENDA
@@ -42,7 +42,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "Sua fazenda tem o tamanho que está na matrícula?".
-- plano-b_arte: Arte da Ecoplan sobre foto com o título "Sua fazenda tem o tamanho que está na matrícula?".
-- story: "Medição antiga pode ter erro."
-- google: Arte da Ecoplan com o título "Sua fazenda tem o tamanho que está na matrícula?".
+- capa: Lavoura de milho novo iluminada pelo sol. Na cena, em letras grandes: TAMANHO. Sua fazenda tem o tamanho que está na matrícula? Ecoplan.
+- plano-b_arte: Lavoura de milho novo iluminada pelo sol. Na cena, em letras grandes: TAMANHO. Sua fazenda tem o tamanho que está na matrícula? Medição antiga pode ter erro. Ecoplan.
+- story: Lavoura de milho novo iluminada pelo sol. Na cena, em letras grandes: TAMANHO. Medição antiga pode ter erro. Ecoplan.
+- google: Lavoura de milho novo iluminada pelo sol. Na cena, em letras grandes: TAMANHO. Sua fazenda tem o tamanho que está na matrícula? Ecoplan.

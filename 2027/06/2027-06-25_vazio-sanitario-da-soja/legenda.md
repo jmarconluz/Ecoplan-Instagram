@@ -4,8 +4,8 @@ Serviço: Calendário do campo
 Formato: Imagem única + Story + Google
 Publicação prevista: 25/06/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 30509173 (licença livre, sem crédito obrigatório)
 Conferir antes: CONFIRMAR A DATA: portaria da Adab para 2027/28 (em 2026: 26/06 a 07/10).
 
 LEGENDA
@@ -37,6 +37,6 @@ Fonte: Adab.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan com o título "Soja: amanhã começa o vazio sanitário no Oeste".
-- story: "Sem soja no campo, a ferrugem perde força."
-- google: Arte da Ecoplan com o título "Soja: amanhã começa o vazio sanitário no Oeste".
+- arte: Campo colhido e seco, com uma árvore ao longe. Na cena, em letras grandes: SOJA. Soja: amanhã começa o vazio sanitário no Oeste. Sem soja no campo, a ferrugem perde força. Ecoplan.
+- story: Campo colhido e seco, com uma árvore ao longe. Na cena, em letras grandes: SOJA. Sem soja no campo, a ferrugem perde força. Ecoplan.
+- google: Campo colhido e seco, com uma árvore ao longe. Na cena, em letras grandes: SOJA. Soja: amanhã começa o vazio sanitário no Oeste. Sem soja no campo, a ferrugem perde força. Ecoplan.

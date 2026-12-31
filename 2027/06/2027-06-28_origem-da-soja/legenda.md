@@ -4,7 +4,7 @@ Serviço: CAR e CEFIR
 Formato: Carrossel de 4 imagens + Story + Google
 Publicação prevista: 28/06/2027 (segunda-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Unsplash 1560493676-04071c5f467b (licença livre, sem crédito obrigatório)
 Conferir antes: Data de 30/06/2027 para micro e pequenas empresas.
 
@@ -35,9 +35,9 @@ Fonte: Regulamento da União Europeia 1115, de 2023.
 
 TEXTO ALTERNATIVO
 
-- slide-1: Arte da Ecoplan sobre foto com o título "Quem compra a sua soja vai pedir a origem".
-- slide-2: Separe antes da negociação: Mapa da área plantada; Recibo do CAR; Autorizações de abertura de área; Contratos e notas da safra.
+- slide-1: Linhas de soja nova ao nascer do sol. Na cena, em letras grandes: ORIGEM. Quem compra a sua soja vai pedir a origem. O pedido chega primeiro a quem planta. Ecoplan.
+- slide-2: Separe antes da negociação. Mapa da área plantada; Recibo do CAR; Autorizações de abertura de área; Contratos e notas da safra.
 - slide-3: Mesmo quem vende aqui dentro pode receber o pedido, porque o comprador exporta.
-- slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
-- story: "De qual área veio esta soja?"
-- google: Arte da Ecoplan com o título "Quem compra a sua soja vai pedir a origem".
+- slide-4: A gente organiza a origem da sua safra. Fale com a Ecoplan pelo direct ou pelo link do perfil.
+- story: Linhas de soja nova ao nascer do sol. Na cena, em letras grandes: ORIGEM. De qual área veio esta soja? Ecoplan.
+- google: Linhas de soja nova ao nascer do sol. Na cena, em letras grandes: ORIGEM. Quem compra a sua soja vai pedir a origem. O pedido chega primeiro a quem planta. Ecoplan.

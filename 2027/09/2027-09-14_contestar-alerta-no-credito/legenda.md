@@ -4,8 +4,8 @@ Serviço: Alertas de desmatamento
 Formato: Carrossel de 4 imagens + Story + Google
 Publicação prevista: 14/09/2027 (terça-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 31226934 (licença livre, sem crédito obrigatório)
 Conferir antes: Regra em vigor no Manual de Crédito Rural.
 
 LEGENDA
@@ -37,9 +37,9 @@ Fonte: Manual de Crédito Rural; Resolução CMN nº 5.303, de 2026.
 
 TEXTO ALTERNATIVO
 
-- slide-1: Arte da Ecoplan com o título "Crédito travado por alerta de satélite? Veja como contestar".
-- slide-2: Quatro passos: Peça ao banco o motivo por escrito; Confira o alerta no mapa do imóvel; Junte CAR, autorização e laudo; Peça nova análise.
-- slide-3: Documentos que ajudam: Autorização de supressão; Imagens de antes e depois; Laudo técnico com ART; Termo de compromisso, se houver.
-- slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
-- story: "Alerta não é sentença."
-- google: Arte da Ecoplan com o título "Crédito travado por alerta de satélite? Veja como contestar".
+- slide-1: Colheitadeiras levantando poeira na lavoura de soja madura. Na cena, em letras grandes: CRÉDITO. Crédito travado por alerta de satélite? Veja como contestar. Comece pedindo o motivo ao banco. Ecoplan.
+- slide-2: Quatro passos. 1, peça ao banco o motivo por escrito; 2, confira o alerta no mapa do imóvel; 3, junte CAR, autorização e laudo; 4, peça nova análise.
+- slide-3: Documentos que ajudam. Autorização de supressão; Imagens de antes e depois; Laudo técnico com ART; Termo de compromisso, se houver.
+- slide-4: A gente monta a resposta para o banco. Fale com a Ecoplan pelo direct ou pelo link do perfil.
+- story: Colheitadeiras levantando poeira na lavoura de soja madura. Na cena, em letras grandes: CRÉDITO. Alerta não é sentença. Ecoplan.
+- google: Colheitadeiras levantando poeira na lavoura de soja madura. Na cena, em letras grandes: CRÉDITO. Crédito travado por alerta de satélite? Veja como contestar. Comece pedindo o motivo ao banco. Ecoplan.

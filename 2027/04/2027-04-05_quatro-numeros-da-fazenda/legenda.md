@@ -4,8 +4,8 @@ Serviço: Cadastros do Incra
 Formato: Carrossel de 4 imagens + Story + Google
 Publicação prevista: 05/04/2027 (segunda-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: foto Pexels 8441817 (licença livre, sem crédito obrigatório)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 4783409 (licença livre, sem crédito obrigatório)
 Conferir antes: Nome atual de cada número nos três órgãos.
 
 LEGENDA
@@ -37,9 +37,9 @@ Fonte: Incra, Receita Federal e SICAR.
 
 TEXTO ALTERNATIVO
 
-- slide-1: Arte da Ecoplan sobre foto com o título "Os 4 números da sua fazenda: sabe onde está cada um?".
-- slide-2: Onde está cada número: Matrícula: cartório de imóveis; Código do imóvel: CCIR, do Incra; CIB: Receita Federal, para o ITR; Recibo do CAR: SICAR.
+- slide-1: Árvore sozinha no pasto, com o sol se pondo atrás. Na cena, em letras grandes: 4. Os 4 números da sua fazenda: sabe onde está cada um? Matrícula, Incra, Receita e CAR. Ecoplan.
+- slide-2: Onde está cada número. Matrícula: cartório de imóveis; Código do imóvel: CCIR, do Incra; CIB: Receita Federal, para o ITR; Recibo do CAR: SICAR.
 - slide-3: Área, dono e município precisam ser iguais nos quatro. Se um não bate, comece por ele.
-- slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
-- story: "A fazenda tem quatro números. Anote todos."
-- google: Arte da Ecoplan com o título "Os 4 números da sua fazenda: sabe onde está cada um?".
+- slide-4: A gente confere os quatro números com você. Fale com a Ecoplan pelo direct ou pelo link do perfil.
+- story: Árvore sozinha no pasto, com o sol se pondo atrás. Na cena, em letras grandes: 4. A fazenda tem quatro números. Anote todos. Ecoplan.
+- google: Árvore sozinha no pasto, com o sol se pondo atrás. Na cena, em letras grandes: 4. Os 4 números da sua fazenda: sabe onde está cada um? Matrícula, Incra, Receita e CAR. Ecoplan.

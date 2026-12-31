@@ -4,8 +4,8 @@ Serviço: Licenciamento
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 02/09/2027 (quinta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 9742092 (licença livre, sem crédito obrigatório)
 Conferir antes: Porte e tipo de licença no município e no Inema.
 
 LEGENDA
@@ -43,7 +43,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan com o título "Vai construir silo ou armazém? Veja a licença antes".
-- plano-b_arte: Arte da Ecoplan com o título "Vai construir silo ou armazém? Veja a licença antes".
-- story: "Obra parada custa mais que conferir."
-- google: Arte da Ecoplan com o título "Vai construir silo ou armazém? Veja a licença antes".
+- capa: Conjunto de silos metálicos no meio da lavoura. Na cena, em letras grandes: SILO. Vai construir silo ou armazém? Veja a licença antes. Ecoplan.
+- plano-b_arte: Conjunto de silos metálicos no meio da lavoura. Na cena, em letras grandes: SILO. Vai construir silo ou armazém? Veja a licença antes. Obra parada custa mais que conferir. Ecoplan.
+- story: Conjunto de silos metálicos no meio da lavoura. Na cena, em letras grandes: SILO. Obra parada custa mais que conferir. Ecoplan.
+- google: Conjunto de silos metálicos no meio da lavoura. Na cena, em letras grandes: SILO. Vai construir silo ou armazém? Veja a licença antes. Ecoplan.

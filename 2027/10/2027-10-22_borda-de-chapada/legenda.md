@@ -4,7 +4,7 @@ Serviço: Reserva Legal e APP
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 22/10/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 37755146 (licença livre, sem crédito obrigatório)
 
 LEGENDA
@@ -42,7 +42,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "Borda de chapada também tem faixa protegida".
-- plano-b_arte: Arte da Ecoplan sobre foto com o título "Borda de chapada também tem faixa protegida".
-- story: "São 100 metros a partir da quebra do relevo."
-- google: Arte da Ecoplan com o título "Borda de chapada também tem faixa protegida".
+- capa: Borda de chapada com paredões e vegetação embaixo. Na cena, em letras grandes: 100 m. Borda de chapada também tem faixa protegida. Ecoplan.
+- plano-b_arte: Borda de chapada com paredões e vegetação embaixo. Na cena, em letras grandes: 100 m. Borda de chapada também tem faixa protegida. São 100 metros a partir da quebra do relevo. Ecoplan.
+- story: Borda de chapada com paredões e vegetação embaixo. Na cena, em letras grandes: 100 m. São 100 metros a partir da quebra do relevo. Ecoplan.
+- google: Borda de chapada com paredões e vegetação embaixo. Na cena, em letras grandes: 100 m. Borda de chapada também tem faixa protegida. Ecoplan.

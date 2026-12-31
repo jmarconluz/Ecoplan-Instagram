@@ -4,8 +4,8 @@ Serviço: ITR e Receita
 Formato: Carrossel de 4 imagens + Story + Google
 Publicação prevista: 01/11/2027 (segunda-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 105249 (licença livre, sem crédito obrigatório)
 Conferir antes: Regra da declaração retificadora na norma do ano.
 
 LEGENDA
@@ -35,9 +35,9 @@ Fonte: Lei nº 9.393, de 1996; Receita Federal.
 
 TEXTO ALTERNATIVO
 
-- slide-1: Arte da Ecoplan com o título "Errou na declaração do ITR? Dá para corrigir".
-- slide-2: Erros comuns: Área plantada menor que a real; Reserva Legal e APP de fora; Valor da terra sem base; Dono ou área desatualizados.
-- slide-3: Como corrigir: Separe o recibo da declaração; Refaça com os dados certos; Envie a retificadora; Guarde os documentos por 5 anos.
-- slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
-- story: "Erro no ITR se corrige com a retificadora."
-- google: Arte da Ecoplan com o título "Errou na declaração do ITR? Dá para corrigir".
+- slide-1: Gado em silhueta no alto de um morro, sob nuvens. Na cena, em letras grandes: ERROU? Errou na declaração do ITR? Dá para corrigir. Quanto antes, melhor. Ecoplan.
+- slide-2: Erros comuns. Área plantada menor que a real; Reserva Legal e APP de fora; Valor da terra sem base; Dono ou área desatualizados.
+- slide-3: Como corrigir. 1, separe o recibo da declaração; 2, refaça com os dados certos; 3, envie a retificadora; 4, guarde os documentos por 5 anos.
+- slide-4: A gente revisa a declaração antes da Receita. Fale com a Ecoplan pelo direct ou pelo link do perfil.
+- story: Gado em silhueta no alto de um morro, sob nuvens. Na cena, em letras grandes: ERROU? Erro no ITR se corrige com a retificadora. Ecoplan.
+- google: Gado em silhueta no alto de um morro, sob nuvens. Na cena, em letras grandes: ERROU? Errou na declaração do ITR? Dá para corrigir. Quanto antes, melhor. Ecoplan.

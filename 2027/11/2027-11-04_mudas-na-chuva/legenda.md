@@ -4,7 +4,7 @@ Serviço: Recuperação de área
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 04/11/2027 (quinta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 34300364 (licença livre, sem crédito obrigatório)
 
 LEGENDA
@@ -43,7 +43,7 @@ Publicar como imagem única: plano-b_arte.jpg no feed e plano-b_story.jpg no Sto
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "Choveu: hora de plantar as mudas".
-- plano-b_arte: Arte da Ecoplan sobre foto com o título "Choveu: hora de plantar as mudas".
-- story: "A chuva é a melhor irrigação."
-- google: Arte da Ecoplan com o título "Choveu: hora de plantar as mudas".
+- capa: Mãos plantando uma muda na terra úmida. Na cena, em letras grandes: CHOVEU. Choveu: hora de plantar as mudas. Ecoplan.
+- plano-b_arte: Mãos plantando uma muda na terra úmida. Na cena, em letras grandes: CHOVEU. Choveu: hora de plantar as mudas. A chuva é a melhor irrigação. Ecoplan.
+- story: Mãos plantando uma muda na terra úmida. Na cena, em letras grandes: CHOVEU. A chuva é a melhor irrigação. Ecoplan.
+- google: Mãos plantando uma muda na terra úmida. Na cena, em letras grandes: CHOVEU. Choveu: hora de plantar as mudas. Ecoplan.

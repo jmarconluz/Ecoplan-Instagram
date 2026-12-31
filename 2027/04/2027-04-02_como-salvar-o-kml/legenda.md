@@ -4,8 +4,8 @@ Serviço: ECOKMZ
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 02/04/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 34031021 (licença livre, sem crédito obrigatório)
 Conferir antes: Testar o caminho no Google Earth antes de gravar.
 
 LEGENDA
@@ -47,7 +47,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan com o título "Como salvar o KML da fazenda no Google Earth".
-- plano-b_arte: Arte da Ecoplan com o título "Como salvar o KML da fazenda no Google Earth".
-- story: "O arquivo KML guarda o contorno da fazenda."
-- google: Arte da Ecoplan com o título "Como salvar o KML da fazenda no Google Earth".
+- capa: Vista de cima de uma lavoura verde com caminho em curva. Na cena, em letras grandes: KML. Como salvar o KML da fazenda no Google Earth. Ecoplan.
+- plano-b_arte: Vista de cima de uma lavoura verde com caminho em curva. Na cena, em letras grandes: KML. Como salvar o KML da fazenda no Google Earth. Ecoplan.
+- story: Vista de cima de uma lavoura verde com caminho em curva. Na cena, em letras grandes: KML. O arquivo KML guarda o contorno da fazenda. Ecoplan.
+- google: Vista de cima de uma lavoura verde com caminho em curva. Na cena, em letras grandes: KML. Como salvar o KML da fazenda no Google Earth. Ecoplan.

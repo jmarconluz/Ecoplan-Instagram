@@ -4,8 +4,8 @@ Serviço: Consultoria imobiliária
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 18/03/2027 (quinta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 38422711 (licença livre, sem crédito obrigatório)
 
 LEGENDA
 
@@ -48,7 +48,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan com o título "Vai arrendar terra? Confira isto antes do aperto de mão".
-- plano-b_arte: Arte da Ecoplan com o título "Vai arrendar terra? Confira isto antes do aperto de mão".
-- story: "Arrendar também pede conferência."
-- google: Arte da Ecoplan com o título "Vai arrendar terra? Confira isto antes do aperto de mão".
+- capa: Lavoura de soja em linhas, com terra vermelha entre as plantas. Na cena, em letras grandes: ARRENDAR. Vai arrendar terra? Confira isto antes do aperto de mão. Ecoplan.
+- plano-b_arte: Lavoura de soja em linhas, com terra vermelha entre as plantas. Na cena, em letras grandes: ARRENDAR. Vai arrendar terra? Confira isto antes do aperto de mão. Arrendar também pede conferência. Ecoplan.
+- story: Lavoura de soja em linhas, com terra vermelha entre as plantas. Na cena, em letras grandes: ARRENDAR. Arrendar também pede conferência. Ecoplan.
+- google: Lavoura de soja em linhas, com terra vermelha entre as plantas. Na cena, em letras grandes: ARRENDAR. Vai arrendar terra? Confira isto antes do aperto de mão. Ecoplan.

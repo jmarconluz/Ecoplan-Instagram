@@ -4,8 +4,8 @@ Serviço: Georreferenciamento
 Formato: Carrossel de 4 imagens + Story + Google
 Publicação prevista: 20/10/2027 (quarta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 4783417 (licença livre, sem crédito obrigatório)
 Conferir antes: CONFIRMAR A DATA: vigência do Decreto 12.689/2025 (há decisão judicial sobre ele).
 
 LEGENDA
@@ -37,9 +37,9 @@ Fonte: Decreto nº 4.449, de 2002; Decreto nº 12.689, de 2025.
 
 TEXTO ALTERNATIVO
 
-- slide-1: Arte da Ecoplan com o título "Georreferenciamento: faltam 2 anos para o prazo".
-- slide-2: Desenho. Linha do tempo: A lei é de 2001. O prazo único foi definido em 2025.
-- slide-3: Por que não deixar para o fim: Divisa com vizinho leva tempo; Certificação e cartório têm fila; Venda e crédito não esperam.
-- slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
-- story: "Dois anos passam rápido no campo."
-- google: Arte da Ecoplan com o título "Georreferenciamento: faltam 2 anos para o prazo".
+- slide-1: Árvore sozinha no pasto, com o sol se pondo. Na cena, em letras grandes: 2 ANOS. Georreferenciamento: faltam 2 anos para o prazo. A exigência vale para todos os tamanhos. Ecoplan.
+- slide-2: Linha do tempo. 2001: A lei cria a exigência; 2027: Faltam 2 anos; 2029: Prazo: 21 de outubro. O prazo único foi definido em 2025.
+- slide-3: Por que não deixar para o fim. Divisa com vizinho leva tempo; Certificação e cartório têm fila; Venda e crédito não esperam.
+- slide-4: A gente mede e certifica a sua divisa. Fale com a Ecoplan pelo direct ou pelo link do perfil.
+- story: Árvore sozinha no pasto, com o sol se pondo. Na cena, em letras grandes: 2 ANOS. Dois anos passam rápido no campo. Ecoplan.
+- google: Árvore sozinha no pasto, com o sol se pondo. Na cena, em letras grandes: 2 ANOS. Georreferenciamento: faltam 2 anos para o prazo. A exigência vale para todos os tamanhos. Ecoplan.

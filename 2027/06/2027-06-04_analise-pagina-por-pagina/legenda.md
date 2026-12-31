@@ -4,8 +4,8 @@ Serviço: ECOKMZ
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 04/06/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 34031020 (licença livre, sem crédito obrigatório)
 Conferir antes: Sem dado de cliente; conferir o que o relatório traz na data.
 
 LEGENDA
@@ -46,6 +46,6 @@ Sem plano B: o assunto só funciona em vídeo. Avisar o dono da conta com uma se
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan com o título "Veja uma análise de fazenda pronta, página por página".
-- story: "Do contorno da área ao relatório."
-- google: Arte da Ecoplan com o título "Veja uma análise de fazenda pronta, página por página".
+- capa: Vista aérea de uma lavoura verde contornada por uma estrada. Na cena, em letras grandes: ANÁLISE. Veja uma análise de fazenda pronta, página por página. Ecoplan.
+- story: Vista aérea de uma lavoura verde contornada por uma estrada. Na cena, em letras grandes: ANÁLISE. Do contorno da área ao relatório. Ecoplan.
+- google: Vista aérea de uma lavoura verde contornada por uma estrada. Na cena, em letras grandes: ANÁLISE. Veja uma análise de fazenda pronta, página por página. Ecoplan.

@@ -4,8 +4,8 @@ Serviço: Calendário do campo
 Formato: Imagem única + Story + Google
 Publicação prevista: 19/11/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 13924872 (licença livre, sem crédito obrigatório)
 Conferir antes: CONFIRMAR A DATA: portaria da Adab (em 2026: 21/11 a 10/02).
 
 LEGENDA
@@ -37,6 +37,6 @@ Fonte: Adab.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan com o título "Domingo abre o plantio do algodão no Oeste".
-- story: "Domingo começa a janela do algodão."
-- google: Arte da Ecoplan com o título "Algodão: domingo abre o plantio no Oeste".
+- arte: Campo branco de algodão pronto para a colheita. Na cena, em letras grandes: DOMINGO abre o plantio do algodão no Oeste. Domingo começa a janela do algodão. Ecoplan.
+- story: Campo branco de algodão pronto para a colheita. Na cena, em letras grandes: DOMINGO abre o plantio do algodão no Oeste. Domingo começa a janela do algodão. Ecoplan.
+- google: Campo branco de algodão pronto para a colheita. Na cena, em letras grandes: DOMINGO abre o plantio do algodão no Oeste. Domingo começa a janela do algodão. Ecoplan.

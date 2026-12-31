@@ -4,8 +4,8 @@ Serviço: Consultoria imobiliária
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 14/10/2027 (quinta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 105239 (licença livre, sem crédito obrigatório)
 
 LEGENDA
 
@@ -46,7 +46,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan com o título "A área tem disputa? Onde procurar antes de comprar".
-- plano-b_arte: Arte da Ecoplan com o título "A área tem disputa? Onde procurar antes de comprar".
-- story: "Quatro lugares para olhar."
-- google: Arte da Ecoplan com o título "A área tem disputa? Onde procurar antes de comprar".
+- capa: Porteira fechada no fim de um caminho entre árvores. Na cena, em letras grandes: DISPUTA. A área tem disputa? Onde procurar antes de comprar. Ecoplan.
+- plano-b_arte: Porteira fechada no fim de um caminho entre árvores. Na cena, em letras grandes: DISPUTA. A área tem disputa? Onde procurar antes de comprar. Quatro lugares para olhar. Ecoplan.
+- story: Porteira fechada no fim de um caminho entre árvores. Na cena, em letras grandes: DISPUTA. Quatro lugares para olhar. Ecoplan.
+- google: Porteira fechada no fim de um caminho entre árvores. Na cena, em letras grandes: DISPUTA. A área tem disputa? Onde procurar antes de comprar. Ecoplan.

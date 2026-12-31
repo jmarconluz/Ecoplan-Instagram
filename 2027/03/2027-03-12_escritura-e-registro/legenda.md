@@ -4,8 +4,8 @@ Serviço: Cartório e matrícula
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 12/03/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: foto Pexels 34066105 (licença livre, sem crédito obrigatório)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 4766342 (licença livre, sem crédito obrigatório)
 
 LEGENDA
 
@@ -44,7 +44,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "Escritura assinada não basta: falta registrar".
-- plano-b_arte: Arte da Ecoplan sobre foto com o título "Escritura assinada não basta: falta registrar".
-- story: "Quem é o dono? Quem está no registro."
-- google: Arte da Ecoplan com o título "Escritura assinada não basta: falta registrar".
+- capa: Estrada de terra que leva à sede de uma fazenda, no fim da tarde. Na cena, em letras grandes: REGISTRO. Escritura assinada não basta: falta registrar. Ecoplan.
+- plano-b_arte: Estrada de terra que leva à sede de uma fazenda, no fim da tarde. Na cena, em letras grandes: REGISTRO. Escritura assinada não basta: falta registrar. Quem é o dono? Quem está no registro. Ecoplan.
+- story: Estrada de terra que leva à sede de uma fazenda, no fim da tarde. Na cena, em letras grandes: REGISTRO. Quem é o dono? Quem está no registro. Ecoplan.
+- google: Estrada de terra que leva à sede de uma fazenda, no fim da tarde. Na cena, em letras grandes: REGISTRO. Escritura assinada não basta: falta registrar. Ecoplan.

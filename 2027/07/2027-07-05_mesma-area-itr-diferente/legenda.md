@@ -4,8 +4,8 @@ Serviço: ITR e Receita
 Formato: Carrossel de 4 imagens + Story + Google
 Publicação prevista: 05/07/2027 (segunda-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 12340774 (licença livre, sem crédito obrigatório)
 Conferir antes: Tabela de alíquotas no anexo da Lei 9.393/1996.
 
 LEGENDA
@@ -37,9 +37,9 @@ Fonte: Lei nº 9.393, de 1996, arts. 10 e 11 e anexo.
 
 TEXTO ALTERNATIVO
 
-- slide-1: Arte da Ecoplan com o título "Duas fazendas iguais, ITR diferente. Por quê?".
-- slide-2: Duas fazendas de 900 hectares: Alíquota de 0,15%: Para quem usa 85% da área aproveitável; Alíquota de 3,30%: Para quem usa 40% da área aproveitável.
-- slide-3: O que conta como área usada: Lavoura plantada no ano anterior; Pasto com a lotação mínima de gado; Extração vegetal autorizada; Granja e criação de peixes.
-- slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
-- story: "Terra parada paga mais imposto."
-- google: Arte da Ecoplan com o título "Duas fazendas iguais, ITR diferente. Por quê?".
+- slide-1: Vista aérea de duas áreas vizinhas, uma plantada e outra em pousio. Na cena, em letras grandes: ITR. Duas fazendas iguais, ITR diferente. Por quê? A resposta está no uso da terra. Ecoplan.
+- slide-2: Duas fazendas de 900 hectares. Alíquota de 0,15%: para quem usa 85% da área aproveitável; Alíquota de 3,30%: para quem usa 40% da área aproveitável.
+- slide-3: O que conta como área usada. Lavoura plantada no ano anterior; Pasto com a lotação mínima de gado; Extração vegetal autorizada; Granja e criação de peixes.
+- slide-4: A gente revisa o ITR da sua fazenda. Fale com a Ecoplan pelo direct ou pelo link do perfil.
+- story: Vista aérea de duas áreas vizinhas, uma plantada e outra em pousio. Na cena, em letras grandes: ITR. Terra parada paga mais imposto. Ecoplan.
+- google: Vista aérea de duas áreas vizinhas, uma plantada e outra em pousio. Na cena, em letras grandes: ITR. Duas fazendas iguais, ITR diferente. Por quê? A resposta está no uso da terra. Ecoplan.

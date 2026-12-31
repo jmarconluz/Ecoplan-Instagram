@@ -4,8 +4,8 @@ Serviço: Cartório e matrícula
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 12/11/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 4766372 (licença livre, sem crédito obrigatório)
 
 LEGENDA
 
@@ -42,7 +42,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan com o título "O cartório devolveu o documento? Veja como responder".
-- plano-b_arte: Arte da Ecoplan com o título "O cartório devolveu o documento? Veja como responder".
-- story: "Nota de exigência se responde."
-- google: Arte da Ecoplan com o título "O cartório devolveu o documento? Veja como responder".
+- capa: Pasto com árvores e céu claro, no fim da tarde. Na cena, em letras grandes: CARTÓRIO. O cartório devolveu o documento? Veja como responder. Ecoplan.
+- plano-b_arte: Pasto com árvores e céu claro, no fim da tarde. Na cena, em letras grandes: CARTÓRIO. O cartório devolveu o documento? Veja como responder. Nota de exigência se responde. Ecoplan.
+- story: Pasto com árvores e céu claro, no fim da tarde. Na cena, em letras grandes: CARTÓRIO. Nota de exigência se responde. Ecoplan.
+- google: Pasto com árvores e céu claro, no fim da tarde. Na cena, em letras grandes: CARTÓRIO. O cartório devolveu o documento? Veja como responder. Ecoplan.

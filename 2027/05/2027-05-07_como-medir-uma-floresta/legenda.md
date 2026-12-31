@@ -4,7 +4,7 @@ Serviço: Inventário florestal
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 07/05/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Unsplash 1509414556967-312906f278a0 (licença livre, sem crédito obrigatório)
 Conferir antes: Autorização de quem aparecer e do dono da área.
 
@@ -43,7 +43,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "Como se mede uma floresta? Parcela por parcela".
-- plano-b_arte: Arte da Ecoplan sobre foto com o título "Como se mede uma floresta? Parcela por parcela".
-- story: "Ninguém conta árvore por árvore."
-- google: Arte da Ecoplan com o título "Como se mede uma floresta? Parcela por parcela".
+- capa: Troncos altos de uma floresta, lado a lado. Na cena, em letras grandes: FLORESTA. Como se mede uma floresta? Parcela por parcela. Ecoplan.
+- plano-b_arte: Troncos altos de uma floresta, lado a lado. Na cena, em letras grandes: FLORESTA. Como se mede uma floresta? Parcela por parcela. Ninguém conta árvore por árvore. Ecoplan.
+- story: Troncos altos de uma floresta, lado a lado. Na cena, em letras grandes: FLORESTA. Ninguém conta árvore por árvore. Ecoplan.
+- google: Troncos altos de uma floresta, lado a lado. Na cena, em letras grandes: FLORESTA. Como se mede uma floresta? Parcela por parcela. Ecoplan.

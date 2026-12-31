@@ -4,7 +4,7 @@ Serviço: Drone
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 25/11/2027 (quinta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 6226991 (licença livre, sem crédito obrigatório)
 Conferir antes: Gravar o primeiro voo em maio.
 
@@ -38,6 +38,6 @@ Sem plano B: o assunto só funciona em vídeo. Avisar o dono da conta com uma se
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "A mesma área, seis meses depois".
-- story: "Maio e novembro, vistos do mesmo ponto."
-- google: Arte da Ecoplan com o título "A mesma área, seis meses depois".
+- capa: Árvore grande no meio de lavouras, sob céu carregado. Na cena, em letras grandes: 6 MESES. A mesma área, seis meses depois. Ecoplan.
+- story: Árvore grande no meio de lavouras, sob céu carregado. Na cena, em letras grandes: 6 MESES. Maio e novembro, vistos do mesmo ponto. Ecoplan.
+- google: Árvore grande no meio de lavouras, sob céu carregado. Na cena, em letras grandes: 6 MESES. A mesma área, seis meses depois. Ecoplan.

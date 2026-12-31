@@ -4,8 +4,8 @@ Serviço: Ecoplan
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 10/06/2027 (quinta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 31226932 (licença livre, sem crédito obrigatório)
 Conferir antes: Autorização por escrito de quem aparecer. Ajustar o texto às respostas gravadas.
 
 LEGENDA
@@ -40,6 +40,6 @@ Sem plano B: o assunto só funciona em vídeo. Avisar o dono da conta com uma se
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan com o título "Na feira: o que mais trava o financiamento da fazenda?".
-- story: "A resposta é de quem produz."
-- google: Arte da Ecoplan com o título "Na feira: o que mais trava o financiamento da fazenda?".
+- capa: Colheitadeira ao lado de uma carreta, na lavoura de soja madura. Na cena, em letras grandes: TRAVA? Na feira: o que mais trava o financiamento da fazenda? Ecoplan.
+- story: Colheitadeira ao lado de uma carreta, na lavoura de soja madura. Na cena, em letras grandes: TRAVA? A resposta é de quem produz. Ecoplan.
+- google: Colheitadeira ao lado de uma carreta, na lavoura de soja madura. Na cena, em letras grandes: TRAVA? Na feira: o que mais trava o financiamento da fazenda? Ecoplan.

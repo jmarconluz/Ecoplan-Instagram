@@ -4,8 +4,8 @@ Serviço: Outorga e poços
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 29/10/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: foto Pexels 8292855 (licença livre, sem crédito obrigatório)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 12635778 (licença livre, sem crédito obrigatório)
 Conferir antes: Transferência de titularidade no Inema.
 
 LEGENDA
@@ -43,7 +43,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "Vendeu a fazenda? A outorga não muda de dono sozinha".
-- plano-b_arte: Arte da Ecoplan sobre foto com o título "Vendeu a fazenda? A outorga não muda de dono sozinha".
-- story: "Precisa pedir a transferência."
-- google: Arte da Ecoplan com o título "Vendeu a fazenda? A outorga não muda de dono sozinha".
+- capa: Rio visto de cima, em curvas no meio da vegetação. Na cena, em letras grandes: OUTORGA. Vendeu a fazenda? A outorga não muda de dono sozinha. Ecoplan.
+- plano-b_arte: Rio visto de cima, em curvas no meio da vegetação. Na cena, em letras grandes: OUTORGA. Vendeu a fazenda? A outorga não muda de dono sozinha. Precisa pedir a transferência. Ecoplan.
+- story: Rio visto de cima, em curvas no meio da vegetação. Na cena, em letras grandes: OUTORGA. Precisa pedir a transferência. Ecoplan.
+- google: Rio visto de cima, em curvas no meio da vegetação. Na cena, em letras grandes: OUTORGA. Vendeu a fazenda? A outorga não muda de dono sozinha. Ecoplan.

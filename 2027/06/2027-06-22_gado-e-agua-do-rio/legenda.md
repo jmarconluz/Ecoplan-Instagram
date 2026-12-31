@@ -4,7 +4,7 @@ Serviço: Reserva Legal e APP
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 22/06/2027 (terça-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Unsplash 1561043394-9f7d16d9ae37 (licença livre, sem crédito obrigatório)
 
 LEGENDA
@@ -42,7 +42,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "O gado pode beber água no rio?".
-- plano-b_arte: Arte da Ecoplan sobre foto com o título "O gado pode beber água no rio?".
-- story: "Pode, com cuidado para a margem."
-- google: Arte da Ecoplan com o título "O gado pode beber água no rio?".
+- capa: Gado deitado em um pasto verde, sob céu azul. Na cena, em letras grandes: GADO. O gado pode beber água no rio? Ecoplan.
+- plano-b_arte: Gado deitado em um pasto verde, sob céu azul. Na cena, em letras grandes: GADO. O gado pode beber água no rio? Pode, com cuidado para a margem. Ecoplan.
+- story: Gado deitado em um pasto verde, sob céu azul. Na cena, em letras grandes: GADO. Pode, com cuidado para a margem. Ecoplan.
+- google: Gado deitado em um pasto verde, sob céu azul. Na cena, em letras grandes: GADO. O gado pode beber água no rio? Ecoplan.

@@ -4,8 +4,8 @@ Serviço: Fogo e aceiros
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 29/04/2027 (quinta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 33622183 (licença livre, sem crédito obrigatório)
 Conferir antes: Regra do Inema para abrir e limpar aceiro.
 
 LEGENDA
@@ -45,7 +45,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan com o título "Aceiro: planeje antes da seca".
-- plano-b_arte: Arte da Ecoplan com o título "Aceiro: planeje antes da seca".
-- story: "A hora do aceiro é antes do fogo."
-- google: Arte da Ecoplan com o título "Aceiro: planeje antes da seca".
+- capa: Vista aérea de fumaça sobre o campo, com o sol baixo. Na cena, em letras grandes: ACEIRO. Aceiro: planeje antes da seca. Ecoplan.
+- plano-b_arte: Vista aérea de fumaça sobre o campo, com o sol baixo. Na cena, em letras grandes: ACEIRO. Aceiro: planeje antes da seca. A hora do aceiro é antes do fogo. Ecoplan.
+- story: Vista aérea de fumaça sobre o campo, com o sol baixo. Na cena, em letras grandes: ACEIRO. A hora do aceiro é antes do fogo. Ecoplan.
+- google: Vista aérea de fumaça sobre o campo, com o sol baixo. Na cena, em letras grandes: ACEIRO. Aceiro: planeje antes da seca. Ecoplan.

@@ -4,7 +4,7 @@ Serviço: Consultoria imobiliária
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 13/12/2027 (segunda-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 3045199 (licença livre, sem crédito obrigatório)
 
 LEGENDA
@@ -44,7 +44,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "Três perguntas para o dono antes de visitar a fazenda".
-- plano-b_arte: Arte da Ecoplan sobre foto com o título "Três perguntas para o dono antes de visitar a fazenda".
-- story: "As respostas economizam a viagem."
-- google: Arte da Ecoplan com o título "Três perguntas para o dono antes de visitar a fazenda".
+- capa: Estrada de terra e árvores contra o sol da tarde. Na cena, em letras grandes: 3. Três perguntas para o dono antes de visitar a fazenda. Ecoplan.
+- plano-b_arte: Estrada de terra e árvores contra o sol da tarde. Na cena, em letras grandes: 3. Três perguntas para o dono antes de visitar a fazenda. As respostas economizam a viagem. Ecoplan.
+- story: Estrada de terra e árvores contra o sol da tarde. Na cena, em letras grandes: 3. As respostas economizam a viagem. Ecoplan.
+- google: Estrada de terra e árvores contra o sol da tarde. Na cena, em letras grandes: 3. Três perguntas para o dono antes de visitar a fazenda. Ecoplan.

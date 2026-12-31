@@ -4,8 +4,8 @@ Serviço: Consultoria imobiliária
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 16/07/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 34152067 (licença livre, sem crédito obrigatório)
 
 LEGENDA
 
@@ -46,7 +46,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan com o título "Fazenda embargada: dá para comprar?".
-- plano-b_arte: Arte da Ecoplan com o título "Fazenda embargada: dá para comprar?".
-- story: "O embargo acompanha a área."
-- google: Arte da Ecoplan com o título "Fazenda embargada: dá para comprar?".
+- capa: Porteira de madeira fechada, com árvores em volta. Na cena, em letras grandes: EMBARGO. Fazenda embargada: dá para comprar? Ecoplan.
+- plano-b_arte: Porteira de madeira fechada, com árvores em volta. Na cena, em letras grandes: EMBARGO. Fazenda embargada: dá para comprar? O embargo acompanha a área. Ecoplan.
+- story: Porteira de madeira fechada, com árvores em volta. Na cena, em letras grandes: EMBARGO. O embargo acompanha a área. Ecoplan.
+- google: Porteira de madeira fechada, com árvores em volta. Na cena, em letras grandes: EMBARGO. Fazenda embargada: dá para comprar? Ecoplan.

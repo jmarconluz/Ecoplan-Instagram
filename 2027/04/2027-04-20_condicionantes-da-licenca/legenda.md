@@ -4,8 +4,8 @@ Serviço: Licenciamento
 Formato: Carrossel de 4 imagens + Story + Google
 Publicação prevista: 20/04/2027 (terça-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 17765488 (licença livre, sem crédito obrigatório)
 
 LEGENDA
 
@@ -36,9 +36,9 @@ Fonte: Lei Complementar nº 140/2011.
 
 TEXTO ALTERNATIVO
 
-- slide-1: Arte da Ecoplan com o título "Licença na mão? Agora começam as condicionantes".
-- slide-2: O que costuma aparecer: Relatórios com data de entrega; Monitoramento de água ou de solo; Sinalização e manutenção; Pedido de renovação no prazo.
-- slide-3: Monte o seu calendário: Leia a licença inteira; Anote cada prazo; Guarde o protocolo de cada entrega; Programe um aviso 30 dias antes.
-- slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
-- story: "Licença tem data de vencimento e tarefa a cumprir."
-- google: Arte da Ecoplan com o título "Licença na mão? Agora começam as condicionantes".
+- slide-1: Caminho entre fileiras de lavoura verde, com morros ao fundo. Na cena, em letras grandes: LICENÇA. Licença na mão? Agora começam as condicionantes. São as obrigações escritas na própria licença. Ecoplan.
+- slide-2: O que costuma aparecer. Relatórios com data de entrega; Monitoramento de água ou de solo; Sinalização e manutenção; Pedido de renovação no prazo.
+- slide-3: Monte o seu calendário. 1, leia a licença inteira; 2, anote cada prazo; 3, guarde o protocolo de cada entrega; 4, programe um aviso 30 dias antes.
+- slide-4: A gente acompanha as condicionantes com você. Fale com a Ecoplan pelo direct ou pelo link do perfil.
+- story: Caminho entre fileiras de lavoura verde, com morros ao fundo. Na cena, em letras grandes: LICENÇA. Licença tem data de vencimento e tarefa a cumprir. Ecoplan.
+- google: Caminho entre fileiras de lavoura verde, com morros ao fundo. Na cena, em letras grandes: LICENÇA. Licença na mão? Agora começam as condicionantes. São as obrigações escritas na própria licença. Ecoplan.

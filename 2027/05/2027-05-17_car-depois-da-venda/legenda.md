@@ -4,8 +4,8 @@ Serviço: CAR e CEFIR
 Formato: Imagem única + Story + Google
 Publicação prevista: 17/05/2027 (segunda-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 31226933 (licença livre, sem crédito obrigatório)
 
 LEGENDA
 
@@ -36,6 +36,6 @@ Fonte: Decreto nº 7.830, de 2012, art. 6º.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan com o título "Vendeu parte da fazenda? O CAR também muda".
-- story: "Dividiu a terra? Atualize o cadastro."
-- google: Arte da Ecoplan com o título "Vendeu parte da fazenda? O CAR também muda".
+- arte: Duas colheitadeiras ao longe, na colheita da soja. Na cena, em letras grandes: VENDEU? Vendeu parte da fazenda? O CAR também muda. Dividiu a terra? Atualize o cadastro. Ecoplan.
+- story: Duas colheitadeiras ao longe, na colheita da soja. Na cena, em letras grandes: VENDEU? Dividiu a terra? Atualize o cadastro. Ecoplan.
+- google: Duas colheitadeiras ao longe, na colheita da soja. Na cena, em letras grandes: VENDEU? Vendeu parte da fazenda? O CAR também muda. Dividiu a terra? Atualize o cadastro. Ecoplan.

@@ -1,6 +1,6 @@
 # Artes em nível de campanha (30/12/2026)
 
-Pedido do dono da conta em 30/12/2026, com duas artes de felicitação da Ecoplan como referência: "Tente elevar nosso nível de artes também no Instagram". **Situação: amostras feitas, aguardando o sim dele.** Até lá, nada disto vai ao ar e as artes agendadas continuam valendo.
+Pedido do dono da conta em 30/12/2026, com duas artes de felicitação da Ecoplan como referência: "Tente elevar nosso nível de artes também no Instagram". **Situação: aprovadas em 30/12/2026.** Foram as amostras que deram origem ao padrão de 2027; o gerador do padrão é o de `ferramentas/campanha_2027/`. Esta pasta guarda só como as amostras foram feitas (o número de folhas em 3D do Ano Novo, os recortes à mão).
 
 ## O que as referências têm
 

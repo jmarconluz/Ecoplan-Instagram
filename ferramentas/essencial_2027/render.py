@@ -115,6 +115,7 @@ def pecas(p,idx):
     o.append(("story",1080,1920,story(p,idx%2))); o.append(("google",1200,900,google(p))); o+=plano_b(p,idx)
     return [(f"{OUT}/{d}/{n}.jpg",w,h,c,b) for n,w,h,(c,b) in o]
 if __name__=="__main__":
+    if os.environ.get("DESENHO_ANTERIOR")!="sim": sys.exit("Este é o desenho anterior (Essencial) e gravaria por cima das artes novas. As artes de 2027 saem de ../campanha_2027/gerar.py.")
     sel=sys.argv[1:]; av=0; tot=0
     with sync_playwright() as pw:
         b=pw.chromium.launch(executable_path="/usr/bin/google-chrome",args=["--no-sandbox","--allow-file-access-from-files"]); pg=b.new_page(viewport=dict(width=1200,height=1920)); pg.goto("file://"+str(AQUI/"base.html"))

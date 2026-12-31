@@ -4,7 +4,7 @@ Serviço: Cartório e matrícula
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 14/05/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 1595108 (licença livre, sem crédito obrigatório)
 
 LEGENDA
@@ -42,7 +42,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "Dá para dividir a fazenda em qualquer tamanho?".
-- plano-b_arte: Arte da Ecoplan sobre foto com o título "Dá para dividir a fazenda em qualquer tamanho?".
-- story: "A menor parte permitida está no CCIR."
-- google: Arte da Ecoplan com o título "Dá para dividir a fazenda em qualquer tamanho?".
+- capa: Vista de cima de uma colheitadeira na linha entre duas lavouras. Na cena, em letras grandes: DIVIDIR. Dá para dividir a fazenda em qualquer tamanho? Ecoplan.
+- plano-b_arte: Vista de cima de uma colheitadeira na linha entre duas lavouras. Na cena, em letras grandes: DIVIDIR. Dá para dividir a fazenda em qualquer tamanho? A menor parte permitida está no CCIR. Ecoplan.
+- story: Vista de cima de uma colheitadeira na linha entre duas lavouras. Na cena, em letras grandes: DIVIDIR. A menor parte permitida está no CCIR. Ecoplan.
+- google: Vista de cima de uma colheitadeira na linha entre duas lavouras. Na cena, em letras grandes: DIVIDIR. Dá para dividir a fazenda em qualquer tamanho? Ecoplan.

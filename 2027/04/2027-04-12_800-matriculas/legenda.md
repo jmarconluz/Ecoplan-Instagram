@@ -4,8 +4,8 @@ Serviço: Cartório e matrícula
 Formato: Imagem única + Story + Google
 Publicação prevista: 12/04/2027 (segunda-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: foto Pexels 7054505 (licença livre, sem crédito obrigatório)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 20854824 (licença livre, sem crédito obrigatório)
 Conferir antes: Atualizar o número com o escritório.
 
 LEGENDA
@@ -39,6 +39,6 @@ Fonte: Lei nº 6.015, de 1973.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan sobre foto com o título "+800 processos de matrícula e cartório".
-- story: "Matrícula certa abre caminho para venda, partilha e crédito."
-- google: Arte da Ecoplan com o título "Mais de 800 processos de matrícula e cartório".
+- arte: Nível de topografia amarelo sobre tripé, no meio do campo verde. Na cena, em letras grandes: +800 processos de matrícula e cartório. Do levantamento em campo ao registro de imóveis. Ecoplan.
+- story: Nível de topografia amarelo sobre tripé, no meio do campo verde. Na cena, em letras grandes: +800 processos de matrícula e cartório. Matrícula certa abre caminho para venda, partilha e crédito. Ecoplan.
+- google: Nível de topografia amarelo sobre tripé, no meio do campo verde. Na cena, em letras grandes: +800 processos de matrícula e cartório. Do levantamento em campo ao registro de imóveis. Ecoplan.

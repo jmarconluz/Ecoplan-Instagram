@@ -4,8 +4,8 @@ Serviço: Multas e embargos
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 01/10/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: foto Pexels 8730985 (licença livre, sem crédito obrigatório)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 4766358 (licença livre, sem crédito obrigatório)
 Conferir antes: A lista muda com a atividade.
 
 LEGENDA
@@ -45,7 +45,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "A fiscalização chegou: quais papéis deixar à mão?".
-- plano-b_arte: Arte da Ecoplan sobre foto com o título "A fiscalização chegou: quais papéis deixar à mão?".
-- story: "Pasta pronta deixa a visita mais tranquila."
-- google: Arte da Ecoplan com o título "A fiscalização chegou: quais papéis deixar à mão?".
+- capa: Sede de fazenda ao longe, sob céu azul com nuvens. Na cena, em letras grandes: PAPÉIS. A fiscalização chegou: quais papéis deixar à mão? Ecoplan.
+- plano-b_arte: Sede de fazenda ao longe, sob céu azul com nuvens. Na cena, em letras grandes: PAPÉIS. A fiscalização chegou: quais papéis deixar à mão? Pasta pronta deixa a visita mais tranquila. Ecoplan.
+- story: Sede de fazenda ao longe, sob céu azul com nuvens. Na cena, em letras grandes: PAPÉIS. Pasta pronta deixa a visita mais tranquila. Ecoplan.
+- google: Sede de fazenda ao longe, sob céu azul com nuvens. Na cena, em letras grandes: PAPÉIS. A fiscalização chegou: quais papéis deixar à mão? Ecoplan.

@@ -4,7 +4,7 @@ Serviço: ECOKMZ
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 20/08/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 34748280 (licença livre, sem crédito obrigatório)
 Conferir antes: O que a análise entrega na data.
 
@@ -47,7 +47,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "Chuva, relevo e solo da fazenda em um só documento".
-- plano-b_arte: Arte da Ecoplan sobre foto com o título "Chuva, relevo e solo da fazenda em um só documento".
-- story: "O que o mapa da fazenda conta."
-- google: Arte da Ecoplan com o título "Chuva, relevo e solo da fazenda em um só documento".
+- capa: Paredões de chapada com vale coberto de mata. Na cena, em letras grandes: RELEVO. Chuva, relevo e solo da fazenda em um só documento. Ecoplan.
+- plano-b_arte: Paredões de chapada com vale coberto de mata. Na cena, em letras grandes: RELEVO. Chuva, relevo e solo da fazenda em um só documento. Ecoplan.
+- story: Paredões de chapada com vale coberto de mata. Na cena, em letras grandes: RELEVO. O que o mapa da fazenda conta. Ecoplan.
+- google: Paredões de chapada com vale coberto de mata. Na cena, em letras grandes: RELEVO. Chuva, relevo e solo da fazenda em um só documento. Ecoplan.

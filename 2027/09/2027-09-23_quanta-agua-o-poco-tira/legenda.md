@@ -4,7 +4,7 @@ Serviço: Outorga e poços
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 23/09/2027 (quinta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 40650630 (licença livre, sem crédito obrigatório)
 
 LEGENDA
@@ -42,7 +42,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "Sabe quanta água o seu poço tira por dia?".
-- plano-b_arte: Arte da Ecoplan sobre foto com o título "Sabe quanta água o seu poço tira por dia?".
-- story: "A outorga diz quanto pode. O medidor mostra quanto foi."
-- google: Arte da Ecoplan com o título "Sabe quanta água o seu poço tira por dia?".
+- capa: Aspersores de pivô molhando a lavoura. Na cena, em letras grandes: POÇO. Sabe quanta água o seu poço tira por dia? Ecoplan.
+- plano-b_arte: Aspersores de pivô molhando a lavoura. Na cena, em letras grandes: POÇO. Sabe quanta água o seu poço tira por dia? A outorga diz quanto pode. O medidor mostra quanto foi. Ecoplan.
+- story: Aspersores de pivô molhando a lavoura. Na cena, em letras grandes: POÇO. A outorga diz quanto pode. O medidor mostra quanto foi. Ecoplan.
+- google: Aspersores de pivô molhando a lavoura. Na cena, em letras grandes: POÇO. Sabe quanta água o seu poço tira por dia? Ecoplan.

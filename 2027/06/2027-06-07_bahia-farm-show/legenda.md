@@ -4,7 +4,7 @@ Serviço: Ecoplan
 Formato: Imagem única + Story + Google
 Publicação prevista: 07/06/2027 (segunda-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 19327950 (licença livre, sem crédito obrigatório)
 Conferir antes: Datas da feira (07 a 12/06) e se a equipe vai estar lá.
 
@@ -35,6 +35,6 @@ Fale com a Ecoplan pelos contatos deste perfil.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan sobre foto com o título "Começa hoje a Bahia Farm Show".
-- story: "Semana de Bahia Farm Show em Luís Eduardo Magalhães."
-- google: Arte da Ecoplan com o título "Começa hoje a Bahia Farm Show".
+- arte: Colheitadeira descarregando grãos em um caminhão. Na cena, em letras grandes: BOA FEIRA. Começa hoje a Bahia Farm Show. Boa feira a quem faz o Oeste produzir. Ecoplan.
+- story: Colheitadeira descarregando grãos em um caminhão. Na cena, em letras grandes: BOA FEIRA. Semana de Bahia Farm Show em Luís Eduardo Magalhães. Ecoplan.
+- google: Colheitadeira descarregando grãos em um caminhão. Na cena, em letras grandes: BOA FEIRA. Começa hoje a Bahia Farm Show. Boa feira a quem faz o Oeste produzir. Ecoplan.

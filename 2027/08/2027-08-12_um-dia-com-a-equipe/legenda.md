@@ -4,7 +4,7 @@ Serviço: Georreferenciamento
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 12/08/2027 (quinta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 1094544 (licença livre, sem crédito obrigatório)
 Conferir antes: Autorização de quem aparecer e do dono da área.
 
@@ -43,7 +43,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "Um dia com a equipe de georreferenciamento".
-- plano-b_arte: Arte da Ecoplan sobre foto com o título "Um dia com a equipe de georreferenciamento".
-- story: "Da estrada de terra ao mapa."
-- google: Arte da Ecoplan com o título "Um dia com a equipe de georreferenciamento".
+- capa: Porteira aberta e estrada de terra ao pôr do sol. Na cena, em letras grandes: 1 DIA. Um dia com a equipe de georreferenciamento. Ecoplan.
+- plano-b_arte: Porteira aberta e estrada de terra ao pôr do sol. Na cena, em letras grandes: 1 DIA. Um dia com a equipe de georreferenciamento. Da estrada de terra ao mapa. Ecoplan.
+- story: Porteira aberta e estrada de terra ao pôr do sol. Na cena, em letras grandes: 1 DIA. Da estrada de terra ao mapa. Ecoplan.
+- google: Porteira aberta e estrada de terra ao pôr do sol. Na cena, em letras grandes: 1 DIA. Um dia com a equipe de georreferenciamento. Ecoplan.

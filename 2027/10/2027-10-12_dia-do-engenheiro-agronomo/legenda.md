@@ -4,7 +4,7 @@ Serviço: Ecoplan
 Formato: Imagem única + Story + Google
 Publicação prevista: 12/10/2027 (terça-feira), feed às 08:30, Story às 12:00, Google às 08:30; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Unsplash 1625246333195-78d9c38ad449 (licença livre, sem crédito obrigatório)
 Conferir antes: Trocar a foto por uma do Juliano em campo.
 
@@ -27,6 +27,6 @@ Nossa homenagem a todos os colegas que trabalham no Oeste da Bahia.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan sobre foto com o título "Por trás de cada laudo, um engenheiro agrônomo".
-- story: "Quem assina também pisa na terra."
-- google: Arte da Ecoplan com o título "Por trás de cada laudo, um engenheiro agrônomo".
+- arte: Entrelinha de milho vista de dentro da lavoura. Na cena, em letras grandes: AGRÔNOMO. Por trás de cada laudo, um engenheiro agrônomo. 12 de outubro, Dia do Engenheiro Agrônomo. Ecoplan.
+- story: Entrelinha de milho vista de dentro da lavoura. Na cena, em letras grandes: AGRÔNOMO. Quem assina também pisa na terra. Ecoplan.
+- google: Entrelinha de milho vista de dentro da lavoura. Na cena, em letras grandes: AGRÔNOMO. Por trás de cada laudo, um engenheiro agrônomo. 12 de outubro, Dia do Engenheiro Agrônomo. Ecoplan.

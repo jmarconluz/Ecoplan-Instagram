@@ -4,8 +4,8 @@ Serviço: Fogo e aceiros
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 06/08/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: foto Pexels 19923057 (licença livre, sem crédito obrigatório)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 12027859 (licença livre, sem crédito obrigatório)
 Conferir antes: Como comunicar ao Inema e ao Ibama.
 
 LEGENDA
@@ -45,7 +45,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "Fogo entrou na fazenda: registre tudo no mesmo dia".
-- plano-b_arte: Arte da Ecoplan sobre foto com o título "Fogo entrou na fazenda: registre tudo no mesmo dia".
-- story: "O registro ajuda a mostrar de onde o fogo veio."
-- google: Arte da Ecoplan com o título "Fogo entrou na fazenda: registre tudo no mesmo dia".
+- capa: Incêndio na vegetação, com fumaça escura e uma árvore à frente. Na cena, em letras grandes: FOGO. Fogo entrou na fazenda: registre tudo no mesmo dia. Ecoplan.
+- plano-b_arte: Incêndio na vegetação, com fumaça escura e uma árvore à frente. Na cena, em letras grandes: FOGO. Fogo entrou na fazenda: registre tudo no mesmo dia. O registro ajuda a mostrar de onde o fogo veio. Ecoplan.
+- story: Incêndio na vegetação, com fumaça escura e uma árvore à frente. Na cena, em letras grandes: FOGO. O registro ajuda a mostrar de onde o fogo veio. Ecoplan.
+- google: Incêndio na vegetação, com fumaça escura e uma árvore à frente. Na cena, em letras grandes: FOGO. Fogo entrou na fazenda: registre tudo no mesmo dia. Ecoplan.

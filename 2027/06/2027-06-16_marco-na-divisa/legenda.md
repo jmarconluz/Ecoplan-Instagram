@@ -4,7 +4,7 @@ Serviço: Georreferenciamento
 Formato: Imagem única + Story + Google
 Publicação prevista: 16/06/2027 (quarta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Unsplash 1595337882901-bf6a7aaa4566 (licença livre, sem crédito obrigatório)
 
 LEGENDA
@@ -34,6 +34,6 @@ Fonte: Norma Técnica do Incra; Código Penal, art. 161.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan sobre foto com o título "Achou um marco na divisa? Deixe onde está".
-- story: "Marco fora do lugar vira discussão de divisa."
-- google: Arte da Ecoplan com o título "Achou um marco na divisa? Deixe onde está".
+- arte: Cerca de arame com mourões de madeira na beira do campo. Na cena, em letras grandes: MARCO. Achou um marco na divisa? Deixe onde está. Ele guarda a posição exata do limite da fazenda. Ecoplan.
+- story: Cerca de arame com mourões de madeira na beira do campo. Na cena, em letras grandes: MARCO. Marco fora do lugar vira discussão de divisa. Ecoplan.
+- google: Cerca de arame com mourões de madeira na beira do campo. Na cena, em letras grandes: MARCO. Achou um marco na divisa? Deixe onde está. Ele guarda a posição exata do limite da fazenda. Ecoplan.

@@ -4,8 +4,8 @@ Serviço: Licenciamento
 Formato: Carrossel de 4 imagens + Story + Google
 Publicação prevista: 07/12/2027 (terça-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 12635777 (licença livre, sem crédito obrigatório)
 
 LEGENDA
 
@@ -36,9 +36,9 @@ Fonte: Lei Complementar nº 140/2011.
 
 TEXTO ALTERNATIVO
 
-- slide-1: Arte da Ecoplan com o título "Anote os vencimentos de 2028: licença, outorga e cadastros".
-- slide-2: Anote a data de: Licença ambiental; Outorga de água; Autorização de supressão; CCIR e ITR; Relatório e taxa do Ibama.
-- slide-3: 120 dias: antes do vencimento: é o prazo para pedir a renovação da licença. Lei Complementar nº 140/2011, art. 14, § 4º
-- slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
-- story: "Dezembro é bom para olhar as datas do ano que vem."
-- google: Arte da Ecoplan com o título "Anote os vencimentos de 2028: licença, outorga e cadastros".
+- slide-1: Sol nascendo sobre a lavoura, com nuvens em faixas. Na cena, em letras grandes: 2028. Anote os vencimentos de 2028: licença, outorga e cadastros. Um calendário para salvar. Ecoplan.
+- slide-2: Anote a data de. Licença ambiental; Outorga de água; Autorização de supressão; CCIR e ITR; Relatório e taxa do Ibama.
+- slide-3: 120 dias antes do vencimento: é o prazo para pedir a renovação da licença. Fonte: Lei Complementar nº 140/2011, art. 14, § 4º
+- slide-4: A gente confere as suas datas de 2028. Fale com a Ecoplan pelo direct ou pelo link do perfil.
+- story: Sol nascendo sobre a lavoura, com nuvens em faixas. Na cena, em letras grandes: 2028. Dezembro é bom para olhar as datas do ano que vem. Ecoplan.
+- google: Sol nascendo sobre a lavoura, com nuvens em faixas. Na cena, em letras grandes: 2028. Anote os vencimentos de 2028: licença, outorga e cadastros. Um calendário para salvar. Ecoplan.

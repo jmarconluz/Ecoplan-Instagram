@@ -4,7 +4,7 @@ Serviço: Laudos técnicos
 Formato: Imagem única + Story + Google
 Publicação prevista: 13/07/2027 (terça-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 11190466 (licença livre, sem crédito obrigatório)
 Conferir antes: Atualizar o número com o escritório.
 
@@ -39,6 +39,6 @@ Fonte: Lei nº 6.496, de 1977.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan sobre foto com o título "+700 laudos técnicos".
-- story: "Laudo bom é o que se explica sozinho."
-- google: Arte da Ecoplan com o título "Mais de 700 laudos técnicos, sempre com responsável".
+- arte: Mãos de agricultor segurando terra escura. Na cena, em letras grandes: +700 laudos técnicos, sempre com responsável. Vistoria em campo, método e ART. Ecoplan.
+- story: Mãos de agricultor segurando terra escura. Na cena, em letras grandes: +700 laudos técnicos, sempre com responsável. Laudo bom é o que se explica sozinho. Ecoplan.
+- google: Mãos de agricultor segurando terra escura. Na cena, em letras grandes: +700 laudos técnicos, sempre com responsável. Vistoria em campo, método e ART. Ecoplan.

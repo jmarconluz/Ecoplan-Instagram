@@ -11,7 +11,7 @@ OUT=Path(os.environ.get("SAIDA",str(AQUI.parents[1]))); TMP=Path(os.environ.get(
 E=html.escape; NB="\u00a0"
 CRE="CRECI-BA nº 35545 – Juliano Marcon da Luz"; URL="ecoplanambiental.com.br/#enviar-kml"
 #        largura, altura, horizonte, largura das letras, altura máx. das letras, topo livre, queima do pé (início, fim)
-G=dict(feed=(1080,1350,.575,.90,400,58,.50,.755),story=(1080,1920,.515,.88,430,262,.47,.61),capa=(1080,1920,.535,.88,430,282,.48,.63),google=(1200,900,.585,.84,300,30,.46,.70))
+G=dict(feed=(1080,1350,.575,.90,400,58,.50,.755),story=(1080,1920,.500,.88,430,262,.46,.60),capa=(1080,1920,.480,.88,430,282,.44,.585),google=(1200,900,.585,.84,300,30,.46,.70))
 _c={}
 def linha(p):
     """Altura do horizonte na foto inteira (fração), calculada uma vez."""
@@ -21,12 +21,14 @@ def linha(p):
     return _c[p["f"]]
 def base(p,tipo):
     """Enquadra, faz o acabamento e devolve (imagem, frente, profundidade)."""
-    w,h,alvo,larg,cap,topo,pi,pf=G[tipo]; im=foto(p["f"]); o=dict(p.get("q",{})); o.update(p.get("q_"+tipo,{}))
+    w,h,alvo,larg,cap,topo,pi,pf=G[tipo]; im=foto(p["f"]); o=dict(p.get("q",{})); o.update(p.get("q_"+tipo,{})); pad=o.pop("pad",0); esp_pad=o.pop("espelho",False)
+    if pad:   # chão escuro prolongado para baixo, para caber o assunto inteiro na vertical
+        im=desce(im,pad,esp_pad); o["yh"]=(o.get("yh") or linha(p) or .5)/(1+pad)
     if p["m"] in ("ceu","deita"):
         yh=o.pop("yh",None) or linha(p) or .45; alvo=o.pop("alvo",alvo); q=quadro(im,w,h,alvo,yh,**o)
     else: o.pop("alvo",None); o.pop("yh",None); o.pop("estica",None); q=quadro(im,w,h,**o)
     if o.get("esp"): q=q[:,::-1].copy()
-    d=prof(q); lz=dict(pe_ini=pi,pe_fim=pf); lz.update(p.get("luz",{})); lz.update(p.get("luz_"+tipo,{})); x=luz(q,**lz); return q,d,x
+    d=None if p["m"]=="chao" and not p.get("obj",.10) else prof(q); lz=dict(pe_ini=pi,pe_fim=pf); lz.update(p.get("luz",{})); lz.update(p.get("luz_"+tipo,{})); x=luz(q,**lz); return q,d,x
 def cena(p,tipo):
     w,h,alvo,larg,cap,topo,*_=G[tipo]; q,d,x=base(p,tipo); K=p.get("k_"+tipo) or p["k"]; K=[K] if isinstance(K,str) else K; n=max(map(len,K))
     capm=(cap*1.55 if n==1 else cap*1.18 if n<=2 else cap) if len(K)==1 else cap*(.62 if len(K)==2 else .42)
@@ -49,6 +51,7 @@ def cena(p,tipo):
                 y-=6
             if ac: break
         if not ac and melhor: M,inf=let(larg*melhor[1]); y=melhor[2]; print("   letras muito cobertas:",p["data"],tipo,round(melhor[0],2),flush=True)
+        if not ac and not melhor: M,inf=let(larg); hk=M.shape[0]; y=topo; print("   sem lugar para as letras, use ky:",p["data"],tipo,flush=True)
         dx=p.get("dx_"+tipo,p.get("dx"))
         if dx: M=np.roll(M,int(dx*w),1)
         T=poe(M,h,y); lum=float((x.mean(2)*T*(1-fr)).sum()/((T*(1-fr)).sum()+1e-6))
@@ -56,8 +59,9 @@ def cena(p,tipo):
         if cor!="verde": x=escurece(x,T,p.get("fundo",.50))
         x=compoe(x,T,fr,cor,neb=p.get("neb",.14),brilho=p.get("brilho",.32),desf=p.get("desf",0))
     elif p["m"]=="dentro":
-        y=int(p.get("ky",dict(feed=.33,story=.36,capa=.38,google=.32)[tipo])*h-hk/2); y=max(topo,y); lim=p.get("corte")
-        if p.get("dx"): M=np.roll(M,int(p["dx"]*w),1)
+        y=int(p.get("ky_"+tipo,p.get("ky",dict(feed=.33,story=.36,capa=.38,google=.32)[tipo]))*h-hk/2); y=max(topo,y); lim=p.get("corte")
+        dx=p.get("dx_"+tipo,p.get("dx"))
+        if dx: M=np.roll(M,int(dx*w),1)
         T=poe(M,h,y)
         if lim is None:
             for lim in np.arange(.97,.05,-.03):
@@ -66,7 +70,7 @@ def cena(p,tipo):
         else: fr=camada(q,d,lim)
         x=escurece(x,T,p.get("fundo",.46)); x=compoe(x,T,fr,cor or "branco",neb=p.get("neb",.12),brilho=p.get("brilho",.35),desf=p.get("desf",0))
     elif p["m"]=="chao":
-        y=int(p.get("ky",dict(feed=.32,story=.36,capa=.38,google=.31)[tipo])*h-hk/2); y=max(topo,y); T=poe(M,h,y); fr=None
+        y=int(p.get("ky_"+tipo,p.get("ky",dict(feed=.32,story=.36,capa=.38,google=.31)[tipo]))*h-hk/2); y=max(topo,y); T=poe(M,h,y); fr=None
         if p.get("obj",.10): r=objetos(d,p.get("obj",.10)); fr=np.clip((guiado(cinza(q),np.clip(r/.04+.5,0,1).astype(np.float32),4,6e-4)-.1)/.8,0,1)
         x=escurece(x,T,p.get("fundo",.42)); x=pinta(x,T,fr,cor or "branco",p.get("al",.93))
     elif p["m"]=="deita":
@@ -113,9 +117,9 @@ def h_festa(p,w,h,tipo):
 def miolo(p,i,n,s=None):
     """Fundo dos slides internos: a paisagem da capa continua de um slide para o outro, em faixa, e escurece onde fica o texto."""
     im=foto(p["f"]); H,W=im.shape[:2]; k=n-1; r=1080/1350; yh=linha(p); q=p.get("q",{})
-    alvo=.235; yy=(q.get("yh") or yh or p.get("yf",.42)); ch=min((1-yy)*H/(1-alvo),yy*H/alvo,H); cw=ch*r
+    alvo=.235; yy=(q.get("yh") or yh or p.get("yf",.42)); ch=min((1-yy)*H/(1-alvo),yy*H/alvo,H)/p.get("mz",1); cw=ch*r   # mz e mx: aproxima e desloca a faixa quando um canto da foto não serve
     if cw*k>W: cw=W/k; ch=cw/r
-    x0=(W-cw*k)/2; x=x0+(i-2)*cw; y=min(max(yy*H-alvo*ch,0),H-ch); c=CN._corta(im,x,y,cw,ch,1080,1350)
+    x0=min(max(p.get("mx",.5)*W-cw*k/2,0),W-cw*k); x=x0+(i-2)*cw; y=min(max(yy*H-alvo*ch,0),H-ch); c=CN._corta(im,x,y,cw,ch,1080,1350)
     lz=dict(p.get("luz",{})); lz.pop("topo",None); lz.update(pe=0,vin=.05); x=luz(c,**lz)
     if s and s["t"]=="O":
         x=x*(1-.30*np.clip(1-np.linspace(0,1,1350,dtype=np.float32)[:,None,None]/.24,0,1)); M,inf=letreiro([s["nome"].upper()],1080,.86,205); fr=ceu(c,prof(c)); fr=np.zeros((1350,1080),np.float32) if fr is None else fr; hz=horizonte(fr)[0] if fr.any() else 317
@@ -126,7 +130,7 @@ def miolo(p,i,n,s=None):
     x=x*(1-t)+b*t; x=x*(1-.84*t)+np.array([30,56,12],np.float32)/255*.52*t; x=x*(1-.22*np.clip(1-yv/.12,0,1)); return (np.clip(x,0,1)*255).astype(np.uint8)
 def imagem(p,s,i):
     """Slide em que a própria foto explica: nítida em cima, texto embaixo."""
-    im=foto(s.get("foto") or p["f"]); q=dict(p.get("q",{})); [q.pop(k,None) for k in ("alvo","yh","estica","esp")]; q.update(z=q.get("z",1)*1.25,fx=.42); c=quadro(im,1080,1350,**q)
+    im=foto(s.get("foto") or p["f"]); q=dict(p.get("q",{})); [q.pop(k,None) for k in ("alvo","yh","estica","esp","pad","espelho")]; q.update(z=q.get("z",1)*1.25,fx=.42); c=quadro(im,1080,1350,**q)
     return (luz(c,**{**p.get("luz",{}),"pe":.90,"pe_ini":.52,"pe_fim":.72,"topo":.10})*255).astype(np.uint8)
 def h_int(p,s,i,n):
     pg=f'<div class="a f" style="right:56px;top:46px;font-family:Mont;font-weight:600;font-size:27px;opacity:1;text-shadow:0 0 5px rgba(0,0,0,.9),0 0 16px rgba(0,0,0,.9)">{i}/{n}</div>'; lg=f'<div class="a" style="right:54px;bottom:44px">{logo(212)}</div>'
@@ -152,7 +156,7 @@ def h_int(p,s,i,n):
         from desenhos27 import DE27
         return f'<div class="a" style="left:62px;right:62px;top:236px">{tt(s["titulo"],62,lin=1)}</div><svg class="a" style="left:90px;top:352px" width="900" height="620" viewBox="0 0 900 620" fill="none">{DE27[s["des"]]}</svg><div class="a s" style="left:62px;right:62px;top:1000px;font-size:38px;text-wrap:balance">{nb(s["texto"])}</div>{pg}{lg}'
 def fundo_fecho(p):
-    im=foto(p["f"]); q=dict(p.get("q",{})); yh=linha(p); q.pop("alvo",None); q.pop("esp",None); yh=q.pop("yh",None) or yh; q["fx"]=1-q.get("fx",.5) if abs(q.get("fx",.5)-.5)>.08 else .30; q["z"]=q.get("z",1)*1.18; q.pop("estica",None)
+    im=foto(p["f"]); q=dict(p.get("q",{})); yh=linha(p); q.pop("alvo",None); q.pop("esp",None); yh=q.pop("yh",None) or yh; q["fx"]=1-q.get("fx",.5) if abs(q.get("fx",.5)-.5)>.08 else .30; q["z"]=q.get("z",1)*1.18; q.pop("estica",None); q.pop("pad",None); q.pop("espelho",None); q.update(p.get("fecho",{}))
     c=quadro(im,1080,1350,.40,yh,**q) if yh else quadro(im,1080,1350,**q); lz=dict(p.get("luz",{})); lz.update(pe=.90,pe_ini=.20,pe_fim=.56); lz.setdefault("topo",.25); return (luz(c,**lz)*255).astype(np.uint8)
 def h_fecho(p,n):
     con='<div class="s" style="font-size:40px;margin-top:26px">Fale com a Ecoplan pelo direct<br>ou pelo link do perfil.</div>'
@@ -181,13 +185,12 @@ def pecas(p):
     if p["tipo"]=="R" and p.get("pb",True):
         add("plano-b_arte",1080,1350,lambda:cena(p,"feed"),h_feed(p,apoio="" if p.get("serv")=="kmz" else (p["a"] or p["st"]))); add("plano-b_story",1080,1920,lambda:cena(p,"story"),h_story(p))
     return [x for x in o if not p.get("so") or any(Path(x[0]).stem.startswith(s) for s in p["so"])]
-if __name__=="__main__":
+def roda(lista,so=()):
+    """Gera as peças da lista. so = começo dos nomes das peças (vazio = todas). Devolve os avisos."""
     from playwright.sync_api import sync_playwright
-    sel=[a for a in sys.argv[1:]]; so=[s for s in os.environ.get("SO","").split(",") if s]; pt=os.environ.get("PARTE"); lista=[p for p in POSTS if not sel or any(p["data"][5:].startswith(s) for s in sel)]
-    if pt: a,b=map(int,pt.split("/")); lista=lista[a::b]
-    tot=0
+    tot=0; av=[]
     with sync_playwright() as pw:
-        b=pw.chromium.launch(executable_path="/usr/bin/google-chrome",args=["--no-sandbox","--allow-file-access-from-files"]); pg=b.new_page(viewport=dict(width=1200,height=1920)); (TMP/"p.html").write_text("<!doctype html><meta charset=utf-8><div id=p></div>"); pg.goto(f"file://{TMP}/p.html"); pg.add_style_tag(content=CSS)
+        b=pw.chromium.launch(executable_path=os.environ.get("CHROME","/usr/bin/google-chrome"),args=["--no-sandbox","--allow-file-access-from-files"]); pg=b.new_page(viewport=dict(width=1200,height=1920)); (TMP/"p.html").write_text("<!doctype html><meta charset=utf-8><div id=p></div>"); pg.goto(f"file://{TMP}/p.html"); pg.add_style_tag(content=CSS)
         for p in lista:
             feito={}
             for arq,w,h,f,bd in pecas(p):
@@ -199,7 +202,11 @@ if __name__=="__main__":
                     t=TMP/f"{os.getpid()}_bg.jpg"; cv2.imwrite(str(t),feito[ch],[cv2.IMWRITE_JPEG_QUALITY,97]); tot+=1
                     pg.evaluate("([h,w,a])=>{const p=document.getElementById('p');p.style.width=w+'px';p.style.height=a+'px';p.innerHTML=h}",[f'<img class="bg" src="file://{t}?{tot}">'+bd,w,h]); r=pg.evaluate(FIT)
                     s=OUT/arq; s.parent.mkdir(parents=True,exist_ok=True); pg.locator("#p").screenshot(path=str(s),type="jpeg",quality=int(os.environ.get("Q","88")))
-                    if r: print("AVISO",arq,r[:3],flush=True)
-                except Exception as e: print("ERRO",arq,repr(e)[:300],flush=True)
+                    if r: av.append((arq,r[:3])); print("AVISO",arq,r[:3],flush=True)
+                except Exception as e: av.append((arq,repr(e)[:300])); print("ERRO",arq,repr(e)[:300],flush=True)
         b.close()
-    print("imagens:",tot)
+    print("imagens:",tot); return av
+if __name__=="__main__":
+    sel=[a for a in sys.argv[1:]]; so=[s for s in os.environ.get("SO","").split(",") if s]; pt=os.environ.get("PARTE"); lista=[p for p in POSTS if not sel or any(p["data"][5:].startswith(s) for s in sel)]
+    if pt: a,b=map(int,pt.split("/")); lista=lista[a::b]
+    roda(lista,so)

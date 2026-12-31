@@ -4,8 +4,8 @@ Serviço: Ecoplan
 Formato: Carrossel (só a capa) + Story + Google
 Publicação prevista: 28/12/2027 (terça-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 9719123 (licença livre, sem crédito obrigatório)
 Conferir antes: PREENCHER: números de 2027 fechados pelo escritório. Slides internos ficam para dezembro.
 
 LEGENDA
@@ -29,6 +29,6 @@ Cada número é uma fazenda que ficou em dia. Obrigado pela confiança.
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan com o título "2027 em números: obrigado pela confiança".
-- story: "Obrigado por este ano."
-- google: Arte da Ecoplan com o título "2027 em números: obrigado pela confiança".
+- capa: Morros cobertos de lavoura ao amanhecer. Na cena, em letras grandes: OBRIGADO. 2027 em números: obrigado pela confiança. O ano da Ecoplan ao lado de quem produz. Ecoplan.
+- story: Morros cobertos de lavoura ao amanhecer. Na cena, em letras grandes: OBRIGADO. Obrigado por este ano. Ecoplan.
+- google: Morros cobertos de lavoura ao amanhecer. Na cena, em letras grandes: OBRIGADO. 2027 em números: obrigado pela confiança. O ano da Ecoplan ao lado de quem produz. Ecoplan.

@@ -4,8 +4,8 @@ Serviço: Ecoplan
 Formato: Imagem única + Story + Google
 Publicação prevista: 30/12/2027 (quinta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 12635774 (licença livre, sem crédito obrigatório)
 Conferir antes: Conferir os três prazos no fim de dezembro de 2027.
 
 LEGENDA
@@ -37,6 +37,6 @@ Fonte: ANA; Banco Central; Ibama.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan com o título "Janeiro de 2028: os primeiros prazos do ano".
-- story: "Três datas para começar 2028 em dia."
-- google: Arte da Ecoplan com o título "Janeiro de 2028: os primeiros prazos do ano".
+- arte: Campo preparado ao lado das árvores, no fim da tarde. Na cena, em letras grandes: JANEIRO. Janeiro de 2028: os primeiros prazos do ano. 1º a 31/01: declaração de uso da água (ANA); 03/01: crédito rural, imóvel de até 4 módulos; 1º/02: abre o relatório anual do Ibama. Ecoplan.
+- story: Campo preparado ao lado das árvores, no fim da tarde. Na cena, em letras grandes: JANEIRO. Três datas para começar 2028 em dia. Ecoplan.
+- google: Campo preparado ao lado das árvores, no fim da tarde. Na cena, em letras grandes: JANEIRO. Janeiro de 2028: os primeiros prazos do ano. Ecoplan.

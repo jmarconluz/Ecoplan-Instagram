@@ -4,7 +4,7 @@ Serviço: Recuperação de área
 Formato: Reel (capa pronta) + Story + Google
 Publicação prevista: 17/09/2027 (sexta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Unsplash 1760636549266-bfa580315552 (licença livre, sem crédito obrigatório)
 
 LEGENDA
@@ -42,7 +42,7 @@ Na legenda, trocar "Envie este vídeo para quem precisa." por "Envie este post p
 
 TEXTO ALTERNATIVO
 
-- capa: Arte da Ecoplan sobre foto com o título "Recuperar a área pode começar com uma cerca".
-- plano-b_arte: Arte da Ecoplan sobre foto com o título "Recuperar a área pode começar com uma cerca".
-- story: "Às vezes, basta deixar a área descansar."
-- google: Arte da Ecoplan com o título "Recuperar a área pode começar com uma cerca".
+- capa: Cerca de madeira no pasto, com mata ao fundo. Na cena, em letras grandes: CERCA. Recuperar a área pode começar com uma cerca. Ecoplan.
+- plano-b_arte: Cerca de madeira no pasto, com mata ao fundo. Na cena, em letras grandes: CERCA. Recuperar a área pode começar com uma cerca. Às vezes, basta deixar a área descansar. Ecoplan.
+- story: Cerca de madeira no pasto, com mata ao fundo. Na cena, em letras grandes: CERCA. Às vezes, basta deixar a área descansar. Ecoplan.
+- google: Cerca de madeira no pasto, com mata ao fundo. Na cena, em letras grandes: CERCA. Recuperar a área pode começar com uma cerca. Ecoplan.

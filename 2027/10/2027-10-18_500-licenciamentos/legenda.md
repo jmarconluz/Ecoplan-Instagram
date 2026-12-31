@@ -4,7 +4,7 @@ Serviço: Licenciamento
 Formato: Carrossel de 4 imagens + Story + Google
 Publicação prevista: 18/10/2027 (segunda-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
 Arte: foto Pexels 34031022 (licença livre, sem crédito obrigatório)
 Conferir antes: Atualizar o número com o escritório.
 
@@ -39,9 +39,9 @@ Fonte: Lei Complementar nº 140/2011.
 
 TEXTO ALTERNATIVO
 
-- slide-1: Arte da Ecoplan sobre foto com o título "Mais de 500 licenciamentos: veja o caminho de um deles".
-- slide-2: O caminho: Visita e levantamento de dados; Estudo e mapas; Protocolo no órgão; Resposta às exigências; Licença e condicionantes.
-- slide-3: O que mais atrasa: Documento do imóvel vencido; Área diferente no mapa e na matrícula; Exigência sem resposta no prazo.
-- slide-4: Fechamento da Ecoplan, com o convite para falar pelo direct.
-- story: "Licença é um processo com começo, meio e tarefa."
-- google: Arte da Ecoplan com o título "Mais de 500 licenciamentos: veja o caminho de um deles".
+- slide-1: Vista aérea de uma lavoura verde cortada por um caminho. Na cena, em letras grandes: +500. Mais de 500 licenciamentos: veja o caminho de um deles. Da primeira visita à licença na mão. Ecoplan.
+- slide-2: O caminho. 1, visita e levantamento de dados; 2, estudo e mapas; 3, protocolo no órgão; 4, resposta às exigências; 5, licença e condicionantes.
+- slide-3: O que mais atrasa. Documento do imóvel vencido; Área diferente no mapa e na matrícula; Exigência sem resposta no prazo.
+- slide-4: Vamos cuidar da próxima licença? Telefone (77) 3611-2464. WhatsApp (77) 99971-4185.
+- story: Vista aérea de uma lavoura verde cortada por um caminho. Na cena, em letras grandes: +500. Licença é um processo com começo, meio e tarefa. Ecoplan.
+- google: Vista aérea de uma lavoura verde cortada por um caminho. Na cena, em letras grandes: +500. Mais de 500 licenciamentos: veja o caminho de um deles. Da primeira visita à licença na mão. Ecoplan.

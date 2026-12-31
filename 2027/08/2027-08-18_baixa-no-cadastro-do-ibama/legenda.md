@@ -4,8 +4,8 @@ Serviço: Ibama
 Formato: Imagem única + Story + Google
 Publicação prevista: 18/08/2027 (quarta-feira), feed às 10:00, Story às 12:00, Google às 10:00; notícia às 18:00 em aberto
 Marcar como feito com IA: não
-Estilo: Essencial (gerador em ferramentas/essencial_2027)
-Arte: ilustração própria
+Estilo: padrão 2027, nível de campanha (gerador em ferramentas/campanha_2027)
+Arte: foto Pexels 9719120 (licença livre, sem crédito obrigatório)
 
 LEGENDA
 
@@ -36,6 +36,6 @@ Fonte: Lei nº 6.938, de 1981, arts. 17-B a 17-G.
 
 TEXTO ALTERNATIVO
 
-- arte: Arte da Ecoplan com o título "Parou a atividade? Dê baixa no cadastro do Ibama".
-- story: "Taxa do Ibama chega a cada três meses."
-- google: Arte da Ecoplan com o título "Parou a atividade? Dê baixa no cadastro do Ibama".
+- arte: Silo na neblina, com o sol nascendo atrás. Na cena, em letras grandes: PAROU? Parou a atividade? Dê baixa no cadastro do Ibama. Sem a baixa, a taxa trimestral pode continuar sendo cobrada. Ecoplan.
+- story: Silo na neblina, com o sol nascendo atrás. Na cena, em letras grandes: PAROU? Taxa do Ibama chega a cada três meses. Ecoplan.
+- google: Silo na neblina, com o sol nascendo atrás. Na cena, em letras grandes: PAROU? Parou a atividade? Dê baixa no cadastro do Ibama. Sem a baixa, a taxa trimestral pode continuar sendo cobrada. Ecoplan.

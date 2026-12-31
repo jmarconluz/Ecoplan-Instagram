@@ -32,11 +32,11 @@ As fotos baixam sozinhas do Pexels e do Unsplash para `fotos/`. O modelo e as fo
 
 ## Peça nova, fora da pauta (notícia das 18:00, data especial, aviso)
 
-1. Escolher a foto: `python3 procura_foto.py perto 31226932 34031020` monta em `busca/` folhas de miniaturas das fotos vizinhas (o mesmo fotógrafo costuma ter o ensaio em números seguidos). O número fica no canto da própria foto; em fundo vermelho, a foto já foi usada. `python3 procura_foto.py grade <números>` mostra as escolhidas maiores. Foto boa: céu limpo atrás do assunto, horizonte claro, sem rosto, sem marca, mais de 3000 px.
+1. Escolher a foto. Para a notícia das 18:00, comece por `fotos_noticia.md`, com fotos já testadas, por assunto. Para procurar outras: `python3 procura_foto.py perto 31226932 34031020` monta em `busca/` folhas de miniaturas das fotos vizinhas (o mesmo fotógrafo costuma ter o ensaio em números seguidos). O número fica no canto da própria foto; em fundo vermelho, a foto já foi usada. `python3 procura_foto.py grade <números>` mostra as escolhidas maiores. Foto boa: céu limpo atrás do assunto, horizonte claro, sem rosto, sem marca, mais de 3000 px.
 2. Escrever `peca.json`:
 
 ```json
-{"k": "CHUVA", "t": "Título em até 2 linhas", "a": "Apoio em até 2 linhas", "f": "31226927", "m": "ceu",
+{"k": "CHUVA", "t": "Título em até 2 linhas", "a": "Apoio em até 2 linhas", "f": "38328340", "m": "ceu",
  "alt": "o que a foto mostra", "st": "", "fonte": "órgão e data"}
 ```
 

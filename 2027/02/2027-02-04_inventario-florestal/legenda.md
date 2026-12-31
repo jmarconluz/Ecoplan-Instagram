@@ -33,7 +33,7 @@ O estudo costuma ser pedido pelo órgão ambiental antes de qualquer intervenç�
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 6.496/1977 (ART).
+Fonte: Lei nº 6.496, de 1977 (ART).
 
 ## AJUSTE DE 25/12/2026: SEM PEDIDO DE COMENTÁRIO
 

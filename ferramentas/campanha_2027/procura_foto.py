@@ -12,7 +12,7 @@ from PIL import Image,ImageDraw,ImageFont
 A=Path(__file__).resolve().parent; B=Path("busca"); B.mkdir(exist_ok=True); F=str(A.parents[1]/"marca/fontes/OpenSans-Bold.ttf")
 def usadas():
     u=set()
-    for p in [*A.parents[1].glob("ferramentas/**/*.py"),*A.parents[1].glob("ferramentas/**/*.json"),*A.parents[1].glob("20*/**/legenda.md")]:
+    for p in [*[q for q in A.parents[1].glob("ferramentas/**/*.py") if q.name!="cena.py"],*A.parents[1].glob("ferramentas/**/*.json"),*A.parents[1].glob("20*/**/legenda.md")]:
         try: u|=set(re.findall(r"(?<!\d)(\d{5,8})(?!\d)",p.read_text(encoding="utf-8",errors="ignore")))
         except OSError: pass
     return u

@@ -29,7 +29,7 @@ O projeto de recuperação de área degradada parte de um diagnóstico, define t
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 12.651/2012; Instrução Normativa Ibama nº 14/2024.
+Fonte: Lei nº 12.651, de 2012; Instrução Normativa Ibama nº 14, de 2024.
 
 ## AJUSTE DE 25/12/2026: SEM PEDIDO DE COMENTÁRIO
 

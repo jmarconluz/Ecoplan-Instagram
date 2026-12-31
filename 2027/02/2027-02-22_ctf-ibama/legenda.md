@@ -33,7 +33,7 @@ Mudou a atividade, o endereço ou o responsável? O cadastro também precisa mud
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 6.938/1981, art. 17, II; Instrução Normativa Ibama nº 13/2021.
+Fonte: Lei nº 6.938, de 1981, art. 17, II; Instrução Normativa Ibama nº 13, de 2021.
 
 ## AJUSTE DE 25/12/2026: SEM PEDIDO DE COMENTÁRIO
 

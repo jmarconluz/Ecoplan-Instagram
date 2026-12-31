@@ -33,7 +33,7 @@ O processo pede projeto, documentos do imóvel e, muitas vezes, o CAR em dia.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei Complementar nº 140/2011, art. 9º, XIV.
+Fonte: Lei Complementar nº 140, de 2011, art. 9º, XIV.
 
 ## AJUSTE DE 25/12/2026: SEM PEDIDO DE COMENTÁRIO
 

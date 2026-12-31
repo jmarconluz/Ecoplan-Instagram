@@ -33,7 +33,7 @@ Vendeu, dividiu ou herdou a área? O cadastro também precisa ser atualizado.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Instrução Normativa RFB nº 2.203/2024.
+Fonte: Instrução Normativa RFB nº 2.203, de 2024.
 
 ## AJUSTE DE 25/12/2026: SEM PEDIDO DE COMENTÁRIO
 

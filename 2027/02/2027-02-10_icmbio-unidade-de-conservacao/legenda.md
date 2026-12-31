@@ -33,7 +33,7 @@ No Oeste Baiano há unidades federais, como o Refúgio de Vida Silvestre das Ver
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 9.985/2000; Resolução Conama nº 428/2010.
+Fonte: Lei nº 9.985, de 2000; Resolução Conama nº 428, de 2010.
 
 ## AJUSTE DE 25/12/2026: SEM PEDIDO DE COMENTÁRIO
 

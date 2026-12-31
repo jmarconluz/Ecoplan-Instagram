@@ -31,7 +31,7 @@ No Oeste Baiano, as veredas são as nossas zonas úmidas: é onde a água aflora
 
 Pelo Código Florestal, a vereda tem faixa de proteção de 50 metros, contada a partir do brejo.
 
-Fonte: Lei nº 12.651/2012, art. 4º, XI; Convenção de Ramsar (1971).
+Fonte: Lei nº 12.651, de 2012, art. 4º, XI; Convenção de Ramsar (1971).
 
 ## ARTES NO PADRÃO 2027 (30/12/2026)
 

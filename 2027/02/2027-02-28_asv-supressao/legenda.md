@@ -29,7 +29,7 @@ Primeiro, CAR, Reserva Legal e APP em ordem. Depois, o processo com mapas, estud
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 12.651/2012, art. 26.
+Fonte: Lei nº 12.651, de 2012, art. 26.
 
 ## AJUSTE DE 25/12/2026: SEM PEDIDO DE COMENTÁRIO
 

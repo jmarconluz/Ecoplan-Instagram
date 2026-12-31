@@ -27,13 +27,13 @@ GOOGLE (PERFIL DA EMPRESA)
 
 Falta Reserva Legal na fazenda? A compensação pode resolver.
 
-Para o déficit que já existia em 22/07/2008, a lei permite compensar fora do imóvel: com Cota de Reserva Ambiental, arrendamento, doação de área em unidade de conservação ou outra área no mesmo bioma.
+Para o déficit que já existia em 22 de julho de 2008, a lei permite compensar fora do imóvel: com Cota de Reserva Ambiental, arrendamento, doação de área em unidade de conservação ou outra área no mesmo bioma.
 
 Tudo passa pelo CAR e pelo órgão ambiental.
 
 Fale com a Ecoplan pelos contatos deste perfil.
 
-Fonte: Lei nº 12.651/2012, art. 66.
+Fonte: Lei nº 12.651, de 2012, art. 66.
 
 ## AJUSTE DE 25/12/2026: SEM PEDIDO DE COMENTÁRIO
 
@@ -47,6 +47,6 @@ Pedido do dono da conta em 30/12/2026: "Vamos estabelecer um novo padrão de pos
 
 Texto alternativo:
 
-- arte-v27: Vacas no pasto, na beira da mata. Na cena, em letras grandes: FALTA? Falta Reserva Legal? A compensação pode resolver. Vale para o déficit que já existia em 22/07/2008. Ecoplan.
+- arte-v27: Vacas no pasto, na beira da mata. Na cena, em letras grandes: FALTA? Falta Reserva Legal? A compensação pode resolver. Vale para o déficit que já existia em 22 de julho de 2008. Ecoplan.
 - story-v27: Vacas no pasto, na beira da mata. Na cena, em letras grandes: FALTA? Falta Reserva Legal na fazenda? A compensação pode resolver. Ecoplan.
-- google-v27: Vacas no pasto, na beira da mata. Na cena, em letras grandes: FALTA? Falta Reserva Legal? A compensação pode resolver. Vale para o déficit que já existia em 22/07/2008. Ecoplan.
+- google-v27: Vacas no pasto, na beira da mata. Na cena, em letras grandes: FALTA? Falta Reserva Legal? A compensação pode resolver. Vale para o déficit que já existia em 22 de julho de 2008. Ecoplan.

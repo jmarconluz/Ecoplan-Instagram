@@ -83,7 +83,21 @@ def ceu(im,d,lim=.035,solto=False):
     m=guiado(cinza(im),fr,2,1e-4)
     b=(m>.5).astype(np.uint8); n,lb,st,_=cv2.connectedComponentsWithStats(b,8); base=set(np.unique(lb[-max(4,H//30):]))-{0}
     if base and not solto: ok=cv2.dilate(np.isin(lb,list(base)).astype(np.uint8),np.ones((9,9),np.uint8)); m=m*np.maximum(ok,(m<.02))
-    return np.clip((m-.06)/.88,0,1)
+    return firma(np.clip((m-.06)/.88,0,1),dd,lim)
+def firma(m,d,lim):
+    """Tira as manchas meio transparentes do recorte: decide pela profundidade se cada uma é frente ou céu, e fecha furos dentro da mata."""
+    H,W=m.shape; r=max(3,int(W*7/1080))|1; s=((m>.14)&(m<.86)).astype(np.uint8); e=cv2.erode(s,np.ones((r,r),np.uint8))
+    if e.any():
+        b=cv2.dilate(e,np.ones((r+6,r+6),np.uint8))&s; n,lb,st,_=cv2.connectedComponentsWithStats(b,8)
+        for i in range(1,n):
+            x,y,w,h=st[i][:4]; c=lb[y:y+h,x:x+w]==i; m[y:y+h,x:x+w][c]=1. if float(d[y:y+h,x:x+w][c].mean())>lim*.8 else 0.
+        k=cv2.dilate(b,np.ones((r,r),np.uint8))
+        f=(m<.5).astype(np.uint8); n,lb,st,_=cv2.connectedComponentsWithStats(f,4)
+        for i in range(1,n):
+            x,y,w,h,a=st[i]
+            if a<(W*.14)**2 and y>0 and k[y:y+h,x:x+w][lb[y:y+h,x:x+w]==i].any() and float(d[y:y+h,x:x+w][lb[y:y+h,x:x+w]==i].mean())>lim*.6: m[y:y+h,x:x+w][lb[y:y+h,x:x+w]==i]=1.
+        v=cv2.GaussianBlur(m,(0,0),1.1); m=np.where(cv2.dilate(k,np.ones((5,5),np.uint8))>0,v,m)
+    return m.astype(np.float32)
 def camada(im,d,lim,faixa=.03):
     p=np.clip((d-lim)/faixa+.5,0,1).astype(np.float32)
     return np.clip((guiado(cinza(im),p,max(3,im.shape[1]//260),6e-4)-.08)/.84,0,1)

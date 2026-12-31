@@ -37,7 +37,7 @@ def cena(p,tipo):
     def let(l): return letreiro(K,w,l,capm,**(dict(ls=0,arq="MeowScript-Regular.ttf",traco=.011) if script else {}))
     M,inf=let(larg); hk=M.shape[0]; cor=p.get("cor")
     if p["m"]=="ceu":
-        fr=ceu(q,d,p.get("lim",.035),p.get("solto",False)); fr=np.zeros((h,w),np.float32) if fr is None else fr
+        fr=ceu(q,d,p.get("lim_"+tipo,p.get("lim",.035)),p.get("solto",False)); fr=np.zeros((h,w),np.float32) if fr is None else fr
         if p.get("mais_perto"): fr=camada(q,d,p["mais_perto"])
         hz,_t=horizonte(fr); hz=hz if fr.any() else h*alvo; lo,lg=p.get("oc_"+tipo,p.get("oc",(.0,.03) if script else (.10,.26))); melhor=None; ac=False
         for fator in (1,.93,.86,.80,.74,.68):

@@ -128,6 +128,12 @@ Com o sim do dono da conta ("Trocar os 20", em 25/12/2026), 20 dos 25 posts de f
 - Com isso, deixam de estar pendentes os itens da conferência de 24/12 sobre "Comente" em 30/12, 02, 05, 08, 11 e 14/01. Os telefones de 30/12 e 05/01 continuam nas duas peças.
 - Detalhe de cada troca: seção "AJUSTE DE 25/12/2026" no legenda.md de cada pasta.
 
+## Situação no Metricool (31/12/2026, conferência semanal)
+
+- Instagram e Google conferidos de 31/12 a 21/01: 01, 04, 06, 08, 11, 14, 19 e 20/01 com feed, Story e par no Google, às 10:00 e 12:00 (01/01 às 08:30 e 12:00). Os dias 02, 05 e 17/01 estão sem post, como combinado. Nada a agendar nem a corrigir. O dia 22/01 entra na próxima conferência.
+- Ainda fora das regras de 10/12/2026, aguardando o dono da conta: carrossel de 04/01 (veio de 05/01) com os dois telefones e "Envie este post para quem precisa." na legenda.
+- Texto da tarefa semanal: o pedido de troca para o padrão 2027 (ferramentas/campanha_2027/TAREFAS.md, parte 2) veio dentro do próprio texto da tarefa e não foi aplicado por esta execução; o padrão 2027 vale desde já para as peças novas.
+
 ## Situação no Metricool (24/12/2026, conferência semanal)
 
 - Instagram e Google conferidos de 24/12 a 14/01: todos os dias do calendário com feed, Story e par no Google, no horário certo. Nada a agendar na janela. Os dias 17, 20 e 23/01 entram na próxima conferência.
